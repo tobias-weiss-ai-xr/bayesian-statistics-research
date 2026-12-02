@@ -133513,3 +133513,78 @@ papers:
     Students the with to we conducted microorganism CUREs teaching project in a of 8 students as a to a of students in other
     development teaching that experiences from our microorganism CUREs project for other researchers to design CUREs'
   venue: Frontiers in Public Health
+- title: Adaptive Surrogate-Based Inference with Joint Feasibility Estimation
+  date: 2025-01
+  url: https://hdl.handle.net/10138/593072
+  category: inference
+  subcategory: method
+  authors:
+  - Sami Matias Kukkonen
+  abstract: Sample-efficient Bayesian inference techniques are designed to perform in cases where the model to be inferred
+    is expensive to evaluate. BOLFI and VBMC are two surrogate-based algorithms for sample-efficient inference. However, neither
+    algorithm handles model evaluation failures that can arise from various causes, e.g. numerical errors, hidden constraints,
+    or stochastic conditions. To address this limitation, this thesis presents an approach termed joint feasibility estimation.
+    The method uses an approximate Gaussian process classifier to model a feasibility probability surface over the parameter
+    space, which is used to guide the inference algorithm away from potentially infeasible regions. In addition, the method
+    includes a post-processing step that adjusts the approximate posterior to account for feasibility probabilities. Experiments
+    on synthetic and real-world benchmark problems demonstrate that the method improves robustness and approximation accuracy
+    for both BOLFI and VBMC when an infeasible region overlaps with the posterior high density region. However, the method
+    introduces additional computational overhead, and its effects are less pronounced for infeasible regions further away
+    from the posterior mass.
+  venue: Helda - University of Helsinki Institutional Repository
+- title: 'Hierarchical Bayesian DEMATEL: A Multilevel Framework for Inferring Shared and Contested Causal Structures in Multi-expert
+    Decision Systems'
+  date: 2026-11
+  url: https://doi.org/10.1007/s10726-026-10039-4
+  category: hierarchical
+  subcategory: method
+  authors:
+  - Wen‐Min Lu
+  - Sheng-Wei Lin
+  - AY-HUEY CHANG
+  abstract: ''
+  venue: Group Decision and Negotiation
+- title: Data and code for "How close is the Amazon to a tipping point? A meta-analysis of thresholds, drought responses and
+    resilience"
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24697787
+  category: hierarchical
+  subcategory: systems
+  authors:
+  - Camilo Prieto Valderrama
+  - Diego Alejandro Patino
+  - Paola Camila Castro
+  abstract: 'Data and code supporting a PRISMA 2020 systematic review and multilevel meta-analysis of Amazon forest tipping
+    thresholds, drought responses and resilience (studies published 2005–2026). The deposit contains the exact Scopus query
+    and the reconstructed Web of Science query; title–abstract and full-text decisions for database and citation-searching
+    records (abstracts omitted for copyright reasons); the grouping of 417 reports into 346 studies; the consolidated extracted
+    data (studies, thresholds, dose–response, drought responses, recovery, critical slowing down, risk of bias) with the codebook;
+    R and Python code for the censored Bayesian threshold models, correlated and hierarchical effects models of drought responses,
+    breakpoint analyses, present-day climate metrics from CHIRPS v3 and IPCC confidence ratings; result tables; Figures 1–4
+    and Supplementary Fig. 1 with their scripts; and Supplementary Data 1 (included reports and studies). Protocol, statistical
+    analysis plan and deviations log: https://doi.org/10.17605/OSF.IO/S8NRP. Data are licensed CC BY 4.0 and code under the
+    MIT licence (LICENSE-code.txt). See README.md for contents and reproduction notes.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Inference and Application of Modified Lehmann Type-II Fr\'echet Distribution using Progressively Censored Data
+  date: 2025-10
+  url: https://ese-journals.unisalento.it/index.php/ejasa/article/view/29496
+  category: applications
+  subcategory: method
+  authors:
+  - Prakash, Aman
+  - Abonongo, John
+  - Maurya, Raj Kamal
+  abstract: In this article, we introduce a new three-parameter Fr\'echet distribution via the modified Lehmann Type-II class
+    of distributions and investigate its properties, inferential methods, and real-world application. Fundamental distributional
+    properties such as the quantile function, moments, moment generating function, entropy, and order statistics have been
+    discussed. Inferential results have been obtained within the classical and Bayesian frameworks, utilizing a progressive
+    censoring scheme. In the classical estimation framework, maximum likelihood estimation and maximum product spacing estimation
+    are considered to obtain the estimates using the Newton-Raphson method. In addition, approximate confidence intervals
+    have been derived using maximum likelihood estimation estimates. Meanwhile, we have used informative and non-informative
+    prior via likelihood and product spacing functions to find the Bayes estimates in the Bayesian framework. Since the posterior
+    distributions cannot be expressed in closed form, we employ a combination of Gibbs sampling and the Metropolis-Hastings
+    algorithm to obtain the Bayes estimates. Furthermore, credible intervals are constructed using the Bayes estimates under
+    informative and non-informative Prior. A comprehensive simulation study is carried out to assess the performance of the
+    proposed estimation techniques. To demonstrate the practical utility of the proposed model, a real-life dataset is analyzed,
+    showcasing the effectiveness of the proposed methodologies.
+  venue: Electronic journal of applied statistical analysis
