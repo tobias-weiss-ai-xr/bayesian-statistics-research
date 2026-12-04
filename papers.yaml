@@ -133588,3 +133588,310 @@ papers:
     proposed estimation techniques. To demonstrate the practical utility of the proposed model, a real-life dataset is analyzed,
     showcasing the effectiveness of the proposed methodologies.
   venue: Electronic journal of applied statistical analysis
+- title: Bayesian Model Updating of Non-Classically Damped Structures Using Complex Modal Curvatures and a Circularly Symmetric
+    Complex Normal Likelihood
+  date: 2026-12
+  url: https://doi.org/10.20944/preprints202612.0062.v1
+  category: inference
+  subcategory: method
+  authors:
+  - Eamon Karim Henikish
+  abstract: 'Bayesian model updating of non-classically damped structures is commonly performed using complex modal data,
+    where the likelihood function is typically formulated by separating the real and imaginary components of the residuals.
+    This split formulation neglects the inherent complex statistical structure of the modal data and may reduce parameter
+    estimation accuracy and uncertainty quantification. Furthermore, displacement-based modal features often exhibit limited
+    sensitivity to localized structural damage. To address these limitations, this study proposes a Bayesian model updating
+    framework that combines complex modal curvatures with a proper Circularly Symmetric Complex Normal (CSCN) likelihood formulated
+    directly in the complex domain. By preserving the coupled phase–magnitude information of the complex residual vector,
+    the proposed likelihood avoids the information loss associated with conventional split formulations, while complex modal
+    curvatures provide enhanced sensitivity to localized stiffness degradation. Bayesian inference is performed using a Markov
+    Chain Monte Carlo (MCMC) algorithm to estimate the posterior distributions of the updating parameters. The proposed framework
+    is validated using three numerical examples: an eight-element Euler–Bernoulli beam, a five-degree-of-freedom non-classically
+    damped shear frame, and an idealized three-dimensional cable-stayed bridge. The results demonstrate accurate identification
+    of multiple damage scenarios under incomplete and noisy measurements. Compared with the conventional split real/imaginary
+    likelihood, the proposed formulation consistently produces lower parameter estimation errors, narrower posterior credible
+    intervals, and reduced posterior uncertainty. Under severe measurement noise and strong modal coupling, the proposed framework
+    also reduces global matrix estimation errors by more than 55% to 72%, demonstrating improved robustness for Bayesian damage
+    identification of non-classically damped structures.'
+  venue: Preprints.org
+- title: 'Conformal Prediction Under Progressive Type-II Censoring: Learner-Agnostic, Distribution-Free Predictive Intervals
+    for Life-Testing Experiments'
+  date: 2026-12
+  url: https://doi.org/10.21203/rs.3.rs-11651728/v1
+  category: inference
+  subcategory: theory
+  authors:
+  - Eslam Abdelhakim Seyam
+  abstract: Progressive Type-II (PC-II) censoring corresponds to the canonical design in life testing, where n units are put
+    to test, and at the m observed failures, a predetermined number of surviving units is withdrawn. In particular, as a consequence
+    of the fact that the censoring pattern is known by design, the rank distribution of a future observation in the sample
+    of the progressively censored order statistics can be computed in closed-form purely from the censoring scheme—a distribution
+    which needs to be estimated in conformal inference applied to random censoring of survival data. Motivated by this, we
+    propose the first conformal inference framework for progressive censoring. In the exact rank-based case, the confidence
+    intervals are equivalent to the traditional nonparametric prediction intervals of Guilbaud and of Balakrishnan, Beutner
+    and Cramer in their conservative special case, whereas the randomized (smoothed) version achieves any desired coverage
+    level exactly, for all continuous lifetime distributions and all censoring schemes. Calibrated-distribution conformal
+    prediction accounts for any learner—from maximum likelihood estimation, Bayesian posterior predictive distribution, to
+    quantile regression in machine learning—and we prove an upper bound on the coverage error which is exclusively attributed
+    to the upper unobserved tail of the lifetime distribution as the only irreparable component of model risk. The framework
+    applies to the lifetimes of the removed items, and with the help of group-wise calibration to accelerated life testing
+    in the presence of covariate stresses. In a comprehensive factorial simulation study (seven lifetime distributions, four
+    censoring schemes, four sample sizes), we verify exact finite-sample validity, quantify the cost of distribution-free
+    inference at about 5–12% wider intervals for left-heavy and uniform schemes, show that naive conformal prediction in ignorance
+    of the censoring results in coverage below 0.5, and see that calibration corrects the between-order-statistic part of
+    the parametric bias, leaving the upper tail problem unresolved by any means. The practical relevance of the new framework
+    is illustrated using four classical reliability and biomedical data sets, including hidden-tail validation against actually
+    withheld failure times. All the results are fully reproducible.
+  venue: Research Square
+- title: Code and outputs for 'Error-structure dependence of practical identifiability and the limited transfer of calibration
+    gains to held-out events in urban drainage modeling'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24162001
+  category: inference
+  subcategory: theory
+  authors:
+  - Maohui Zheng
+  - Junbing Liu
+  - Simin Jiang
+  abstract: 'Version 1.7.7 (2026-12-02): editorial-review fixes and the datum-discrimination study. (i) Drift-statistic definition
+    harmonized across §3.7 and Supplementary Note S9 to the frozen implementation (posterior-standard-deviation scale); (ii)
+    the B8x datum-discrimination arms added — fresh-grid re-runs with placebo, common-mode and sign-flip controls attributing
+    the six grading flips to the network-level common-mode offset component (nine new scripts and nine output files under
+    output/p2/gate10/, Supplementary Note S10.10); (iii) supplementary notes extended with the MDE derivation (S10.4), per-structure
+    LOEO detail (S10.6) and provenance block (S11); (iv) language-level revision across all manuscript sections (grammar sweep,
+    defensive-writing removal, per-section polish) with no numerical change; (v) a generalized-likelihood-uncertainty-estimation
+    citation (Beven & Binley 1992) added to the lineage in §1; (vi) integrity log I36–I47. Version 1.7.6 (2026-12-01): B-group
+    revision round — MCMC cross-validation of the grid posterior (three representative cases including a boundary-piled posterior;
+    every grading label reproduced, R_j within 0.045), alternative-seed twin replication (innovation seeds 10 and 11 outside
+    the registered set; 102 inversions; E0/E1 grading rates reproduce within 0.05), datum-arm mechanical-artifact check (median
+    R_j unchanged across the 63 affected cells), Box 1 degraded mode for twin-less settings, Beven (2025) threshold-as-rejection-region
+    discussion, ev05 dependence noted in the synthesis table, SHA-256 checksums of the pre-registration documents; full-pool
+    (38-event) grading registered as future work. Version 1.7.5 (2026-12-01): post hoc low-excitation twin replication (anchor
+    forcing ×0.5; 121 new SWMM runs) added as Supplementary Note S10.7: the frozen grading thresholds are excitation-transportable
+    for the independent error structure but not for the flexible ones (diagonal identification rates 1.00 vs 0.60–0.90 and
+    0.20/0.00/0.20; cross-structure flips 46/90 truth-case cells). Manuscript edits: threshold-attainability numbers foregrounded
+    (§4.4/§5.2), abstract positive anchor and conditional recommendation, novelty statement aligned, motivation–implementation
+    mismatch corrected, water-level-target scope added. Integrity log I34. Version 1.7.4 (2026-12-01): removed a duplicated
+    Beven (2006) entry in the supplementary reference list introduced in 1.7.3 (list restored to 9 unique entries); integrity
+    log I33 added. No other content change. Version 1.7.3 (2026-12-01): Figure 2 regenerated to remove a stray single-panel
+    label "a" (no data change); archive content synced with the 1.7.2-declared text fixes (supplementary references re-paragraphed;
+    integrity log I31/I32 added). Supersedes 1.7.2, whose zip predated those fixes. Complete analysis pipeline, frozen simulation
+    manifests, posterior and scoring outputs, pre-registration documents, and figure scripts behind every figure and table
+    of the manuscript "Error-structure dependence of practical identifiability and the limited transfer of calibration gains
+    to held-out events in urban drainage modeling" (submitted for publication). The archive includes: the stage-ordered pipeline
+    (quality control, event library, GP emulation, grid-based Bayesian inference under three error structures E0/E1/E2, twin-calibrated
+    grading thresholds, leave-one-event-out CRPS holdout, and the pre-registered classification rule); the SWMM 5.2.4 network
+    files; per-event posterior bundles with QC-passed station sets and emulator error maps; all classification, robustness-audit,
+    and transfer-scoring outputs; aggregated 15-min areal rainfall; and the frozen pre-registration and per-run integrity
+    log. A live mirror of this snapshot is at github.com/sunglowmh/urban-drainage-identifiability-audit. Raw sewer water-level,
+    rain-gauge, fluvial and borehole telemetry derive from the open Blue Heart dataset (Zenodo DOI 10.5281/zenodo.20699635),
+    published with the permission of Southern Water; it is not redistributed here. Code is released under the MIT licence.
+    Version 1.7.2 (2026-12-01): Supplementary references re-paragraphed (each entry on its own line); text of the pre-registered
+    auxiliary identifiability criterion relocated verbatim from a footnote to the body text (no wording change); running title
+    added to the title page; Novelty and International Appeal Statement added for the Hydrological Processes submission.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: P_hacking
+  date: 2026-12
+  url: https://doi.org/10.17632/d2g98jd9gs
+  category: model-selection
+  subcategory: application
+  authors:
+  - Paulo Guimaraes
+  abstract: 'Replication package for "Factor Zoo Revisited: Multiple Testing, Hierarchical Modeling, and Out-of-Sample Evidence"
+    The study runs expanding-window factor-selection backtests on emerging-market factor returns, using frequentist multiple-testing
+    corrections and Bayesian hierarchical models. It then builds out-of-sample portfolios from the selected factors and measures
+    turnover and net-of-cost performance. Differences in risk-adjusted performance are tested with a studentized circular
+    block bootstrap and a Romano-Wolf adjustment. Contents: R scripts, functions and unit tests. A locked R environment (renv,
+    176 packages) and the factoRverse source tarball. Factor returns of Jensen, Kelly and Pedersen (2023) and the French risk-free
+    rate. The 44 saved backtests with JSON manifests. Portfolio results, performance tests, table summaries and Bayes factors.
+    README.md explains how to download MSCI and S&P 500 series. The Bayes-factor posterior fits (about 8 GB) are not included.
+    bayes_factors.R regenerates them. Licence: CC BY-NC 4.0. Please cite the paper and Jensen, Kelly and Pedersen (2023),
+    "Is There a Replication Crisis in Finance?", Journal of Finance 78(5), 2465-2518.'
+  venue: Mendeley Data
+- title: 'Sidewalk encroachment severity index: a novel surrogate safety measure for assessing shared-path pedestrian-vehicle
+    conflicts'
+  date: 2026-12
+  url: https://doi.org/10.3389/ffutr.2026.2008898
+  category: hierarchical
+  subcategory: method
+  authors:
+  - Bidyananda Laishram
+  - Dipanjan Mukherjee
+  abstract: Purpose Sidewalk encroachment is a major pedestrian safety challenge in developing cities, where street vendors
+    and hawkers, unauthorized parking, construction materials, and other roadside obstructions force pedestrians to leave
+    the sidewalk and share the carriageway with moving traffic. Existing surrogate safety measures primarily quantify discrete
+    conflict events and do not adequately account for the infrastructure-induced pedestrian exposure associated with continuous
+    shared-path interactions. This study proposes the Sidewalk Encroachment Severity Index (SESI), a novel, infrastructure-integrated
+    surrogate safety measure that quantifies pedestrian-vehicle conflict severity under sidewalk encroachment conditions.
+    Methods Video-based field observations were conducted at 12 urban sidewalk segments in Silchar, India, representing diverse
+    roadway, traffic, and encroachment environments. A total of 328 pedestrian-vehicle interactions were extracted for analysis.
+    SESI integrates temporal proximity, spatial clearance, speed-based injury consequence, behavioral control-response intensity,
+    and an Encroachment Forcing Index (EFI) that quantifies the extent to which sidewalk obstructions displace pedestrians
+    into the traffic stream. Component weights were estimated using the Analytic Hierarchy Process, and the determinants of
+    SESI were examined using a Gamma generalized linear model, mixed-effects Gamma, and Bayesian multilevel Gamma regression
+    models. Results The mixed-effects model identified significant positive associations with mixed encroachment, street vendors
+    and hawkers, pedestrian sidewalk volume, group walking, carrying baggage, age, and longitudinal distance. Interactions
+    involving two-wheelers and passenger cars showed significantly lower SESI values. The multilevel approaches accounted
+    for location-specific heterogeneity and provided complementary perspectives on parameter uncertainty. Additional validation
+    using 84 pedestrian-vehicle interactions at two independent locations showed significant correlations between SESI, Post-Encroachment
+    Time, Time-to-Collision, and deceleration rate to avoid a crash, providing preliminary evidence of convergent validity.
+    Overall, the findings demonstrate the potential of SESI as an encroachment-adjusted surrogate safety indicator for assessing
+    pedestrian-vehicle interactions and supporting proactive pedestrian safety management in mixed-traffic environments. Conclusion
+    By integrating infrastructure-induced pedestrian exposure with event-level conflict characteristics, SESI extends conventional
+    surrogate safety assessment beyond discrete conflict events. SESI offers transportation agencies and urban planners a
+    proactive decision-support tool for network-level pedestrian safety screening, pedestrian safety audits, corridor prioritization,
+    evaluation of encroachment removal programs, and before-and-after assessment of engineering interventions.
+  venue: Frontiers in Future Transportation
+- title: Benchmarking probabilistic neural networks and their uncertainty for groundwater exploration screening in Eastern
+    Rwanda
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24756176
+  category: deep-bayesian
+  subcategory: theory
+  authors:
+  - Hyacinthe Ngwijabagabo
+  - Telesphore Kabera
+  - Elias Nyandwi
+  abstract: 'This repository provides a reproducible geospatial and probabilistic deep-learning workflow for groundwater potential
+    mapping, predictive uncertainty quantification and groundwater exploration screening in Eastern Province, Rwanda. The
+    workflow benchmarks two probabilistic neural network approaches, Monte Carlo (MC) Dropout and Bayesian Neural Networks
+    (BNN-Flipout), alongside their ensemble and conventional machine-learning and statistical baselines, including logistic
+    regression, generalised additive models (GAM), random forest, gradient boosting and a deep ensemble. The analysis integrates
+    hydrogeological, topographic, hydrological, soil, geological, land-cover and vegetation-related conditioning factors within
+    a spatial modelling framework. The revised workflow (v4) incorporates leakage-free spatial validation using 10-km spatial
+    blocks, fold-specific pseudo-absence sampling, open-water masking, independent test evaluation, spatial cross-validation,
+    model calibration assessment, permutation-based feature importance, KernelSHAP interpretation and sensitivity analyses.
+    It also evaluates predictive uncertainty, including epistemic and aleatoric components, Monte Carlo convergence, area
+    of applicability and the robustness of groundwater potential screening classifications. The accompanying materials include
+    the Python Jupyter Notebook, publication-ready figures, supplementary visualisations and tabulated model evaluation results.
+    The workflow generates spatial groundwater potential predictions, uncertainty estimates and screening classes to support
+    the interpretation and prioritisation of groundwater exploration areas in data-scarce aquifer environments. The results
+    demonstrate the importance of evaluating predictive performance, spatial generalisation and uncertainty together. Under
+    the revised spatial cross-validation design, the random forest achieved a mean AUC of 0.863, compared with 0.819 for MC
+    Dropout, 0.820 for BNN-Flipout and 0.827 for the probabilistic ensemble. The independent test results also highlight the
+    challenges of spatial generalisation in data-scarce environments. The materials are intended to support research reproducibility,
+    methodological comparison and further applications of uncertainty-aware machine learning in groundwater resource assessment.
+    Contents GWPM_Rwanda_uncertainty_v4_revision.ipynb: Main Python analysis workflow. Figures_and_tables_v4.zip: Publication
+    figures, supplementary figures and analytical tables. Computational environment: Python, TensorFlow/Keras, TensorFlow
+    Probability, scikit-learn, GeoPandas, Rasterio and Matplotlib. The notebook is designed for Google Colab and supports
+    GPU acceleration. Study area: Eastern Province, Rwanda. Version: 4.0 (revised workflow).'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Bayesian causal inference in semi-parametric models
+  date: 2026-01
+  url: https://hdl.handle.net/20.500.14905/141429
+  category: inference
+  subcategory: theory
+  authors:
+  - Magid Sabbagh
+  abstract: We develop Bayesian methods for semi-parametric causal models. We first discuss methods where the propensity score
+    is modeled parametrically; rigorously proving the validity and consistency of a recently proposed Bayesian method. We
+    discuss how to propagate the uncertainty attached to the propensity score and how this propagation may affect the posterior
+    distribution of the causal parameter of interest. While a parametrically fitted propensity score may lead to a valid Bayesian
+    estimation of the causal parameter in question with desirable frequentist properties, it does, however, impose restrictions
+    on the functional form of the propensity score. In order to avoid the strong parametric assumptions on the propensity
+    score model, and possible mis-specifications of the outcome model, we propose methods to obtain a posterior distribution
+    of the causal parameters when the nuisance parameters in a causal structural model are estimated non-parametrically or
+    via machine learning algorithms. We study the properties of the posterior distribution in a Bayesian non-parametric framework
+    through the Dirichlet process and the Bayesian bootstrap and not through the conventional Bayesian methodology of the
+    'likelihood times prior' posterior inference. We show that our approach leads to posterior distributions that enjoy good
+    frequentist properties, including asymptotic normality
+  venue: eScholarship@McGill (McGill)
+- title: 'ClinKBE: Bayesian computable knowledge framework for BPPV and Ménière disease'
+  date: 2026-08
+  url: https://doi.org/10.5281/zenodo.22194097
+  category: model-selection
+  subcategory: theory
+  authors:
+  - Dong Woo Nam
+  - Young-Seok Choi
+  - Ja‐Won Koo
+  abstract: ClinKBE is an open-source Python framework for executable generative Bayesian clinical knowledge models. This
+    software release contains focused Knowledge Objects for benign paroxysmal positional vertigo (BPPV) and Ménière disease
+    (MD), a reusable exact-inference runtime, editable JSON source specifications and prior profiles, synthetic examples,
+    and automated regression tests. Clinical knowledge is represented as modular source specifications and deterministically
+    built into executable Bayesian-network runtime artifacts. Root-state priors are supplied explicitly and separately from
+    the evidence model and can be replaced for different target populations. Exact inference and model-implied Bayes factors
+    are calculated using the evidence retained after explicit evidence-handling rules. Evidence traces and exported results
+    record excluded observations, the responsible rule identifiers, and any disabled modeling-policy rules. Version 0.3.4
+    incorporates revisions made in response to peer review and additional author testing. Nested MD attack-duration observations
+    are handled according to their observed values, and contradictory duration inputs are rejected. The exclusion of negative
+    optional MD tests is an explicit, switchable modeling policy; the nested-duration rule remains active when this policy
+    is disabled. Inactive aggregate-suppression rules have been removed. Only declared raw observations are accepted as inputs;
+    internal aggregate or pattern nodes cannot be entered directly. Input validation rejects unrecognized observation names,
+    invalid values, ambiguous family selection, non-finite or incompatible priors, empty direct priors, and unsupported legacy
+    prior specifications. Bayes factors that cannot be calculated from prior and posterior odds are reported with an explanation.
+    Validation does not enforce all cross-observation consistency constraints in BPPV. All 79 automated tests pass. The numerical
+    CPDs, the four representative synthetic-example outputs, and the numerical results in Supplementary Tables S2–S4 remain
+    unchanged. This release is intended for research, software inspection, and reproducible clinical knowledge engineering.
+    The numerical CPDs and illustrative prior have not been estimated or calibrated using patient-level data. Reported posterior
+    probabilities describe the behavior of the specified model and are not calibrated clinical probabilities. The software
+    is not intended for diagnosis, treatment, triage, or patient management. No patient-level data or manuscript files are
+    included.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: P_hacking
+  date: 2026-12
+  url: https://doi.org/10.17632/d2g98jd9gs
+  category: model-selection
+  subcategory: application
+  authors:
+  - Paulo Guimaraes
+  abstract: 'Replication package for "Factor Zoo Revisited: Multiple Testing, Hierarchical Modeling, and Out-of-Sample Evidence"
+    The study runs expanding-window factor-selection backtests on emerging-market factor returns, using frequentist multiple-testing
+    corrections and Bayesian hierarchical models. It then builds out-of-sample portfolios from the selected factors and measures
+    turnover and net-of-cost performance. Differences in risk-adjusted performance are tested with a studentized circular
+    block bootstrap and a Romano-Wolf adjustment. Contents: R scripts, functions and unit tests. A locked R environment (renv,
+    176 packages) and the factoRverse source tarball. Factor returns of Jensen, Kelly and Pedersen (2023) and the French risk-free
+    rate. The 44 saved backtests with JSON manifests. Portfolio results, performance tests, table summaries and Bayes factors.
+    README.md explains how to download MSCI and S&P 500 series. The Bayes-factor posterior fits (about 8 GB) are not included.
+    bayes_factors.R regenerates them. Licence: CC BY-NC 4.0. Please cite the paper and Jensen, Kelly and Pedersen (2023),
+    "Is There a Replication Crisis in Finance?", Journal of Finance 78(5), 2465-2518.'
+  venue: Mendeley Data
+- title: The modification of a Bayesian spatial regression model to account for hierarchical data structure with an illustrative
+    example using veterinary insurance claims
+  date: 2026-12
+  url: https://doi.org/10.1016/j.prevetmed.2026.107089
+  category: hierarchical
+  subcategory: application
+  authors:
+  - D.A. Yang
+  - C. Zhang
+  - C. Wang
+  abstract: Veterinary epidemiological data often contain individual-level exposures and binary outcomes nested in geographical
+    areas. Conventional mixed effects logistic regression can include an area-level random intercept but it does not explicitly
+    model neighbourhood dependence. Spatial regression models such as Besag-York-Mollié (BYM) or BYM2 models are widely used
+    in veterinary epidemiology. However, these models are traditionally formulated for aggregated area counts. When these
+    models are used for risk factor analysis, covariates need to be defined at the area level, either by measuring them directly
+    for each area or by aggregating individual-level exposures into area-level summaries. These area-level associations should
+    not be used to support individual-level inference because of the ecological fallacy. In this work, we extended the original
+    BYM2 model to handle multilevel data by embedding the BYM2 random effect within a mixed effects logistic regression and
+    implemented the likelihood function in an equivalent grouped binomial form for computational efficiency. Using insurance
+    claims data from 65248 cats in 77 cities in East China, we demonstrated how this multilevel BYM2 logistic regression model
+    could be implemented including prior specification, diagnosed, and interpreted. This extension allows individual-level
+    risk factor analysis while accounting for spatial dependence without reducing inference to aggregated area-level associations.
+  venue: Preventive Veterinary Medicine
+- title: 'Discrete Associated-Kernels for Smoothings: Theory, Methods, and Applications'
+  date: 2026-12
+  url: https://doi.org/10.1201/9781042013951
+  category: applications
+  subcategory: theory
+  authors:
+  - Célestin C. Kokonendji
+  - Sobom M. Somé
+  abstract: 'Discrete Associated-Kernels for Smoothings: Theory, Methods, and Applications provides a comprehensive exploration
+    of discrete smoothing using associated-kernels. It offers an overview of the theory and relevant analyses in several real-world
+    scenarios. It begins with a brief history of discrete kernel smoothing and an introduction to popular continuous, asymmetric,
+    and associated kernels. Methods to smooth various discrete, continuous, and mixed functions are covered, including regression,
+    weighting, and discrimination. The univariate, multivariate, and recursive versions are discussed within three families
+    of associated-kernels: categorical, count, and other discretes. The book presents several properties through nonparametric
+    and semiparametric approaches, such as using finite differences for bias in discrete functions, selecting bandwidths by
+    considering the local Bayesian method instead of the adaptive method used for continuous cases, and using normalized estimators
+    for probability density or mass functions. Finally, the book addresses mixed functions on the same univariate support
+    (i.e., time scale) and mixture functions in a multivariate setup (e.g., discrimination analysis). Numerical illustrations
+    and practical applications facilitate understanding of these approaches. Each of the seven chapters concludes with exercises
+    and open problems. The book is ideal for researchers, as well as master''s and doctoral program students and applied statistics
+    professionals. It provides readers with the necessary tools to efficiently analyze data sets. Key Features Rigorous construction
+    methods of associated-kernels Comparatives tools and approaches for discrete, continuous and mixte kernel smoothings Includes
+    (advanced) practical exercises in \textsf{R} with detailed solutions Brings a new view for smoothers of any functional
+    defined on a given (fixed or estimated) support, such as (un)bounded, simplex, half-spaces, cone of positive definite
+    matrices'
+  venue: Chapman & Hall/CRC eBooks
