@@ -1,35 +1,35 @@
 {
   "stats": {
     "nodes": 154,
-    "edges": 2162,
+    "edges": 2165,
     "components": 1,
     "communities": 1,
-    "modularity": -278.2755
+    "modularity": -280.3593
   },
   "nodes": [
     {
       "id": 0,
       "term": "framework",
       "kind": "curated",
-      "df": 2322,
+      "df": 2332,
       "degree": 116,
-      "weighted_degree": 8477,
+      "weighted_degree": 8511,
       "degree_centrality": 0.7582,
-      "pagerank": 0.091906,
-      "betweenness": 992.1037,
-      "clustering": 0.3013
+      "pagerank": 0.091731,
+      "betweenness": 961.756,
+      "clustering": 0.3018
     },
     {
       "id": 3,
       "term": "Bayesian inference",
       "kind": "curated",
-      "df": 1339,
-      "degree": 101,
-      "weighted_degree": 5042,
-      "degree_centrality": 0.6601,
-      "pagerank": 0.052757,
-      "betweenness": 394.9918,
-      "clustering": 0.3792
+      "df": 1350,
+      "degree": 102,
+      "weighted_degree": 5073,
+      "degree_centrality": 0.6667,
+      "pagerank": 0.05298,
+      "betweenness": 420.788,
+      "clustering": 0.3727
     },
     {
       "id": 2,
@@ -39,69 +39,69 @@
       "degree": 96,
       "weighted_degree": 4630,
       "degree_centrality": 0.6275,
-      "pagerank": 0.050567,
-      "betweenness": 455.9559,
-      "clustering": 0.3338
+      "pagerank": 0.050376,
+      "betweenness": 455.7012,
+      "clustering": 0.334
     },
     {
       "id": 1,
       "term": "Inference & Posterior Estimation",
       "kind": "taxonomy",
-      "df": 1531,
+      "df": 1540,
       "degree": 94,
-      "weighted_degree": 4163,
+      "weighted_degree": 4186,
       "degree_centrality": 0.6144,
-      "pagerank": 0.044671,
-      "betweenness": 391.8025,
-      "clustering": 0.3493
+      "pagerank": 0.044713,
+      "betweenness": 391.5754,
+      "clustering": 0.3496
     },
     {
       "id": 5,
       "term": "Markov chain Monte Carlo",
       "kind": "curated",
-      "df": 961,
+      "df": 963,
       "degree": 94,
-      "weighted_degree": 3969,
+      "weighted_degree": 3978,
       "degree_centrality": 0.6144,
-      "pagerank": 0.041526,
-      "betweenness": 237.0647,
-      "clustering": 0.4134
+      "pagerank": 0.041444,
+      "betweenness": 236.9759,
+      "clustering": 0.4136
     },
     {
       "id": 6,
       "term": "likelihood",
       "kind": "curated",
-      "df": 763,
-      "degree": 97,
-      "weighted_degree": 3122,
-      "degree_centrality": 0.634,
-      "pagerank": 0.034092,
-      "betweenness": 319.1728,
-      "clustering": 0.3922
+      "df": 773,
+      "degree": 98,
+      "weighted_degree": 3157,
+      "degree_centrality": 0.6405,
+      "pagerank": 0.034449,
+      "betweenness": 344.3143,
+      "clustering": 0.3852
     },
     {
       "id": 7,
       "term": "uncertainty quantification",
       "kind": "curated",
-      "df": 698,
+      "df": 700,
       "degree": 85,
-      "weighted_degree": 2933,
+      "weighted_degree": 2942,
       "degree_centrality": 0.5556,
-      "pagerank": 0.031275,
-      "betweenness": 264.2695,
-      "clustering": 0.4711
+      "pagerank": 0.031213,
+      "betweenness": 264.1806,
+      "clustering": 0.4714
     },
     {
       "id": 8,
       "term": "MCMC",
       "kind": "curated",
-      "df": 616,
+      "df": 617,
       "degree": 94,
-      "weighted_degree": 2864,
+      "weighted_degree": 2869,
       "degree_centrality": 0.6144,
-      "pagerank": 0.031016,
-      "betweenness": 302.2406,
-      "clustering": 0.4081
+      "pagerank": 0.030941,
+      "betweenness": 302.0268,
+      "clustering": 0.4084
     },
     {
       "id": 4,
@@ -111,129 +111,129 @@
       "degree": 72,
       "weighted_degree": 2666,
       "degree_centrality": 0.4706,
-      "pagerank": 0.028662,
-      "betweenness": 174.8435,
-      "clustering": 0.4429
+      "pagerank": 0.028362,
+      "betweenness": 161.9893,
+      "clustering": 0.4441
     },
     {
-      "id": 9,
+      "id": 10,
       "term": "variational inference",
       "kind": "curated",
       "df": 515,
       "degree": 74,
       "weighted_degree": 2225,
       "degree_centrality": 0.4837,
-      "pagerank": 0.02361,
-      "betweenness": 111.3563,
-      "clustering": 0.5313
+      "pagerank": 0.023512,
+      "betweenness": 111.275,
+      "clustering": 0.5317
     },
     {
-      "id": 11,
-      "term": "dataset",
-      "kind": "curated",
-      "df": 475,
-      "degree": 93,
-      "weighted_degree": 2064,
-      "degree_centrality": 0.6078,
-      "pagerank": 0.022972,
-      "betweenness": 293.474,
-      "clustering": 0.4245
-    },
-    {
-      "id": 10,
+      "id": 9,
       "term": "evidence",
       "kind": "curated",
-      "df": 503,
+      "df": 518,
       "degree": 89,
-      "weighted_degree": 1999,
+      "weighted_degree": 2043,
       "degree_centrality": 0.5817,
-      "pagerank": 0.022811,
-      "betweenness": 246.7258,
-      "clustering": 0.4323
+      "pagerank": 0.023132,
+      "betweenness": 246.5063,
+      "clustering": 0.4326
+    },
+    {
+      "id": 13,
+      "term": "dataset",
+      "kind": "curated",
+      "df": 477,
+      "degree": 93,
+      "weighted_degree": 2069,
+      "degree_centrality": 0.6078,
+      "pagerank": 0.022915,
+      "betweenness": 293.3852,
+      "clustering": 0.4247
     },
     {
       "id": 16,
       "term": "posterior distribution",
       "kind": "curated",
-      "df": 424,
+      "df": 425,
       "degree": 85,
-      "weighted_degree": 1883,
+      "weighted_degree": 1885,
       "degree_centrality": 0.5556,
-      "pagerank": 0.020003,
-      "betweenness": 129.0465,
-      "clustering": 0.4826
+      "pagerank": 0.019939,
+      "betweenness": 128.9576,
+      "clustering": 0.4829
     },
     {
       "id": 18,
       "term": "calibration",
       "kind": "curated",
-      "df": 385,
+      "df": 387,
       "degree": 77,
-      "weighted_degree": 1629,
+      "weighted_degree": 1637,
       "degree_centrality": 0.5033,
-      "pagerank": 0.017648,
-      "betweenness": 104.8399,
-      "clustering": 0.5267
+      "pagerank": 0.017644,
+      "betweenness": 104.758,
+      "clustering": 0.527
     },
     {
       "id": 17,
       "term": "consistent",
       "kind": "curated",
-      "df": 409,
+      "df": 416,
       "degree": 79,
-      "weighted_degree": 1618,
+      "weighted_degree": 1636,
       "degree_centrality": 0.5163,
-      "pagerank": 0.017545,
-      "betweenness": 102.7082,
+      "pagerank": 0.017631,
+      "betweenness": 102.7036,
       "clustering": 0.518
     },
     {
       "id": 14,
       "term": "Bayesian optimization",
       "kind": "curated",
-      "df": 460,
+      "df": 462,
       "degree": 52,
-      "weighted_degree": 1369,
+      "weighted_degree": 1378,
       "degree_centrality": 0.3399,
-      "pagerank": 0.017075,
-      "betweenness": 172.8571,
+      "pagerank": 0.017082,
+      "betweenness": 172.8563,
       "clustering": 0.595
     },
     {
       "id": 19,
       "term": "Gaussian process",
       "kind": "curated",
-      "df": 374,
+      "df": 378,
       "degree": 71,
-      "weighted_degree": 1487,
+      "weighted_degree": 1503,
       "degree_centrality": 0.4641,
-      "pagerank": 0.016501,
-      "betweenness": 93.8506,
-      "clustering": 0.5573
+      "pagerank": 0.016583,
+      "betweenness": 93.7726,
+      "clustering": 0.5577
     },
     {
-      "id": 13,
+      "id": 11,
       "term": "Model Selection & Averaging",
       "kind": "taxonomy",
-      "df": 470,
+      "df": 484,
       "degree": 55,
-      "weighted_degree": 1368,
+      "weighted_degree": 1399,
       "degree_centrality": 0.3595,
-      "pagerank": 0.015757,
-      "betweenness": 60.3987,
-      "clustering": 0.5535
+      "pagerank": 0.015976,
+      "betweenness": 60.3231,
+      "clustering": 0.5542
     },
     {
-      "id": 20,
+      "id": 21,
       "term": "benchmark",
       "kind": "curated",
-      "df": 344,
+      "df": 345,
       "degree": 74,
-      "weighted_degree": 1419,
+      "weighted_degree": 1422,
       "degree_centrality": 0.4837,
-      "pagerank": 0.015276,
-      "betweenness": 75.0775,
-      "clustering": 0.5561
+      "pagerank": 0.015233,
+      "betweenness": 74.9923,
+      "clustering": 0.5565
     },
     {
       "id": 15,
@@ -243,67 +243,67 @@
       "degree": 53,
       "weighted_degree": 1128,
       "degree_centrality": 0.3464,
-      "pagerank": 0.013465,
-      "betweenness": 60.0585,
+      "pagerank": 0.013391,
+      "betweenness": 60.056,
       "clustering": 0.5486
     },
     {
       "id": 12,
       "term": "Hierarchical & Multilevel Models",
       "kind": "taxonomy",
-      "df": 474,
+      "df": 481,
       "degree": 63,
-      "weighted_degree": 997,
+      "weighted_degree": 1014,
       "degree_centrality": 0.4118,
-      "pagerank": 0.012467,
-      "betweenness": 92.148,
-      "clustering": 0.5161
+      "pagerank": 0.012503,
+      "betweenness": 80.6145,
+      "clustering": 0.5172
     },
     {
-      "id": 21,
+      "id": 20,
       "term": "Bayesian Nonparametrics",
       "kind": "taxonomy",
-      "df": 342,
+      "df": 348,
       "degree": 48,
-      "weighted_degree": 1032,
+      "weighted_degree": 1055,
       "degree_centrality": 0.3137,
-      "pagerank": 0.011988,
-      "betweenness": 39.8883,
-      "clustering": 0.6303
+      "pagerank": 0.012173,
+      "betweenness": 39.8186,
+      "clustering": 0.6312
     },
     {
       "id": 24,
       "term": "coverage",
       "kind": "curated",
-      "df": 247,
+      "df": 250,
       "degree": 75,
-      "weighted_degree": 1055,
+      "weighted_degree": 1065,
       "degree_centrality": 0.4902,
-      "pagerank": 0.011978,
-      "betweenness": 95.4593,
+      "pagerank": 0.012032,
+      "betweenness": 95.4547,
       "clustering": 0.5323
     },
     {
       "id": 25,
       "term": "model selection",
       "kind": "curated",
-      "df": 246,
+      "df": 248,
       "degree": 63,
-      "weighted_degree": 996,
+      "weighted_degree": 1000,
       "degree_centrality": 0.4118,
-      "pagerank": 0.01137,
-      "betweenness": 56.4396,
-      "clustering": 0.6114
+      "pagerank": 0.011354,
+      "betweenness": 56.2197,
+      "clustering": 0.6119
     },
     {
       "id": 22,
       "term": "Bayes factor",
       "kind": "curated",
-      "df": 259,
+      "df": 263,
       "degree": 48,
-      "weighted_degree": 887,
+      "weighted_degree": 900,
       "degree_centrality": 0.3137,
-      "pagerank": 0.010577,
+      "pagerank": 0.010648,
       "betweenness": 33.4045,
       "clustering": 0.6649
     },
@@ -315,9 +315,9 @@
       "degree": 44,
       "weighted_degree": 785,
       "degree_centrality": 0.2876,
-      "pagerank": 0.009044,
-      "betweenness": 16.3766,
-      "clustering": 0.7431
+      "pagerank": 0.009013,
+      "betweenness": 16.3081,
+      "clustering": 0.7442
     },
     {
       "id": 26,
@@ -327,7 +327,7 @@
       "degree": 40,
       "weighted_degree": 763,
       "degree_centrality": 0.2614,
-      "pagerank": 0.00855,
+      "pagerank": 0.008505,
       "betweenness": 7.4092,
       "clustering": 0.8154
     },
@@ -339,8 +339,8 @@
       "degree": 59,
       "weighted_degree": 615,
       "degree_centrality": 0.3856,
-      "pagerank": 0.008399,
-      "betweenness": 124.6564,
+      "pagerank": 0.008365,
+      "betweenness": 124.6551,
       "clustering": 0.6452
     },
     {
@@ -351,20 +351,20 @@
       "degree": 44,
       "weighted_degree": 651,
       "degree_centrality": 0.2876,
-      "pagerank": 0.008145,
-      "betweenness": 25.8545,
-      "clustering": 0.7072
+      "pagerank": 0.008111,
+      "betweenness": 25.7841,
+      "clustering": 0.7082
     },
     {
       "id": 28,
       "term": "survey",
       "kind": "curated",
-      "df": 171,
+      "df": 172,
       "degree": 52,
-      "weighted_degree": 561,
+      "weighted_degree": 563,
       "degree_centrality": 0.3399,
-      "pagerank": 0.007687,
-      "betweenness": 82.2513,
+      "pagerank": 0.007673,
+      "betweenness": 82.1153,
       "clustering": 0.6765
     },
     {
@@ -375,7 +375,7 @@
       "degree": 41,
       "weighted_degree": 644,
       "degree_centrality": 0.268,
-      "pagerank": 0.007642,
+      "pagerank": 0.007608,
       "betweenness": 8.6133,
       "clustering": 0.8146
     },
@@ -387,9 +387,9 @@
       "degree": 64,
       "weighted_degree": 603,
       "degree_centrality": 0.4183,
-      "pagerank": 0.007564,
-      "betweenness": 50.442,
-      "clustering": 0.6096
+      "pagerank": 0.007536,
+      "betweenness": 50.2373,
+      "clustering": 0.6101
     },
     {
       "id": 32,
@@ -399,19 +399,19 @@
       "degree": 49,
       "weighted_degree": 590,
       "degree_centrality": 0.3203,
-      "pagerank": 0.007216,
-      "betweenness": 34.4744,
+      "pagerank": 0.00718,
+      "betweenness": 34.4736,
       "clustering": 0.6947
     },
     {
       "id": 33,
       "term": "BO",
       "kind": "curated",
-      "df": 125,
+      "df": 127,
       "degree": 32,
-      "weighted_degree": 485,
+      "weighted_degree": 494,
       "degree_centrality": 0.2092,
-      "pagerank": 0.006587,
+      "pagerank": 0.006652,
       "betweenness": 16.5028,
       "clustering": 0.7177
     },
@@ -423,20 +423,20 @@
       "degree": 37,
       "weighted_degree": 536,
       "degree_centrality": 0.2418,
-      "pagerank": 0.006346,
+      "pagerank": 0.006315,
       "betweenness": 5.8924,
       "clustering": 0.8378
     },
     {
-      "id": 43,
+      "id": 42,
       "term": "model comparison",
       "kind": "curated",
-      "df": 97,
+      "df": 98,
       "degree": 45,
-      "weighted_degree": 483,
+      "weighted_degree": 487,
       "degree_centrality": 0.2941,
-      "pagerank": 0.006276,
-      "betweenness": 16.2885,
+      "pagerank": 0.006289,
+      "betweenness": 16.1521,
       "clustering": 0.7515
     },
     {
@@ -447,17 +447,17 @@
       "degree": 55,
       "weighted_degree": 491,
       "degree_centrality": 0.3595,
-      "pagerank": 0.006084,
-      "betweenness": 23.9245,
+      "pagerank": 0.006057,
+      "betweenness": 23.8957,
       "clustering": 0.6774
     },
     {
       "id": 31,
       "term": "Bayesian deep learning",
       "kind": "curated",
-      "df": 132,
+      "df": 133,
       "degree": 41,
-      "weighted_degree": 504,
+      "weighted_degree": 507,
       "degree_centrality": 0.268,
       "pagerank": 0.006043,
       "betweenness": 8.5447,
@@ -471,8 +471,8 @@
       "degree": 52,
       "weighted_degree": 448,
       "degree_centrality": 0.3399,
-      "pagerank": 0.005992,
-      "betweenness": 41.1782,
+      "pagerank": 0.005972,
+      "betweenness": 40.7488,
       "clustering": 0.6825
     },
     {
@@ -483,9 +483,9 @@
       "degree": 43,
       "weighted_degree": 449,
       "degree_centrality": 0.281,
-      "pagerank": 0.005912,
-      "betweenness": 13.5644,
-      "clustering": 0.7763
+      "pagerank": 0.00589,
+      "betweenness": 13.4975,
+      "clustering": 0.7774
     },
     {
       "id": 38,
@@ -495,7 +495,7 @@
       "degree": 33,
       "weighted_degree": 482,
       "degree_centrality": 0.2157,
-      "pagerank": 0.005877,
+      "pagerank": 0.00585,
       "betweenness": 2.5207,
       "clustering": 0.8996
     },
@@ -503,11 +503,11 @@
       "id": 36,
       "term": "experiment",
       "kind": "curated",
-      "df": 121,
+      "df": 122,
       "degree": 42,
-      "weighted_degree": 457,
+      "weighted_degree": 458,
       "degree_centrality": 0.2745,
-      "pagerank": 0.005639,
+      "pagerank": 0.005626,
       "betweenness": 11.7438,
       "clustering": 0.7549
     },
@@ -519,8 +519,8 @@
       "degree": 45,
       "weighted_degree": 427,
       "degree_centrality": 0.2941,
-      "pagerank": 0.005401,
-      "betweenness": 12.0507,
+      "pagerank": 0.005383,
+      "betweenness": 12.046,
       "clustering": 0.7566
     },
     {
@@ -531,7 +531,7 @@
       "degree": 37,
       "weighted_degree": 443,
       "degree_centrality": 0.2418,
-      "pagerank": 0.005378,
+      "pagerank": 0.005359,
       "betweenness": 4.6008,
       "clustering": 0.8529
     },
@@ -543,7 +543,7 @@
       "degree": 30,
       "weighted_degree": 413,
       "degree_centrality": 0.1961,
-      "pagerank": 0.005221,
+      "pagerank": 0.005199,
       "betweenness": 1.5417,
       "clustering": 0.9241
     },
@@ -555,19 +555,19 @@
       "degree": 28,
       "weighted_degree": 395,
       "degree_centrality": 0.183,
-      "pagerank": 0.005175,
+      "pagerank": 0.00516,
       "betweenness": 6.4661,
       "clustering": 0.8228
     },
     {
-      "id": 42,
+      "id": 43,
       "term": "prior distribution",
       "kind": "curated",
       "df": 97,
       "degree": 45,
       "weighted_degree": 382,
       "degree_centrality": 0.2941,
-      "pagerank": 0.005124,
+      "pagerank": 0.005107,
       "betweenness": 21.2758,
       "clustering": 0.6949
     },
@@ -579,8 +579,8 @@
       "degree": 38,
       "weighted_degree": 311,
       "degree_centrality": 0.2484,
-      "pagerank": 0.004713,
-      "betweenness": 10.2885,
+      "pagerank": 0.004697,
+      "betweenness": 10.2756,
       "clustering": 0.7624
     },
     {
@@ -591,7 +591,7 @@
       "degree": 37,
       "weighted_degree": 354,
       "degree_centrality": 0.2418,
-      "pagerank": 0.004687,
+      "pagerank": 0.004673,
       "betweenness": 8.3571,
       "clustering": 0.7883
     },
@@ -603,9 +603,21 @@
       "degree": 43,
       "weighted_degree": 300,
       "degree_centrality": 0.281,
-      "pagerank": 0.004365,
+      "pagerank": 0.004352,
       "betweenness": 19.9324,
       "clustering": 0.6744
+    },
+    {
+      "id": 49,
+      "term": "identifiability",
+      "kind": "curated",
+      "df": 76,
+      "degree": 43,
+      "weighted_degree": 316,
+      "degree_centrality": 0.281,
+      "pagerank": 0.004284,
+      "betweenness": 7.6897,
+      "clustering": 0.8062
     },
     {
       "id": 55,
@@ -615,21 +627,9 @@
       "degree": 24,
       "weighted_degree": 257,
       "degree_centrality": 0.1569,
-      "pagerank": 0.004251,
+      "pagerank": 0.004228,
       "betweenness": 6.9345,
       "clustering": 0.7862
-    },
-    {
-      "id": 49,
-      "term": "identifiability",
-      "kind": "curated",
-      "df": 75,
-      "degree": 42,
-      "weighted_degree": 311,
-      "degree_centrality": 0.2745,
-      "pagerank": 0.004247,
-      "betweenness": 6.7977,
-      "clustering": 0.8177
     },
     {
       "id": 51,
@@ -639,7 +639,7 @@
       "degree": 38,
       "weighted_degree": 301,
       "degree_centrality": 0.2484,
-      "pagerank": 0.004084,
+      "pagerank": 0.004071,
       "betweenness": 6.9944,
       "clustering": 0.8065
     },
@@ -651,9 +651,21 @@
       "degree": 34,
       "weighted_degree": 271,
       "degree_centrality": 0.2222,
-      "pagerank": 0.004075,
-      "betweenness": 3.1547,
+      "pagerank": 0.004059,
+      "betweenness": 3.1539,
       "clustering": 0.8592
+    },
+    {
+      "id": 48,
+      "term": "variational Bayes",
+      "kind": "curated",
+      "df": 76,
+      "degree": 28,
+      "weighted_degree": 302,
+      "degree_centrality": 0.183,
+      "pagerank": 0.003997,
+      "betweenness": 1.4086,
+      "clustering": 0.8889
     },
     {
       "id": 56,
@@ -663,7 +675,7 @@
       "degree": 31,
       "weighted_degree": 228,
       "degree_centrality": 0.2026,
-      "pagerank": 0.004004,
+      "pagerank": 0.003995,
       "betweenness": 15.5631,
       "clustering": 0.7419
     },
@@ -675,21 +687,21 @@
       "degree": 34,
       "weighted_degree": 247,
       "degree_centrality": 0.2222,
-      "pagerank": 0.003996,
-      "betweenness": 5.8026,
+      "pagerank": 0.003983,
+      "betweenness": 5.7942,
       "clustering": 0.8128
     },
     {
-      "id": 48,
-      "term": "variational Bayes",
+      "id": 57,
+      "term": "hypothesis testing",
       "kind": "curated",
-      "df": 75,
-      "degree": 27,
-      "weighted_degree": 298,
-      "degree_centrality": 0.1765,
-      "pagerank": 0.003968,
-      "betweenness": 1.2953,
-      "clustering": 0.8889
+      "df": 56,
+      "degree": 35,
+      "weighted_degree": 234,
+      "degree_centrality": 0.2288,
+      "pagerank": 0.003829,
+      "betweenness": 10.5073,
+      "clustering": 0.7933
     },
     {
       "id": 61,
@@ -699,21 +711,9 @@
       "degree": 43,
       "weighted_degree": 246,
       "degree_centrality": 0.281,
-      "pagerank": 0.00383,
-      "betweenness": 9.8866,
+      "pagerank": 0.003818,
+      "betweenness": 9.8858,
       "clustering": 0.7863
-    },
-    {
-      "id": 57,
-      "term": "hypothesis testing",
-      "kind": "curated",
-      "df": 55,
-      "degree": 35,
-      "weighted_degree": 231,
-      "degree_centrality": 0.2288,
-      "pagerank": 0.003813,
-      "betweenness": 10.5111,
-      "clustering": 0.7933
     },
     {
       "id": 64,
@@ -723,7 +723,7 @@
       "degree": 31,
       "weighted_degree": 242,
       "degree_centrality": 0.2026,
-      "pagerank": 0.003542,
+      "pagerank": 0.003529,
       "betweenness": 2.2787,
       "clustering": 0.9075
     },
@@ -731,11 +731,11 @@
       "id": 65,
       "term": "Bayesian model comparison",
       "kind": "curated",
-      "df": 43,
+      "df": 44,
       "degree": 27,
-      "weighted_degree": 225,
+      "weighted_degree": 229,
       "degree_centrality": 0.1765,
-      "pagerank": 0.003478,
+      "pagerank": 0.003504,
       "betweenness": 2.0096,
       "clustering": 0.8718
     },
@@ -747,7 +747,7 @@
       "degree": 22,
       "weighted_degree": 216,
       "degree_centrality": 0.1438,
-      "pagerank": 0.003403,
+      "pagerank": 0.003395,
       "betweenness": 1.5185,
       "clustering": 0.8701
     },
@@ -759,7 +759,7 @@
       "degree": 32,
       "weighted_degree": 214,
       "degree_centrality": 0.2092,
-      "pagerank": 0.003388,
+      "pagerank": 0.003379,
       "betweenness": 5.2171,
       "clustering": 0.8145
     },
@@ -771,7 +771,7 @@
       "degree": 30,
       "weighted_degree": 100,
       "degree_centrality": 0.1961,
-      "pagerank": 0.003347,
+      "pagerank": 0.003342,
       "betweenness": 130.6245,
       "clustering": 0.7172
     },
@@ -779,24 +779,24 @@
       "id": 58,
       "term": "posterior contraction",
       "kind": "curated",
-      "df": 51,
+      "df": 52,
       "degree": 32,
-      "weighted_degree": 198,
+      "weighted_degree": 202,
       "degree_centrality": 0.2092,
-      "pagerank": 0.003279,
-      "betweenness": 3.3864,
-      "clustering": 0.8488
+      "pagerank": 0.003307,
+      "betweenness": 3.3306,
+      "clustering": 0.8508
     },
     {
-      "id": 67,
+      "id": 68,
       "term": "reproducibility",
       "kind": "curated",
       "df": 42,
       "degree": 35,
       "weighted_degree": 177,
       "degree_centrality": 0.2288,
-      "pagerank": 0.003267,
-      "betweenness": 28.6183,
+      "pagerank": 0.003258,
+      "betweenness": 28.6158,
       "clustering": 0.7496
     },
     {
@@ -807,7 +807,7 @@
       "degree": 27,
       "weighted_degree": 215,
       "degree_centrality": 0.1765,
-      "pagerank": 0.003263,
+      "pagerank": 0.003251,
       "betweenness": 1.2955,
       "clustering": 0.9174
     },
@@ -819,7 +819,7 @@
       "degree": 35,
       "weighted_degree": 174,
       "degree_centrality": 0.2288,
-      "pagerank": 0.003191,
+      "pagerank": 0.003182,
       "betweenness": 12.4814,
       "clustering": 0.7597
     },
@@ -831,7 +831,7 @@
       "degree": 30,
       "weighted_degree": 172,
       "degree_centrality": 0.1961,
-      "pagerank": 0.003182,
+      "pagerank": 0.003175,
       "betweenness": 6.4906,
       "clustering": 0.7931
     },
@@ -839,35 +839,35 @@
       "id": 47,
       "term": "Bayesian network",
       "kind": "curated",
-      "df": 77,
+      "df": 78,
       "degree": 27,
-      "weighted_degree": 201,
+      "weighted_degree": 206,
       "degree_centrality": 0.1765,
-      "pagerank": 0.003121,
-      "betweenness": 2.7308,
+      "pagerank": 0.003156,
+      "betweenness": 2.73,
       "clustering": 0.8234
     },
     {
-      "id": 68,
+      "id": 69,
       "term": "effective sample size",
       "kind": "curated",
       "df": 40,
       "degree": 31,
       "weighted_degree": 179,
       "degree_centrality": 0.2026,
-      "pagerank": 0.003103,
+      "pagerank": 0.003095,
       "betweenness": 5.9899,
       "clustering": 0.7914
     },
     {
-      "id": 69,
+      "id": 67,
       "term": "credible interval",
       "kind": "curated",
-      "df": 40,
+      "df": 42,
       "degree": 35,
-      "weighted_degree": 178,
+      "weighted_degree": 184,
       "degree_centrality": 0.2288,
-      "pagerank": 0.003016,
+      "pagerank": 0.003064,
       "betweenness": 5.8543,
       "clustering": 0.8
     },
@@ -879,7 +879,7 @@
       "degree": 21,
       "weighted_degree": 156,
       "degree_centrality": 0.1373,
-      "pagerank": 0.002845,
+      "pagerank": 0.002839,
       "betweenness": 1.8501,
       "clustering": 0.8905
     },
@@ -891,7 +891,7 @@
       "degree": 26,
       "weighted_degree": 126,
       "degree_centrality": 0.1699,
-      "pagerank": 0.002749,
+      "pagerank": 0.002743,
       "betweenness": 6.1274,
       "clustering": 0.7169
     },
@@ -903,7 +903,7 @@
       "degree": 24,
       "weighted_degree": 111,
       "degree_centrality": 0.1569,
-      "pagerank": 0.002659,
+      "pagerank": 0.002649,
       "betweenness": 11.9519,
       "clustering": 0.7935
     },
@@ -915,7 +915,7 @@
       "degree": 22,
       "weighted_degree": 137,
       "degree_centrality": 0.1438,
-      "pagerank": 0.00263,
+      "pagerank": 0.002621,
       "betweenness": 0.0717,
       "clustering": 0.9827
     },
@@ -927,7 +927,7 @@
       "degree": 19,
       "weighted_degree": 148,
       "degree_centrality": 0.1242,
-      "pagerank": 0.002602,
+      "pagerank": 0.002596,
       "betweenness": 0.8704,
       "clustering": 0.9064
     },
@@ -939,7 +939,7 @@
       "degree": 24,
       "weighted_degree": 131,
       "degree_centrality": 0.1569,
-      "pagerank": 0.002484,
+      "pagerank": 0.002478,
       "betweenness": 1.3161,
       "clustering": 0.9167
     },
@@ -951,9 +951,21 @@
       "degree": 19,
       "weighted_degree": 113,
       "degree_centrality": 0.1242,
-      "pagerank": 0.002334,
+      "pagerank": 0.002329,
       "betweenness": 0.315,
       "clustering": 0.9591
+    },
+    {
+      "id": 87,
+      "term": "upper confidence bound",
+      "kind": "curated",
+      "df": 19,
+      "degree": 13,
+      "weighted_degree": 88,
+      "degree_centrality": 0.085,
+      "pagerank": 0.002322,
+      "betweenness": 0.8635,
+      "clustering": 0.8462
     },
     {
       "id": 81,
@@ -963,21 +975,9 @@
       "degree": 17,
       "weighted_degree": 106,
       "degree_centrality": 0.1111,
-      "pagerank": 0.002278,
+      "pagerank": 0.002274,
       "betweenness": 0.5086,
       "clustering": 0.9265
-    },
-    {
-      "id": 88,
-      "term": "upper confidence bound",
-      "kind": "curated",
-      "df": 18,
-      "degree": 13,
-      "weighted_degree": 83,
-      "degree_centrality": 0.085,
-      "pagerank": 0.002277,
-      "betweenness": 0.8635,
-      "clustering": 0.8462
     },
     {
       "id": 79,
@@ -987,7 +987,7 @@
       "degree": 23,
       "weighted_degree": 91,
       "degree_centrality": 0.1503,
-      "pagerank": 0.002239,
+      "pagerank": 0.002234,
       "betweenness": 1.0301,
       "clustering": 0.8854
     },
@@ -999,7 +999,7 @@
       "degree": 20,
       "weighted_degree": 99,
       "degree_centrality": 0.1307,
-      "pagerank": 0.002138,
+      "pagerank": 0.002133,
       "betweenness": 0.8249,
       "clustering": 0.8842
     },
@@ -1011,7 +1011,7 @@
       "degree": 19,
       "weighted_degree": 89,
       "degree_centrality": 0.1242,
-      "pagerank": 0.002107,
+      "pagerank": 0.002103,
       "betweenness": 0.8039,
       "clustering": 0.9006
     },
@@ -1023,7 +1023,7 @@
       "degree": 17,
       "weighted_degree": 93,
       "degree_centrality": 0.1111,
-      "pagerank": 0.002086,
+      "pagerank": 0.002081,
       "betweenness": 0.0147,
       "clustering": 0.9926
     },
@@ -1035,7 +1035,7 @@
       "degree": 16,
       "weighted_degree": 79,
       "degree_centrality": 0.1046,
-      "pagerank": 0.002063,
+      "pagerank": 0.002058,
       "betweenness": 0.1811,
       "clustering": 0.9167
     },
@@ -1047,7 +1047,7 @@
       "degree": 13,
       "weighted_degree": 57,
       "degree_centrality": 0.085,
-      "pagerank": 0.002023,
+      "pagerank": 0.002018,
       "betweenness": 1.2517,
       "clustering": 0.8333
     },
@@ -1059,7 +1059,7 @@
       "degree": 16,
       "weighted_degree": 77,
       "degree_centrality": 0.1046,
-      "pagerank": 0.001986,
+      "pagerank": 0.001981,
       "betweenness": 0.0974,
       "clustering": 0.9667
     },
@@ -1071,7 +1071,7 @@
       "degree": 14,
       "weighted_degree": 65,
       "degree_centrality": 0.0915,
-      "pagerank": 0.001922,
+      "pagerank": 0.001919,
       "betweenness": 0.6296,
       "clustering": 0.9121
     },
@@ -1083,19 +1083,19 @@
       "degree": 14,
       "weighted_degree": 75,
       "degree_centrality": 0.0915,
-      "pagerank": 0.001916,
+      "pagerank": 0.001913,
       "betweenness": 0.1755,
       "clustering": 0.9121
     },
     {
-      "id": 87,
+      "id": 88,
       "term": "p-value",
       "kind": "curated",
       "df": 18,
       "degree": 18,
       "weighted_degree": 69,
       "degree_centrality": 0.1176,
-      "pagerank": 0.001902,
+      "pagerank": 0.001898,
       "betweenness": 0.5727,
       "clustering": 0.8889
     },
@@ -1107,7 +1107,7 @@
       "degree": 9,
       "weighted_degree": 51,
       "degree_centrality": 0.0588,
-      "pagerank": 0.001822,
+      "pagerank": 0.001812,
       "betweenness": 0.0196,
       "clustering": 0.9722
     },
@@ -1119,7 +1119,7 @@
       "degree": 12,
       "weighted_degree": 58,
       "degree_centrality": 0.0784,
-      "pagerank": 0.001785,
+      "pagerank": 0.001781,
       "betweenness": 0.1015,
       "clustering": 0.9394
     },
@@ -1131,7 +1131,7 @@
       "degree": 15,
       "weighted_degree": 58,
       "degree_centrality": 0.098,
-      "pagerank": 0.001756,
+      "pagerank": 0.001754,
       "betweenness": 0.2274,
       "clustering": 0.9333
     },
@@ -1143,7 +1143,7 @@
       "degree": 15,
       "weighted_degree": 54,
       "degree_centrality": 0.098,
-      "pagerank": 0.001709,
+      "pagerank": 0.001706,
       "betweenness": 0.2936,
       "clustering": 0.9143
     },
@@ -1155,7 +1155,7 @@
       "degree": 9,
       "weighted_degree": 49,
       "degree_centrality": 0.0588,
-      "pagerank": 0.001693,
+      "pagerank": 0.001691,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -1167,7 +1167,7 @@
       "degree": 12,
       "weighted_degree": 48,
       "degree_centrality": 0.0784,
-      "pagerank": 0.001661,
+      "pagerank": 0.001658,
       "betweenness": 0.0167,
       "clustering": 0.9848
     },
@@ -1179,7 +1179,7 @@
       "degree": 13,
       "weighted_degree": 44,
       "degree_centrality": 0.085,
-      "pagerank": 0.001659,
+      "pagerank": 0.001657,
       "betweenness": 0.4254,
       "clustering": 0.8974
     },
@@ -1191,7 +1191,7 @@
       "degree": 13,
       "weighted_degree": 42,
       "degree_centrality": 0.085,
-      "pagerank": 0.001629,
+      "pagerank": 0.001627,
       "betweenness": 0.459,
       "clustering": 0.8333
     },
@@ -1203,7 +1203,7 @@
       "degree": 12,
       "weighted_degree": 38,
       "degree_centrality": 0.0784,
-      "pagerank": 0.001623,
+      "pagerank": 0.001622,
       "betweenness": 0.1216,
       "clustering": 0.9394
     },
@@ -1215,7 +1215,7 @@
       "degree": 11,
       "weighted_degree": 47,
       "degree_centrality": 0.0719,
-      "pagerank": 0.001613,
+      "pagerank": 0.001611,
       "betweenness": 0.0122,
       "clustering": 0.9818
     },
@@ -1227,7 +1227,7 @@
       "degree": 9,
       "weighted_degree": 30,
       "degree_centrality": 0.0588,
-      "pagerank": 0.001613,
+      "pagerank": 0.001611,
       "betweenness": 0.0147,
       "clustering": 0.9722
     },
@@ -1239,7 +1239,7 @@
       "degree": 14,
       "weighted_degree": 36,
       "degree_centrality": 0.0915,
-      "pagerank": 0.001579,
+      "pagerank": 0.001577,
       "betweenness": 0.3108,
       "clustering": 0.9011
     },
@@ -1251,7 +1251,7 @@
       "degree": 9,
       "weighted_degree": 42,
       "degree_centrality": 0.0588,
-      "pagerank": 0.001568,
+      "pagerank": 0.001566,
       "betweenness": 0.0122,
       "clustering": 0.9722
     },
@@ -1263,7 +1263,7 @@
       "degree": 6,
       "weighted_degree": 32,
       "degree_centrality": 0.0392,
-      "pagerank": 0.00153,
+      "pagerank": 0.001527,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -1275,7 +1275,7 @@
       "degree": 9,
       "weighted_degree": 27,
       "degree_centrality": 0.0588,
-      "pagerank": 0.001444,
+      "pagerank": 0.001443,
       "betweenness": 0.1061,
       "clustering": 0.8889
     },
@@ -1287,7 +1287,7 @@
       "degree": 8,
       "weighted_degree": 17,
       "degree_centrality": 0.0523,
-      "pagerank": 0.001354,
+      "pagerank": 0.001353,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -1299,7 +1299,7 @@
       "degree": 8,
       "weighted_degree": 16,
       "degree_centrality": 0.0523,
-      "pagerank": 0.001342,
+      "pagerank": 0.001341,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -1311,7 +1311,7 @@
       "degree": 6,
       "weighted_degree": 16,
       "degree_centrality": 0.0392,
-      "pagerank": 0.001328,
+      "pagerank": 0.001327,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -1323,7 +1323,7 @@
       "degree": 7,
       "weighted_degree": 14,
       "degree_centrality": 0.0458,
-      "pagerank": 0.001325,
+      "pagerank": 0.001324,
       "betweenness": 0.0172,
       "clustering": 0.9524
     },
@@ -1335,7 +1335,7 @@
       "degree": 2,
       "weighted_degree": 11,
       "degree_centrality": 0.0131,
-      "pagerank": 0.001309,
+      "pagerank": 0.001308,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -1347,7 +1347,7 @@
       "degree": 5,
       "weighted_degree": 13,
       "degree_centrality": 0.0327,
-      "pagerank": 0.001305,
+      "pagerank": 0.001304,
       "betweenness": 0.0208,
       "clustering": 0.9
     },
@@ -1362,6 +1362,18 @@
       "pagerank": 0.001299,
       "betweenness": 0.0,
       "clustering": 1.0
+    },
+    {
+      "id": 107,
+      "term": "hyperprior",
+      "kind": "curated",
+      "df": 7,
+      "degree": 5,
+      "weighted_degree": 12,
+      "degree_centrality": 0.0327,
+      "pagerank": 0.001294,
+      "betweenness": 0.0208,
+      "clustering": 0.9
     },
     {
       "id": 109,
@@ -1383,7 +1395,7 @@
       "degree": 3,
       "weighted_degree": 8,
       "degree_centrality": 0.0196,
-      "pagerank": 0.001278,
+      "pagerank": 0.001277,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -1395,7 +1407,7 @@
       "degree": 3,
       "weighted_degree": 10,
       "degree_centrality": 0.0196,
-      "pagerank": 0.001274,
+      "pagerank": 0.001273,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -1448,18 +1460,6 @@
       "clustering": 1.0
     },
     {
-      "id": 107,
-      "term": "hyperprior",
-      "kind": "curated",
-      "df": 6,
-      "degree": 3,
-      "weighted_degree": 6,
-      "degree_centrality": 0.0196,
-      "pagerank": 0.001239,
-      "betweenness": 0.0208,
-      "clustering": 0.6667
-    },
-    {
       "id": 116,
       "term": "coarse-to-fine",
       "kind": "curated",
@@ -1508,20 +1508,20 @@
       "clustering": 0.0
     },
     {
-      "id": 127,
-      "term": "TensorFlow Probability",
+      "id": 126,
+      "term": "convergence diagnosis",
       "kind": "curated",
       "df": 2,
       "degree": 1,
       "weighted_degree": 2,
       "degree_centrality": 0.0065,
-      "pagerank": 0.0012,
+      "pagerank": 0.001199,
       "betweenness": 0.0,
       "clustering": 0.0
     },
     {
-      "id": 126,
-      "term": "convergence diagnosis",
+      "id": 127,
+      "term": "TensorFlow Probability",
       "kind": "curated",
       "df": 2,
       "degree": 1,
@@ -2058,52 +2058,52 @@
       "edge_betweenness": 68.0706
     },
     {
-      "source": "framework",
-      "target": "hyperprior",
-      "weight": 2,
-      "edge_betweenness": 67.9589
-    },
-    {
       "source": "review",
       "target": "Surveys & Tutorials",
       "weight": 3,
-      "edge_betweenness": 67.2067
+      "edge_betweenness": 67.2062
     },
     {
       "source": "Bayesian inference",
       "target": "rstanarm",
       "weight": 2,
-      "edge_betweenness": 66.5184
+      "edge_betweenness": 66.7684
     },
     {
       "source": "Computational Methods",
       "target": "Indian buffet process",
       "weight": 2,
-      "edge_betweenness": 63.4127
+      "edge_betweenness": 63.5377
     },
     {
       "source": "MCMC",
       "target": "Indian buffet process",
       "weight": 2,
-      "edge_betweenness": 62.5873
+      "edge_betweenness": 62.4623
     },
     {
       "source": "Computational Methods",
       "target": "rstanarm",
       "weight": 2,
-      "edge_betweenness": 59.4816
+      "edge_betweenness": 59.2316
     },
     {
       "source": "survey",
       "target": "Surveys & Tutorials",
       "weight": 8,
-      "edge_betweenness": 58.7933
+      "edge_betweenness": 58.7938
     },
     {
       "source": "framework",
       "target": "research gap",
       "weight": 4,
       "edge_betweenness": 58.6895
+    },
+    {
+      "source": "Bayesian inference",
+      "target": "PPC",
+      "weight": 2,
+      "edge_betweenness": 54.6536
     }
   ]
 }

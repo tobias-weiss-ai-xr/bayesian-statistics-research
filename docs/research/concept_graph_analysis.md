@@ -1,21 +1,21 @@
 # Concept Graph Analysis
 
-**Generated:** 154 nodes, 2162 edges, 1 components, 1 communities (modularity -278.275). Edges = co-occurrence.
+**Generated:** 154 nodes, 2165 edges, 1 components, 1 communities (modularity -280.359). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.0919, degree 116, df 2322
-- **Bayesian inference** — PR 0.0528, degree 101, df 1339
-- **Computational Methods** — PR 0.0506, degree 96, df 1418
-- **Inference & Posterior Estimation** — PR 0.0447, degree 94, df 1531
-- **Markov chain Monte Carlo** — PR 0.0415, degree 94, df 961
-- **likelihood** — PR 0.0341, degree 97, df 763
-- **uncertainty quantification** — PR 0.0313, degree 85, df 698
-- **MCMC** — PR 0.0310, degree 94, df 616
-- **Bayesian Deep Learning** — PR 0.0287, degree 72, df 1038
-- **variational inference** — PR 0.0236, degree 74, df 515
-- **dataset** — PR 0.0230, degree 93, df 475
-- **evidence** — PR 0.0228, degree 89, df 503
+- **framework** — PR 0.0917, degree 116, df 2332
+- **Bayesian inference** — PR 0.0530, degree 102, df 1350
+- **Computational Methods** — PR 0.0504, degree 96, df 1418
+- **Inference & Posterior Estimation** — PR 0.0447, degree 94, df 1540
+- **Markov chain Monte Carlo** — PR 0.0414, degree 94, df 963
+- **likelihood** — PR 0.0344, degree 98, df 773
+- **uncertainty quantification** — PR 0.0312, degree 85, df 700
+- **MCMC** — PR 0.0309, degree 94, df 617
+- **Bayesian Deep Learning** — PR 0.0284, degree 72, df 1038
+- **variational inference** — PR 0.0235, degree 74, df 515
+- **evidence** — PR 0.0231, degree 89, df 518
+- **dataset** — PR 0.0229, degree 93, df 477
 
 ## Bridge nodes (high betweenness — connect clusters)
 
@@ -39,9 +39,9 @@
 - framework ↔ coarse-to-fine (weight 3, EB 76.5)
 - dataset ↔ literature review (weight 2, EB 69.6883)
 - framework ↔ contextual bandit (weight 2, EB 68.0706)
-- framework ↔ hyperprior (weight 2, EB 67.9589)
-- review ↔ Surveys & Tutorials (weight 3, EB 67.2067)
-- Bayesian inference ↔ rstanarm (weight 2, EB 66.5184)
+- review ↔ Surveys & Tutorials (weight 3, EB 67.2062)
+- Bayesian inference ↔ rstanarm (weight 2, EB 66.7684)
+- Computational Methods ↔ Indian buffet process (weight 2, EB 63.5377)
 
 ## Communities (clusters of related concepts)
 
