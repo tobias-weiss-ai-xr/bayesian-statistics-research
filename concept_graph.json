@@ -58,7 +58,7 @@
       "id": 9,
       "term": "evidence",
       "kind": "curated",
-      "df": 518
+      "df": 517
     },
     {
       "id": 10,
@@ -70,7 +70,7 @@
       "id": 11,
       "term": "Model Selection & Averaging",
       "kind": "taxonomy",
-      "df": 484
+      "df": 483
     },
     {
       "id": 12,
@@ -524,15 +524,15 @@
     },
     {
       "id": 87,
-      "term": "upper confidence bound",
+      "term": "p-value",
       "kind": "curated",
       "df": 19
     },
     {
       "id": 88,
-      "term": "p-value",
+      "term": "upper confidence bound",
       "kind": "curated",
-      "df": 18
+      "df": 19
     },
     {
       "id": 89,
@@ -1219,7 +1219,7 @@
     {
       "source": 9,
       "target": 11,
-      "weight": 194
+      "weight": 193
     },
     {
       "source": 9,
@@ -1273,8 +1273,8 @@
     },
     {
       "source": 0,
-      "target": 88,
-      "weight": 2
+      "target": 87,
+      "weight": 3
     },
     {
       "source": 1,
@@ -1298,8 +1298,8 @@
     },
     {
       "source": 1,
-      "target": 88,
-      "weight": 2
+      "target": 87,
+      "weight": 3
     },
     {
       "source": 6,
@@ -1318,7 +1318,7 @@
     },
     {
       "source": 6,
-      "target": 88,
+      "target": 87,
       "weight": 5
     },
     {
@@ -1328,7 +1328,7 @@
     },
     {
       "source": 9,
-      "target": 88,
+      "target": 87,
       "weight": 11
     },
     {
@@ -1338,12 +1338,12 @@
     },
     {
       "source": 22,
-      "target": 88,
+      "target": 87,
       "weight": 9
     },
     {
       "source": 57,
-      "target": 88,
+      "target": 87,
       "weight": 4
     },
     {
@@ -5053,7 +5053,7 @@
     },
     {
       "source": 0,
-      "target": 87,
+      "target": 88,
       "weight": 9
     },
     {
@@ -5068,7 +5068,7 @@
     },
     {
       "source": 1,
-      "target": 87,
+      "target": 88,
       "weight": 2
     },
     {
@@ -5083,7 +5083,7 @@
     },
     {
       "source": 74,
-      "target": 87,
+      "target": 88,
       "weight": 4
     },
     {
@@ -6038,7 +6038,7 @@
     },
     {
       "source": 14,
-      "target": 87,
+      "target": 88,
       "weight": 16
     },
     {
@@ -6048,7 +6048,7 @@
     },
     {
       "source": 15,
-      "target": 87,
+      "target": 88,
       "weight": 12
     },
     {
@@ -6058,7 +6058,7 @@
     },
     {
       "source": 33,
-      "target": 87,
+      "target": 88,
       "weight": 9
     },
     {
@@ -6068,7 +6068,7 @@
     },
     {
       "source": 55,
-      "target": 87,
+      "target": 88,
       "weight": 8
     },
     {
@@ -6077,7 +6077,7 @@
       "weight": 7
     },
     {
-      "source": 87,
+      "source": 88,
       "target": 106,
       "weight": 7
     },
@@ -6643,13 +6643,13 @@
     },
     {
       "source": 11,
-      "target": 88,
+      "target": 87,
       "weight": 11
     },
     {
       "source": 17,
-      "target": 88,
-      "weight": 4
+      "target": 87,
+      "weight": 5
     },
     {
       "source": 22,
@@ -6658,12 +6658,12 @@
     },
     {
       "source": 42,
-      "target": 88,
+      "target": 87,
       "weight": 3
     },
     {
       "source": 65,
-      "target": 88,
+      "target": 87,
       "weight": 2
     },
     {
@@ -6688,7 +6688,7 @@
     },
     {
       "source": 19,
-      "target": 87,
+      "target": 88,
       "weight": 10
     },
     {
@@ -7213,7 +7213,7 @@
     },
     {
       "source": 4,
-      "target": 87,
+      "target": 88,
       "weight": 2
     },
     {
@@ -10573,7 +10573,7 @@
     },
     {
       "source": 20,
-      "target": 87,
+      "target": 88,
       "weight": 3
     },
     {
@@ -10778,12 +10778,12 @@
     },
     {
       "source": 52,
-      "target": 88,
+      "target": 87,
       "weight": 2
     },
     {
       "source": 62,
-      "target": 88,
+      "target": 87,
       "weight": 2
     },
     {
@@ -10813,7 +10813,7 @@
     },
     {
       "source": 32,
-      "target": 87,
+      "target": 88,
       "weight": 4
     },
     {
@@ -11168,7 +11168,7 @@
     },
     {
       "source": 2,
-      "target": 88,
+      "target": 87,
       "weight": 2
     },
     {
@@ -11293,7 +11293,7 @@
     },
     {
       "source": 13,
-      "target": 88,
+      "target": 87,
       "weight": 2
     },
     {
@@ -11618,12 +11618,12 @@
     },
     {
       "source": 18,
-      "target": 88,
+      "target": 87,
       "weight": 2
     },
     {
       "source": 15,
-      "target": 88,
+      "target": 87,
       "weight": 2
     },
     {
@@ -11648,7 +11648,7 @@
     },
     {
       "source": 24,
-      "target": 88,
+      "target": 87,
       "weight": 2
     },
     {
@@ -11658,7 +11658,7 @@
     },
     {
       "source": 68,
-      "target": 88,
+      "target": 87,
       "weight": 2
     },
     {
@@ -11717,7 +11717,7 @@
       "weight": 2
     },
     {
-      "source": 87,
+      "source": 88,
       "target": 92,
       "weight": 2
     },
@@ -11755,6 +11755,6 @@
   "stats": {
     "concepts": 154,
     "edges": 2165,
-    "papers": 5804
+    "papers": 5803
   }
 }

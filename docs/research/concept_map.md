@@ -1,6 +1,6 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 154 concepts, 2165 relationships from 5804 papers. Edges = co-occurrence (shared papers).
+**Generated:** 154 concepts, 2165 relationships from 5803 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
@@ -15,9 +15,9 @@
 | likelihood | curated | 773 |
 | uncertainty quantification | curated | 700 |
 | MCMC | curated | 617 |
-| evidence | curated | 518 |
+| evidence | curated | 517 |
 | variational inference | curated | 515 |
-| Model Selection & Averaging | taxonomy | 484 |
+| Model Selection & Averaging | taxonomy | 483 |
 | Hierarchical & Multilevel Models | taxonomy | 481 |
 | dataset | curated | 477 |
 | Bayesian optimization | curated | 462 |
@@ -151,7 +151,7 @@
 ### evidence
 
 - framework — 206 shared paper(s)
-- Model Selection & Averaging — 194 shared paper(s)
+- Model Selection & Averaging — 193 shared paper(s)
 - Bayes factor — 120 shared paper(s)
 - likelihood — 104 shared paper(s)
 - Bayesian inference — 97 shared paper(s)
@@ -173,7 +173,7 @@
 ### Model Selection & Averaging
 
 - Bayes factor — 245 shared paper(s)
-- evidence — 194 shared paper(s)
+- evidence — 193 shared paper(s)
 - framework — 154 shared paper(s)
 - model selection — 144 shared paper(s)
 - consistent — 80 shared paper(s)

@@ -173,14 +173,14 @@
       "term": "evidence",
       "kind": "curated",
       "seed": true,
-      "df": 518,
+      "df": 517,
       "match": {
         "type": "text",
         "forms": [
           "evidence"
         ]
       },
-      "papers": 518,
+      "papers": 517,
       "top_cells": [
         "model-selection/method",
         "inference/method",
@@ -211,7 +211,7 @@
       "term": "Model Selection & Averaging",
       "kind": "taxonomy",
       "seed": true,
-      "df": 484,
+      "df": 483,
       "match": {
         "type": "field",
         "field": "category",
@@ -221,9 +221,9 @@
         "model-selection/method",
         "model-selection/theory",
         "model-selection/evaluation",
-        "model-selection/application"
+        "model-selection/development"
       ],
-      "papers": 484
+      "papers": 483
     },
     {
       "term": "Hierarchical & Multilevel Models",
@@ -1645,6 +1645,25 @@
       ]
     },
     {
+      "term": "p-value",
+      "kind": "curated",
+      "seed": true,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "p-value"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "model-selection/method",
+        "inference/method",
+        "model-selection/theory",
+        "applications/theory"
+      ]
+    },
+    {
       "term": "upper confidence bound",
       "kind": "curated",
       "seed": true,
@@ -1661,25 +1680,6 @@
         "nonparametric/method",
         "inference/method",
         "deep-bayesian/method"
-      ]
-    },
-    {
-      "term": "p-value",
-      "kind": "curated",
-      "seed": true,
-      "df": 18,
-      "match": {
-        "type": "text",
-        "forms": [
-          "p-value"
-        ]
-      },
-      "papers": 18,
-      "top_cells": [
-        "model-selection/method",
-        "model-selection/theory",
-        "inference/method",
-        "applications/theory"
       ]
     },
     {
