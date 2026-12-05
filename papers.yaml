@@ -171963,3 +171963,1128 @@ papers:
     gauge theory, a model trained at $L=8$ for couplings from $β=6$ to $16$ samples
     lattices up to $L=32$ without retraining. The model reproduces the exact Wilson
     loops up to area $16$.
+- title: Unveiling the mutual inclination distribution in astrometric surveys
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.22454v1
+  category: hierarchical
+  subcategory: method
+  authors:
+  - Jean-Baptiste Delisle
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Mutual inclination in three (or more) body systems (triple stars, circumbinary
+    planets, multi-planetary systems, etc.) is a tracer of their formation and evolution.
+    Gaia Data Release 4 will provide for the first time a catalog of orbital solutions
+    for three-body systems. Because astrometry is only sensitive to the motion in
+    the plane of the sky, there is a degeneracy in the orbital solutions leading to
+    two possible solutions for the mutual inclination in three-body systems. We propose
+    a hierarchical Bayesian framework to circumvent this degeneracy and unveil the
+    mutual inclination distribution in the population. We tested our methods on simulated
+    datasets, and showed that it reliably recovered the injected mutual inclination
+    distributions in various cases. The method is thus promising for the statistical
+    analysis of Gaia DR4 three-body systems.
+- title: Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.02128v1
+  category: hierarchical
+  subcategory: method
+  authors:
+  - Tomoya Wakayama
+  - Sudipto Banerjee
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Hierarchical Bayesian inference often requires repeating expensive integrations
+    over group-specific local parameters whenever data groups are added, removed,
+    or recombined, or when hyperpriors are revised. This paper introduces Coherent
+    Amortized Marginal Evidence Learning (CAMEL), a framework that preserves and reuses
+    group-level calculations by learning a finite-dimensional basis expansion of each
+    group's log integrated likelihood (group evidence) modulo additive constants.
+    CAMEL maps each group to a coefficient vector; these vectors aggregate strictly
+    through vector addition, enabling exact batch or sequential group addition, leave-one-out
+    group deletion, partition merging, and hyperprior updates without re-evaluating
+    neural encoders or recomputing lower-level integrals. We characterize the information
+    required for exact posterior reconstruction, proving that identifying the group
+    log integrated likelihood up to an additive constant is necessary and sufficient
+    for exact reanalysis under arbitrary admissible hyperpriors. To manage how approximation
+    errors accumulate across many groups, we provide asymptotic theoretical assurances
+    based on hyperparameter score gradients, establishing conditions under which the
+    approximate hyperposterior converges in total variation to the exact hyperposterior
+    with an identical Bernstein-von Mises limit. Empirical evaluations on replicated
+    spatial Gaussian processes and agricultural uniformity trial applications demonstrate
+    that CAMEL accurately recovers exact hyperposteriors and preserves downstream
+    inferences under flexible model and data reanalyses.
+- title: Averaging Conditional Treatment Effects within Strata via Bayesian Partial
+    Pooling of Covariate Distributions
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.01966v1
+  category: hierarchical
+  subcategory: method
+  authors:
+  - Tomohiro Ohigashi
+  - Shonosuke Sugasawa
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Estimating stratum-specific average treatment effects through standardization
+    involves averaging conditional treatment effects over the corresponding covariate
+    distributions. In strata with few observations, empirical and Bayesian bootstrap
+    estimates of these distributions can be imprecise, whereas indiscriminate pooling
+    across strata may mask distributional heterogeneity. To address this difficulty,
+    we propose a Bayesian latent cluster mixture (LCM) model for partial pooling of
+    covariate distributions across strata by sharing mixture components while allowing
+    each stratum to have its own mixing proportions. This representation permits information
+    borrowing while accommodating differences among strata. The covariate distribution
+    model can be fitted separately from the outcome regression, and posterior uncertainty
+    from both is incorporated into standardization. We compare LCM with the empirical
+    distribution, Bayesian bootstrap, and hierarchical Bayesian bootstrap in simulations
+    with a known treatment effect function and with estimated outcome regressions,
+    including Bayesian additive regression trees. LCM often reduces root mean squared
+    error in sparsely populated strata, although gains depend on the underlying distributional
+    structure and nominal credible interval coverage is not consistently attained.
+    An application to right heart catheterization data illustrates cross-stratum information
+    sharing in an observational study with 15 unequally sized strata, although LCM
+    does not uniformly produce narrower credible intervals. These findings suggest
+    that LCM is a complementary approach for estimating stratum-specific covariate
+    distributions, while highlighting the context-dependent benefits of information
+    borrowing.
+- title: Classification through a Bayesian Latent Score Model for Multivariate Functional
+    Data with Application to Autism Spectrum Disorder Scoring
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.04271v1
+  category: hierarchical
+  subcategory: method
+  authors:
+  - Irina Kondaurova
+  - Jeremy T. Gaskins
+  - Gregory Barnes
+  - Dan O. Popa
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Automated classification of autism spectrum disorder (ASD) from facial-expression
+    trajectories is a challenging task due to complex temporal dependence structures
+    and limited sample sizes in biomedical studies. We propose a hierarchical Bayesian
+    functional modeling framework for classification of multivariate functional data
+    arising from human-robot interaction (HRI) experiments. The model represents facial
+    action unit (AU) intensity trajectories through a low-dimensional latent structure
+    that separates population-level functional patterns from subject-specific latent
+    traits while accounting for AU- and emotion-specific dependence. To address computational
+    challenges, parameter estimation is performed using a Variational Bayes algorithm.
+    Classification is conducted through an embedded logistic regression layer defined
+    on the latent trait space, producing interpretable subject-level ASD probability
+    estimates. These estimates can be further used for classification or ASD risk
+    stratification. Soft orthonormalization priors are incorporated to improve identifiability
+    and numerical stability of the latent loading functions. Simulation studies demonstrate
+    that the proposed framework consistently outperforms a standard logistic regression
+    classifier that uses functional principal component scores across multiple signal
+    strengths and latent dimensions. It is also robust to misspecification of the
+    latent dimension. Application to an HRI dataset further demonstrates that our
+    latent representations capture complex facial-expression variability associated
+    with ASD. Overall, the proposed framework provides a flexible and interpretable
+    Bayesian approach for classification of multivariate functional biomedical data.
+- title: 'Perceived Effectiveness of Social Debt Mitigation Measures: A Preliminary
+    Vignette-Based Survey'
+  date: 2026-10
+  url: https://arxiv.org/abs/2611.23263v1
+  category: hierarchical
+  subcategory: method
+  authors:
+  - Philipp M. Zähl
+  - Tom Siegel
+  - Robin Kha
+  - Chaitanya Chikkala
+  - Zoé Lermusiaux
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Software engineering is a socio-technical discipline in which unresolved
+    social and organizational problems accumulate as social debt, gradually eroding
+    collaboration and project health. The literature offers a solid vocabulary for
+    these problems but says little about which countermeasures practitioners consider
+    effective. We address this gap with a vignette-based survey: six social debt problem
+    dimensions (Organizational Silo, Newcomer Isolation, Communication Breakdown,
+    Knowledge Bottleneck, Cultural and Geographical Distance, Psychological Safety
+    Deficit) were presented as realistic team scenarios, and 23 IT professionals and
+    advanced students rated 41 literature-derived mitigation measures. Rankings were
+    analyzed with paired t-tests and a hierarchical Bayesian model that accounts for
+    the within-subject design and yields, for each measure, the probability of being
+    the best option in its scenario. Only for Communication Breakdown is the answer
+    unambiguous: consolidating communication into a single primary channel is almost
+    certainly preferred (P(best)=0.91). For the other five dimensions, the model identifies
+    favorites with moderate evidence (P(best) between 0.38 and 0.58), such as structured
+    knowledge transfer and blameless retrospectives. Across scenarios, structural
+    measures that change how information, decisions, and knowledge are organized were
+    rated higher than role-based or attitudinal measures (by 0.3 to 0.4 scale points),
+    although not in every scenario. Given the small convenience sample, the results
+    are exploratory, but they offer software engineering managers an evidence-graded
+    starting point for selecting mitigation measures.'
+- title: 'The vertex deviation of young giants with Gaia DR4: Two types of spiral
+    arm in the Milky Way disc?'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.06229v1
+  category: hierarchical
+  subcategory: method
+  authors:
+  - Natsuki Funakoshi
+  - Daisuke Kawata
+  - Brian Thorsbro
+  - George M. Seabroke
+  - Aisha S. Almannaei
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The nature of the spiral arms of the Milky Way is still under debate.
+    The vertex deviation, $l_{\mathrm{v}}$, measures the tilt of the velocity ellipse
+    in the radial--azimuthal velocity plane and provides a critical test of spiral-arm
+    models. Classical density-wave theory predicts that $l_{\mathrm{v}}$ changes sign
+    both near arm density maxima and in inter-arm regions. In simulations with dynamic/transient
+    spiral arms, this pattern of sign changes is not always seen, and $l_{\mathrm{v}}$
+    near arm density maxima can be positive, negative, or close to zero. Using 12,899
+    young giants with \textit{Gaia} DR4, we map $l_{\mathrm{v}}$ in the Milky Way
+    disc with a hierarchical Bayesian forward model, and compare the map with the
+    over-density of young giants and with the spiral arms traced by high-mass star-forming
+    regions. We find that the relation between $l_{\mathrm{v}}$ and the spiral structure
+    differs with Galactocentric radius. In the outer disc, at $R \gtrsim 10$ kpc,
+    $l_{\mathrm{v}}$ does not show the behaviour expected for density waves: it is
+    positive at the Perseus arm and negative at the Outer arm. This is consistent
+    with dynamic/transient spiral arm picture. In contrast, in the inner disc, at
+    $R \approx 7$-$9.5$ kpc, $l_{\mathrm{v}}$ appears to change sign as expected for
+    density waves. These results suggest that density-wave-like and dynamic-arm-like
+    behaviour coexist in the Milky Way disc depending on radius.'
+- title: Information Borrowing by the Benjamini-Hochberg Procedure in Basket Trials
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.02090v1
+  category: hierarchical
+  subcategory: method
+  authors:
+  - David Azriel
+  - Yosef Rinott
+  - Martin Posch
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Basket trials are multi-arm experiments that evaluate a common targeted
+    therapy across multiple indications that share a biological characteristic. This
+    setting often creates a scientific expectation that the treatment will be effective
+    in many of the indications or ineffective in most of them, motivating procedures
+    that borrow evidence across baskets to improve efficiency in small-sample settings.
+    Specifically, borrowing occurs when strong evidence of a positive treatment effect
+    in a significant number of arms increases the likelihood that borderline arms
+    will also be classified as positive, whereas weak evidence across many arms has
+    the opposite effect. Simon's classic two-stage design minimizes the required sample
+    size under constraints on the significance level and power for testing a single
+    hypothesis. We consider a generalization of Simon's two-stage optimal design to
+    the case of multiple correlated arms. We evaluate several multiple-testing two-stage
+    procedures and demonstrate that a design combining Simon's approach with the Benjamini-Hochberg
+    (BH) multiple hypothesis testing procedure effectively borrows strength across
+    arms while preserving the desired significance level and power. In the existing
+    literature, borrowing strength is typically achieved through hierarchical Bayesian
+    models that a priori impose correlations among the parameters representing the
+    treatment's success probabilities across arms. Such procedures tend to require
+    complex computations of posteriors and, for small samples, rely on prior assumptions.
+    Our frequentist approach provides a practical alternative for the design and analysis
+    of basket trials that is well suited to the small sample sizes that commonly characterize
+    basket trials.
+- title: 'GW231123: lensed, or just flexible?'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37154v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Iuliu Cuceu
+  - Marie Anne Bizouard
+  - Nelson Christensen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: GW231123 is the most massive binary black hole merger observed, exhibiting
+    strong waveform-model degeneracies and Bayes factors up to $10^5$ favoring gravitational
+    lensing. Comparing four precessing waveform models with and without overlapping
+    lensed images, we find that lensing collapses the evidence range between models
+    from $4.35$ to $0.27$ decades. Simulated unlensed signals reproduce these Bayes
+    factors and lower inferred spins by absorbing waveform mismatch and Occam penalties.
+    Due to waveform systematics, the data cannot establish that GW231123 is lensed.
+- title: 'Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet
+    Atmospheres'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.38159v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Nicolas Waehner
+  - Carolina Cuesta-Lazaro
+  - Daniel Muthukrishna
+  - Ana Glidden
+  - Cecilia Garraffo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The search for life on other planets hinges on a single number: the statistical
+    significance of a biosignature gas detection. Quantifying it robustly is hard:
+    signals may sit close to the noise level, different molecules overlap in wavelength,
+    and the Bayesian analysis needed to account for every plausible absorber becomes
+    intractable as the number of free parameters grows, with nested sampling, the
+    standard tool, becoming impractical beyond roughly 30 parameters. In practice,
+    simpler models are used instead, at the risk of spurious detections. Here, we
+    introduce a scalable machine learning alternative to nested sampling for Bayesian
+    model comparison in exoplanet atmosphere retrieval: a Savage-Dickey density ratio
+    (SDDR) method based on Neural Ratio Estimation (NRE). A single network returns
+    both the marginalized posterior of a given molecule and the Bayes factor $K$ for
+    its presence, even when marginalizing over many other parameters. We compare it
+    to three alternative neural estimators, Flow Matching, Evidence Networks, and
+    SDDR with Neural Posterior Estimation (NPE), and find it to be significantly more
+    accurate. In a controlled three-parameter scenario where the true Bayes factor
+    is known, SDDR-NRE has the lowest error and stays calibrated up to $\ln K = 10$,
+    while the alternatives break down at or before $\ln K \approx 5$. It then scales
+    to a twenty-one-parameter atmosphere, where it reproduces the nested sampling
+    posteriors and recovers $\ln K$ with an RMSE of $0.99$ nats in about 5 ms per
+    spectrum, against a nested sampling reference whose own runs disagree by $0.61$
+    nats and take 2.5-11 hours per spectrum. This method is a step towards detection
+    significances that account for every plausible absorber, and for the robust detection
+    of life on other planets.'
+- title: Rapid Equation of State Inference from Multiprobe Datasets
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.24664v2
+  category: model-selection
+  subcategory: method
+  authors:
+  - Tamal RoyChowdhury
+  - Anarya Ray
+  - Jolien Creighton
+  - Shaon Ghosh
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Fully constraining the neutron star equation of state requires combining
+    observations from various channels that probe different density regimes. We perform
+    a joint multiprobe inference of the equation of state using gravitational-wave
+    observations from binary neutron star mergers, NICER mass-radius measurements
+    of X-ray pulsars, and radio timing mass measurements of massive pulsars. We constrain
+    the parametrized equation of state and perform Bayesian model selection among
+    a set of candidate equations of state. The joint analysis yields a radius of $R_{1.4}
+    = 11.93^{+1.02}_{-0.83} \, \rm km$ for a canonical $1.4 \, M_\odot$ neutron star,
+    and a maximum non-rotating neutron star mass of $M_{\rm max} = 2.31^{+0.23}_{-0.23}
+    \, M_\odot$ with $90\%$ credible intervals. Gravitational-wave and NICER observations
+    constrain the equation of state at low to intermediate densities, while massive
+    pulsar observations constrain it at high densities by requiring the equation of
+    state to support the observed neutron star masses. We find no simple correlation
+    between the stiffness of an equation of state and Bayesian evidence across different
+    observational probes.
+- title: 'Gravitational Waves Population Study for Testing Kerr Hypothesis: Are Non-Kerr
+    Deformations Universal or Source-Dependent?'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.22725v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Debtroy Das
+  - Swarnim Shashank
+  - Cosimo Bambi
+  - Yi-Ming Hu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Gravitational-wave observations of binary black hole mergers can test
+    the Kerr black hole hypothesis in the strong-field and dynamical regime. In our
+    previous works, we constrained the deformation parameters $α_{13}$ and $ε_3$ of
+    the Johannsen metric using individual inspiral-dominated events from GWTC-3 and
+    GWTC-4 and found no evidence of deviations from the Kerr solution. Here we combine
+    17 of these events to test whether black holes are Kerr, share a common non-zero
+    deformation, or have deformations that vary from source to source. We first estimate
+    the Savage--Dickey Bayes factor of each event, and we test how it depends on the
+    prior range and on the removal of single events. We then combine the event likelihoods
+    assuming a universal deformation, yielding a tighter joint constraint. Next, we
+    perform a simple hierarchical analysis by assuming that the event-level deformation
+    parameters are drawn from a population with mean $μ$ and intrinsic scatter $σ$.
+    A universal deformation is constrained to $α_{13}=-0.01^{+0.14}_{-0.12}$ and $ε_3=0.06^{+0.59}_{-0.54}$.
+    The means from the population are consistent with zero for both parameters, and
+    the scatter is not resolved by the current data. Our results are consistent with
+    the Kerr hypothesis, but they cannot yet distinguish a shared deformation from
+    a source-dependent one.
+- title: Tight bound on nanohertz Gravitational-Wave Background with 17.6 years of
+    Fermi-LAT data
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.35404v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Zi-Qing Xia
+  - Xiaoyuan Huang
+  - Qiang Yuan
+  - Yi-Zhong Fan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: With 17.6 yr of Fermi-LAT Gamma-ray Pulsar Timing Array (GPTA) data, spanning
+    October 2008 to June 2026, we construct four datasets with different observing
+    cadences and perform Bayesian analyses to search for a stochastic gravitational-wave
+    background (GWB) with the Hellings-Downs spatial correlation pattern, adopting
+    a fixed spectral index of $γ=13/3$, corresponding to the standard supermassive
+    black hole binary background. All four datasets yield Bayes factors close to unity,
+    indicating no strong statistical preference for either the GWB model or the null
+    hypothesis. We therefore place a 95\% upper limit on the strain amplitude of $A_{\rm
+    GWB}&lt;3.72\times10^{-15}$ at a reference frequency of $1\,{\rm yr}^{-1}$, using
+    the 122-day observing cadence. This improves the previous GPTA limit from the
+    12.5 yr dataset by a factor of approximately 2.7, and challenges the GWB amplitude
+    reported by MeerKAT PTA in 2025. The projected time for the GPTA to reach the
+    common amplitude range inferred by NANOGrav/EPTA/PPTA/CPTA experiments in 2023
+    is brought forward from 2030 to mid-2027. Our results demonstrate the rapidly
+    growing sensitivity of GPTA and its key role as a complementary probe of the nanohertz
+    GWB.
+- title: Multichannel ringdown spectroscopy with greybody factors
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.03836v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Romeo Felice Rosato
+  - Paolo Pani
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Greybody factors of Kerr black holes accurately describe the frequency-domain
+    ringdown amplitude of binary black-hole mergers, forming the basis of the recently
+    proposed GreyRing model for ringdown analyses. Here we extend this framework to
+    multiple angular channels. First, we perform a multimode frequency-domain analysis
+    of GW250114 including the $(4,4)$ multipole alongside the dominant $(2,2)$ one.
+    Including the $(4,4)$ multipole yields Bayes factors $\log_{10} B\simeq0.5$-$1.45$
+    for lower frequency cutoffs between $120$ and $160\,$Hz. When the two multipoles
+    are given independent remnant parameters, the mass and spin inferred from the
+    $(4,4)$ are broad but consistent with those from the $(2,2)$. Second, we incorporate
+    the spin-induced mixing between spin-weighted spherical and spheroidal harmonics.
+    The mixing matrix is completely fixed by the remnant mass and spin and introduces
+    no additional free parameters. Including the mixing reduces the mismatch between
+    the model and the spherical $(3,2)$ and $(4,3)$ multipoles from $O(10^{-2})$ to
+    $O(10^{-5})$ and $O(10^{-4})$, respectively. Finally, we discuss a reflectivity-enhanced
+    mixing mechanism for highly spinning remnants, where a subdominant spheroidal
+    mode leaves a visible imprint on the high-frequency spectrum of the dominant spherical
+    $(2,2)$ multipole.
+- title: 'Features investigated: A detailed study of axion monodromy inflation using
+    CLiENT'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.27265v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Steen Hannestad
+  - Rasmus Lumbye
+  - Andreas Nygaard
+  - Thomas Tram
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We investigate features in the primordial power spectrum from inflation,
+    specifically those predicted by the axion monodromy model, using recent observational
+    data. In order to compute posteriors, profile likelihoods and Bayesian evidence
+    accurately for the complex likelihood surfaces arising in this model we have used
+    the CLiENT emulator framework. As our data combinations we use both a "conservative"
+    set consisting of Planck PR4 temperature, polarisation and lensing data together
+    with DESI DR2 BAO and Pantheon+ supernovae, and a more "aggressive" set which
+    also includes small-scale CMB data from ACT and SPT. We find no robust oscillatory
+    feature in current data. With the conservative data the best fit lies at a frequency
+    $ω\simeq 51$ and lowers $χ^2$ by 10.1 relative to a featureless spectrum. However,
+    this feature is disfavoured by the more aggressive data combination, whose best
+    fit lies at $ω\simeq 31$ and lowers $χ^2$ by 7.4. Fits to featureless data are
+    known to give similar improvements, and the Akaike information criterion, the
+    Bayes factors and the look-elsewhere effect all indicate that neither improvement
+    is significant. The amplitude is limited to $A_\mathrm{osc} &lt; 0.056$ and $A_\mathrm{osc}
+    &lt; 0.062$ (95%) for the two datasets. The emulators reproduce the true log-likelihood
+    at samples of their posteriors with rms errors of 0.07 and 0.16, and the profile
+    likelihoods are calculated with the true likelihood, using the profile capability
+    of CLiENT.
+- title: Interpreting JWST UV luminosity functions and angular correlation functions
+    via a "universal language" for high-redshift galaxies
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.18850v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Ivan Nikolić
+  - Andrei Mesinger
+  - Steven G. Murray
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The James Webb Space Telescope (JWST) found more bright $z\gtrsim10$
+    galaxies than expected before its launch. No consensus has emerged on whether
+    difficulties in reproducing them stem from missing physics, simplifying assumptions
+    that break down at the highest redshifts, or model mis-calibration. This is complicated
+    because most galaxy models cannot be compared like-to-like, and models invoking
+    different physical processes can make similar predictions for compressed summaries
+    such as ultraviolet luminosity functions (UV LFs). Here we describe galaxy populations
+    in a universal language: a chain of physically and empirically motivated conditional
+    distributions linking halo mass, stellar mass, star formation rate and UV magnitude,
+    defined consistently across models and data. We build a broad prior from fits
+    to five hydrodynamic simulations, which predict very different high-redshift galaxy
+    populations. We infer the parameters of this flexible galaxy model from $z&gt;6$
+    JWST observations of UV LFs and angular correlation functions (ACFs). Including
+    the mass-complete ACFs disfavors a large scatter around the stellar-to-halo mass
+    relation (SHMR). With simulation-based priors, the star-forming main sequence
+    (SFMS) is described by a star-formation timescale of about one halo dynamical
+    time, and the scatter around the SFMS increases toward lower stellar masses. The
+    SFMS scatter is the main source of stochasticity in UV magnitude at fixed halo
+    mass, accounting for a median $\sim$61% of the variance at $M_{\rm UV}=-20$ (SHMR
+    scatter: $\sim$36%). Bayesian model selection finds no evidence for redshift evolution
+    of the SHMR or for an SFMS slope different from unity. At $z\sim20$, our fiducial
+    model predicts UV LFs orders of magnitude below estimates from photometric candidates.
+    A consensus on the discrepant UV LF estimates at $z\geq14$ is needed to determine
+    whether model extensions are required.'
+- title: Geodesic-informed neural networks for testing spacetimes with S2
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.24370v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Prajwal Hassan Puttasiddappa
+  - Dennis Fremstad
+  - Abdolali Banihashemi
+  - David F. Mota
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Stellar orbits around Sagittarius A*, in particular that of S2, test the
+    spacetime of the Galactic Center. Such analyses usually integrate the equations
+    of motion for every likelihood evaluation and sample the posterior. We develop
+    a differentiable orbit model for static, spherically symmetric spacetimes that
+    obtains the parameters, their uncertainties and the Bayesian evidence by optimization
+    rather than sampling. In the Geodesic-Informed Neural Network (GINN), the conserved
+    quantities, the shape of the orbit and the redshift are computed exactly from
+    the metric, and a neural network constrained by the geodesic equation represents
+    the time evolution of the radial phase. The physical parameters and the network
+    weights minimize a single loss with Adam and Gauss-Newton steps, and the curvature
+    at the minimum gives the uncertainties and the evidence. We test this Gaussian
+    approximation against a second-order expansion and an exact geodesic solver, and
+    apply GINN to the S2 data in the Schwarzschild, Reissner-Nordström, hairy Horndeski,
+    Bardeen, Janis-Newman-Winicour and Yukawa spacetimes. GINN reproduces the estimates
+    and uncertainties of the exact solver. For Schwarzschild we find $M=(4.32\pm0.22)\times10^6\,M_\odot$
+    and $D=8.33\pm0.21$ kpc. No spacetime deviates significantly from Schwarzschild;
+    a Yukawa correction, for example, is limited to $|δ|&lt;0.011$ (95%) at a range
+    of about 180 AU. No additional parameter improves the fit enough to pay its Occam
+    penalty, so the Bayes factors range from inconclusive to moderate in favor of
+    Schwarzschild. The Gaussian approximation is accurate when the hair enters the
+    metric linearly and conservative when it enters only through its square. When
+    the posterior is close to Gaussian, GINN gives the estimates, their uncertainties
+    and the evidence from a single optimization, and the same derivatives quantify
+    departures from it.
+- title: 'The Gini-Bayes Connection: The CAP Slope as Bayes'' Theorem, with Applications
+    to Weight of Evidence, Somers'' $D$, and Calibration'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.18545v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Denis Burakov
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The probabilistic reading of the cumulative accuracy profile (CAP) has
+    a long industry lineage. Falkenstein, Boral and Carty (2000) state, in discrete
+    form, that the default rate at a score percentile equals the portfolio average
+    rate times the local slope of the power curve; van der Burgt (2008, 2019) formalizes
+    this as the continuous identity $p(D\mid x) = p_D\, dy/dx$ and imports the continuous
+    form as a working fact; Tasche (2009) analyzes the resulting calibration method;
+    Voloshyn and Voloshyn (2023) substitute Bayes'' theorem, $f(x\mid D)=p(D\mid x)
+    f(x)/p_D$, into the area integral and write the Gini as a functional of the calibration
+    curve. The slope itself is already in the lineage (van der Burgt''s $dy/dx$ is
+    the ratio of the two cumulative differentials), but it enters as a cited working
+    fact, never as Bayes'' theorem. We make that identification explicit and draw
+    out its consequences. First, the CAP slope is Bayes'' theorem in cumulative coordinates:
+    the standardized PD it recovers is the posterior probability rescaled by the prior.
+    The weight of the paper then falls on two results this reading unlocks. The odds
+    form places the weight of evidence (the log of the likelihood ratio, i.e. the
+    Bayes factor) and the information value inside one geometry (the weight of evidence
+    at a point is the log of the ratio of the "bad" and "good" CAP slopes). The accuracy
+    ratio, Somers'' $D_{xy}$, and the Gini $(2A-1)/(1-p_D)$ are revealed as one number
+    computed three ways. Run in comparison mode (realized outcomes against model claims),
+    the same identity recovers the reliability diagram in cumulative coordinates,
+    with the sign of the gap between the empirical and model-implied Gini coefficients
+    as a calibration diagnostic. A worked five-band example carries every identity
+    in discrete form, and a kernel-density example extends them to the continuous
+    case.'
+- title: A global predicted-fMRI drive signal from TRIBE does not predict YouTube
+    replay heatmaps
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.01400v2
+  category: model-selection
+  subcategory: method
+  authors:
+  - Barada Sahu
+  - Shivesh Pandey
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Deep multimodal brain-encoding models now predict fMRI responses to naturalistic
+    video with high accuracy; whether their predicted neural signals also forecast
+    behavioral engagement is unknown. We run TRIBE, the winning model of the 2025
+    Algonauts challenge (Llama-3.2 + V-JEPA 2 + Wav2Vec-BERT), on 48 YouTube videos
+    and reduce its predicted cortical response to a per-second engagement curve, the
+    global field power. Correlated against each video''s "most replayed" heatmap,
+    a proxy for re-watch, it shows no evidence of prediction: the pooled position-controlled
+    partial correlation is +0.058 (95% CI [-0.04, 0.15]; t(47)=1.21, p=0.23), and
+    not above simple loudness/motion baselines. The raw correlation is also near zero;
+    the moderate values for music videos are an onset-replay artifact. The null holds
+    across six cortical-network readouts, value/salience ROIs, and a permutation test;
+    a supervised leave-one-video-out probe appears to reach r=0.47 but collapses to
+    a temporal-shape artifact under a proper position control. Running the probe on
+    TRIBE''s input streams reveals at most a small, borderline visual-stream signal
+    (matched vs. mismatched p=0.004-0.06) and none in audio, text, or the predicted
+    cortex. The inter-subject-correlation readout, the closest prior positive result,
+    is unavailable from the subject-averaged released model, so we fit our own per-subject
+    encoders on the Algonauts fMRI (validated in-domain at r=0.15 and cross-domain,
+    Friends-to-film, at r=0.10); the predicted ISC still does not track re-watch (r=-0.04,
+    p=0.34). We bound rather than merely fail to reject the null: a Bayes factor gives
+    moderate evidence for it (BF01=3.2), an equivalence test excludes effects above
+    r=0.14, and the target''s split-half reliability (0.82; ceiling r=0.9) rules out
+    a noisy-label artifact. We release code, a video-ID manifest, and a heatmap-acquisition
+    method robust to YouTube''s SABR streaming.'
+- title: Star-formation variability on the star-forming main sequence from Cosmic
+    Noon to the Epoch of Reionization
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.10648v2
+  category: model-selection
+  subcategory: method
+  authors:
+  - H. T. J. Bevins
+  - S. Tacchella
+  - C. Simmonds
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Star formation in galaxies is intrinsically stochastic, driven by physical
+    processes operating across a wide range of scales. The scatter in the star-forming
+    main sequence relation provides a window into this variability, but interpreting
+    it in terms of underlying physical mechanisms remains challenging. We present
+    a study of star-formation variability from cosmic noon to reionization ($z=3-8$)
+    using power spectral density (PSD) models to characterize fluctuations in star
+    formation rates. We use estimates of the intrinsic main-sequence scatter at six
+    averaging timescales ($10-100$ Myr) from a catalogue of $\approx 17,000$ galaxies
+    to constrain two PSD models, the Simple Harmonic Oscillator (SHO) and the Extended
+    Regulator (ExtReg). We find that the regulator component of ExtReg is poorly constrained
+    by present data. However, both the dynamical component of ExtReg and the single-component
+    SHO model favour characteristic variability timescales of $\sim 10-30$ Myr, comparable
+    to expected galactic dynamical and stellar feedback timescales. In the SHO model,
+    most clearly at $z=3-4$, the inferred PSD power on $10$ Myr timescales decreases
+    with stellar mass, indicating more bursty star formation in lower-mass galaxies.
+    We find weak evidence for a transition from a two-component ExtReg-like PSD at
+    lower redshift to a single-component SHO-like PSD at higher redshift in the lowest
+    mass bin ($\log M_*/M_\odot = 8-8.5$), although the Bayes factors are small and
+    high-redshift selection effects prevent strong conclusions. Overall, our results
+    suggest that the observed $10-100$ Myr scatter of the high-redshift star-forming
+    main sequence is governed primarily by short-timescale variability, consistent
+    with galactic dynamical timescales.
+- title: The persuasive power of large language models does not depend on their perceived
+    national origin
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.29334v2
+  category: model-selection
+  subcategory: method
+  authors:
+  - Ningzhi Liu
+  - Yannic Hinrichs
+  - Jonas R. Kunst
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Conversational AI developed by geopolitical rivals reaches citizens worldwide,
+    raising concerns that it could sway public opinion or be rejected as foreign propaganda,
+    with consequences for democratic discourse and information sovereignty. Yet, whether
+    an AI's perceived national origin shapes its persuasive power is unknown. In a
+    preregistered randomized experiment, 403 adults from a nationally representative
+    United States sample held a three-round debate with a chatbot introduced as either
+    American ("DiscoveryAI") or Chinese ("ZhengheAI"), discussing a political or non-political
+    topic. In all conditions, participants actually conversed with the same model
+    (GPT-4o), instructed to argue against their initial position. We combined pre-
+    and post-conversation self-reports of attitudes, trust, and collective narcissism
+    with computational analyses of 1,209 participant turns, including LLM-coded stance
+    and argumentative conduct, stance-sensitive embeddings, and keyword-masked emotion
+    and toxicity classifiers. The conversations produced substantial attitude changes
+    in every condition. Critically, the nationality label affected neither self-reported
+    attitude change nor expressed stance, concessions, counterarguing, or affect,
+    and equivalence tests and Bayes factors largely supported these null effects.
+    The label's only reliable footprint was lower pre-conversation human-like trust
+    in the Chinese model, whereas functionality trust was unaffected. Political topics
+    slowed stance movement toward the AI's position, and collective narcissism predicted
+    less attitude change regardless of origin, acting as a general barrier rather
+    than an out-group filter. Users thus initially withhold social trust from a rival's
+    AI yet still assimilate its arguments; origin labeling and transparency requirements
+    alone may offer weak protection against foreign influence operations conducted
+    through conversational AI.
+- title: Biases in Tests of General Relativity from Microlensed Gravitational-Wave
+    Signals
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.16458v1
+  category: model-selection
+  subcategory: method
+  authors:
+  - Anirban Kopty
+  - Apratim Ganguly
+  - N. V. Krishnendu
+  - Anuj Mishra
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Gravitational-wave (GW) observations of compact binary mergers enable
+    precision tests of general relativity (GR) in the strong-field regime, but their
+    reliability depends on accurate waveform modeling. Unmodeled physical effects
+    can induce systematic biases that mimic deviations from GR. Here we study the
+    impact of GW microlensing on standard LIGO-Virgo-KAGRA tests of GR using GW150914-like
+    simulated signals lensed by isolated point-mass objects with masses in the range
+    $10-10^{5}M_\odot$. We perform Bayesian parameter estimation with unlensed waveform
+    templates and quantify biases in parameterized tests, modified dispersion relation
+    tests, the inspiral-merger-ringdown consistency test (IMRCT) and the meta-IMRCT
+    framework. To compare these tests with a common discriminator, we introduce a
+    unified GR-deviation significance statistic based on the GR quantile, applicable
+    to both one- and multi-dimensional deviation parameters. We find that microlensing-induced
+    waveform distortions can produce significant false deviations from GR, reaching
+    $\sim4σ$ in one-dimensional tests and $\sim4.5σ$ in two-dimensional consistency
+    tests, despite the injected signals being fully GR-compatible. These false deviations
+    arise mainly in the wave-optics regime, where diffraction induces frequency-dependent
+    amplitude and phase modulations, while signals in the long-wavelength and geometric-optics
+    regimes remain largely consistent with GR. We also find that the significance
+    of these apparent deviations does not correlate strongly with microlensing detectability
+    as measured by Bayes factors, showing that GR tests probe waveform projections
+    not captured by global lensing diagnostics. Our results establish wave-optics
+    gravitational lensing as an important astrophysical systematic for present and
+    future precision tests of GR and highlight the need to model propagation effects
+    in next-generation GW analyses.
+- title: Prior Choice and the Cold Posterior Effect in Practical Bayesian Neural Networks
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.38844v1
+  category: inference
+  subcategory: method
+  authors:
+  - Joshua Ryo Cheng
+  - James Odgers
+  - Vincent Fortuin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Bayesian Deep Learning (BDL) has previously been observed to suffer from
+    a Cold Posterior Effect (CPE), where artificially reducing the uncertainty of
+    the posterior improves predictive performance. In this work we investigate whether
+    the choice of approximate inference algorithm, which is typically needed to make
+    BDL practical, affects the strength of the CPE. In particular, we empirically
+    study how prior choice interacts with a variety of practical approximate inference
+    methods to produce or reduce the cold posterior effect. Across the settings studied,
+    we observe that inference method and posterior temperature usually have a larger
+    and more consistent effect on performance than the choice among simple prior families.
+    We also find that cold posterior behavior is strongly dependent on the approximate
+    inference technique, with mean-field variational methods showing a pronounced
+    CPE, the Laplace approximation exhibiting varying behavior, and function-space
+    particle methods showing clearer temperature sensitivity than their parameter-space
+    counterparts. These results suggest that for practitioners using scalable approximate
+    Bayesian inference, inference method selection and validation-based temperature
+    tuning should often be prioritized before extensive tuning of simple prior families.
+- title: Bayesian Learning of Uncertain Linear System Behaviours
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.18978v1
+  category: inference
+  subcategory: method
+  authors:
+  - Noreen Abdelwahab
+  - Alberto Padoan
+  - Dominic Liao-McPherson
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present a Bayesian approach to learning uncertain behavioural representations
+    of linear dynamical systems from noisy input-output data. In behavioural systems
+    theory, the finite-horizon behaviour of a linear system is represented by a subspace.
+    We quantify uncertainty in this subspace through probability distributions on
+    the Grassmann manifold. This leads to a geometric formulation of Bayesian inference
+    over the Grassmannian. We derive the posterior distribution under Gaussian measurement
+    noise and discuss how uncertainty in the inferred behaviour can be propagated
+    to trajectory predictions, with a view towards data-driven control.
+- title: 'The Value of a Quantum Calculation: Precision, Sample Complexity, and Uncertainty
+    Reduction in Scientific Inference'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.00965v1
+  category: inference
+  subcategory: method
+  authors:
+  - Giri Gopalan
+  - Amy E. Lovell
+  - Anna Hayes
+  - Ionel Stetcu
+  - Sven Rudin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'We investigate how a small number of quantum-computed data points can
+    reduce uncertainty in important physical quantities, and how the statistical precision
+    of quantum calculations affects uncertainty reduction. Using Bayesian inference
+    with simulated quantum-computed data, we demonstrate significant and quantifiable
+    uncertainty reduction with as few as 1-10 quantum calculations in two physically
+    motivated applications: inference of the cold curve of anhydrous phase B, a high-pressure
+    magnesium silicate mineral, and inference of the 239Pu(n,2n) nuclear reaction
+    cross section. In both cases, we find that a small number of sufficiently precise
+    calculations can sharpen inference of physical quantities, including reductions
+    in posterior standard deviation exceeding 50%. We also examine how computational
+    precision relates to the total quantum resources needed to achieve specific inference
+    objectives. Under a resource-scaling approximation, these tradeoffs suggest problem-dependent
+    precision targets that may be more resource efficient than maximizing precision
+    of an individual calculation. Overall, our results illustrate how statistical
+    methodology, particularly Bayesian inference, can help characterize the scientific
+    impact of quantum computing.'
+- title: Morphology-resolved Bayesian inference of complex non-Kerr black hole shadows
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.35432v1
+  category: inference
+  subcategory: method
+  authors:
+  - Wentao Liu
+  - Yu-Xiao Liu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Black hole shadows provide a direct probe of spacetime geometry, yet existing
+    inference frameworks often treat the full parameter space as a single inference
+    domain, which may obscure morphology-dependent response structures. Here, we show
+    that this uniform-response picture breaks down for an exact Kerr-Newman-like exterior
+    solution in a Lorentz-violating vector-tensor theory. A nonvanishing radial-angular
+    metric component modifies photon dynamics, producing droplet-like and strongly
+    distorted shadows together with a spin-reversal asymmetry absent in the standard
+    Kerr-Newman spacetime. To render these unconventional morphologies statistically
+    tractable, we develop a shadow-area observable directly from ray-traced images,
+    requiring no analytic representation of the shadow boundary, and use it in Bayesian
+    inference with current EHT measurements of M87*. Within the parameter range explored,
+    the shadow family evolves continuously in appearance but separates into three
+    response sectors with distinct parameter degeneracies and EHT-constrained posterior
+    structures. Continuous changes in visual morphology can therefore mask qualitative
+    transitions in parameter response and the distinct inference regimes they produce.
+    These results motivate morphology-resolved Bayesian inference beyond a single
+    global fit.
+- title: Bayesian Graphical Memory for Active Evidence Retrieval in Large Language
+    Models
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.01614v1
+  category: inference
+  subcategory: method
+  authors:
+  - Haowen Wan
+  - Wenqing Zhou
+  - Zhaoyang Li
+  - Qianqian Yang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Equipping large language models (LLMs) with external knowledge through
+    retrieval-augmented generation (RAG) has become standard for knowledge-intensive
+    reasoning. Yet prevailing vector- and graph-based retrieval pipelines organize
+    external corpora via semantic similarity or deterministic entity-relation links.
+    Lacking an explicit joint probability distribution over task variables, such systems
+    struggle to exploit statistical dependencies across historical records or to judge
+    which missing observations matter most under partial observability. In this paper,
+    we introduce a retrieval-augmented reasoning framework grounded in updatable Bayesian
+    graphical memory. Our approach abstracts recurring task variables and discrete
+    states from historical records into a Bayesian network that explicitly captures
+    conditional dependencies. Given a query with incomplete evidence, the framework
+    performs Bayesian inference to estimate target posteriors, measures predictive
+    uncertainty via posterior entropy, and prioritizes unobserved candidate evidence
+    by expected information gain. Observed evidence, inferred posteriors, and uncertainty
+    summaries are then fused with the textual input to guide LLM prediction. Evaluations
+    across six LLMs demonstrate consistent improvements over vector- and graph-based
+    baselines in predictive accuracy, retrieval efficiency, and continual memory updating.
+- title: Safety-Aware Bayesian Inference of Personalized Lane Keeping Controllers
+    with Hardware-in-the-Loop Validation
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37078v1
+  category: inference
+  subcategory: method
+  authors:
+  - Beomchang Kim
+  - Suyong Park
+  - Kyoungseok Han
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Conventional lane keeping assistance systems generally do not account
+    for individual differences in lane keeping behavior. We propose a personalized
+    pure pursuit controller whose parameters are inferred from each driver's demonstrations
+    by safety-aware Bayesian inference. The preferred lateral offset varies with road
+    curvature, and the speed-dependent look-ahead distance, which is not directly
+    observed, is modeled using a latent Gaussian process. The likelihood compares
+    demonstrated trajectories with closed-loop rollouts of the controller, and a soft
+    safety penalty is added to the inference target. Markov chain Monte Carlo samples
+    the controller parameters from the resulting safety-aware posterior, and posterior
+    expectations define the deployed controller. Synthetic recovery and driving-simulator
+    demonstrations from two drivers showed that the inference recovers a known controller
+    and yields driver-specific preferred paths and look-ahead functions that differ
+    beyond their posterior uncertainty. The safety penalty increased the deployed
+    controller's minimum lane clearance with little change in trajectory fit. The
+    increase was larger in conditions where the posterior without the penalty showed
+    greater uncertainty in clearance. To verify that the deployed controller works
+    on real hardware, we tested it for both drivers in hardware-in-the-loop simulation
+    with a physical steering wheel. For each driver, it stayed close to its offline
+    rollouts, maintained lane clearance above the warning threshold, and reproduced
+    the driver's held-out trajectories more closely than a baseline controller.
+- title: Physics-Guided Recursive Self-Improvement of Amortized Bayesian Inference
+    Across Physics
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.27006v1
+  category: inference
+  subcategory: method
+  authors:
+  - Bo Liang
+  - Mingtao Chen
+  - Minghui Du
+  - Ziren Luo
+  - Guohua Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Across physics, from the orbits of imaged exoplanets and the matter inside
+    neutron stars to thin films at synchrotrons and cortical neurons, conservation
+    laws, interference, and compensating currents compress the posteriors of precise
+    data into tiny, curved regions where Markov chains need minutes to days. We introduce
+    PhyRSI (physics-guided recursive self-improvement), in which an AI agent coupled
+    to the simulator writes and revises an amortized Bayesian inference algorithm
+    for each field, scored by the importance weights of the exact likelihood because
+    the true posterior is unknown. It evolves coordinates, symmetries, and factorizations
+    matched to the physics: orbital elements at the best-measured epoch, Fresnel-normalized
+    reflectivity with a chart for each of its multiple solutions, coordinates along
+    which Na+ and K+ currents compensate, a shared neutron-star equation of state
+    that factorizes a 32-dimensional joint analysis, and the time-rescaling symmetry
+    of predator-prey dynamics. In six fields, networks trained once on simulations
+    return 36 posteriors of real observations in seconds, reweighted by the likelihood
+    and agreeing with converged Markov chains about as closely as two independent
+    chains agree with each other. Such posteriors could steer synchrotron film growth
+    and patch-clamp recordings as they run, follow X-ray transients while they are
+    bright, update the dense-matter equation of state as neutron stars are added,
+    and compare physical models across catalogs. Inference can thus be evolved and
+    checked by the physics itself rather than designed by hand for each problem.'
+- title: 'EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inference'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.04473v1
+  category: inference
+  subcategory: method
+  authors:
+  - Sacha Braun
+  - Michael I. Jordan
+  - Francis Bach
+  - David Holzmüller
+  venue: ''
+  code_url: https://github.com/ElSacho/EpICL
+  project_url: ''
+  abstract: 'Tabular foundation models (TFMs) are currently redefining what is possible
+    in tabular learning, by predicting test set labels from test inputs and the training
+    set in one forward pass. They learn to approximate Bayesian inference, but output
+    only the posterior mean of the conditional law $P_{Y\mid X}$, not the posterior
+    over it. They thus give no credible interval for a functional of $P_{Y\mid X}$
+    such as $\mathbb E[Y|x]$, and cannot split their uncertainty into an epistemic
+    part, which more data would remove, and an aleatoric part, which it would not.
+    We introduce EpICL (Epistemic In-Context Learning), the first example of an epistemic
+    TFM, which combines the advantages of TFMs for tabular regression and neural processes
+    for modeling full posteriors. For more accurate posteriors, EpICL introduces a
+    warped Student-t process head, which is optionally combined with a latent-variable
+    model, and can be transferred to new TFMs without retraining through copula coupling.
+    On BeyondArena, our models hold the five highest Elo scores in joint likelihood,
+    and beat Kumo Tabular-L, the recent state of the art, on up to 36 out of 38 datasets.
+    We also show that this facilitates large progress in many downstream tasks: For
+    example, our models outperform previous methods in batch active learning, give
+    twice as narrow intervals for average treatment effects at the same coverage level
+    compared to baselines, or outperform every baseline in estimating Bayes risks.
+    Pre-training code and weights can be found at https://github.com/ElSacho/EpICL.'
+- title: Self-Consistent Mixture Marginals for Lookahead Active Learning and Experimental
+    Design
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.01381v1
+  category: inference
+  subcategory: method
+  authors:
+  - Andreas Kirsch
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: When reweighting a fixed approximate posterior cannot capture how training
+    will update a model, lookahead active learning methods simulate explicit hypothetical
+    refits. Like nested Monte Carlo (NMC) estimators in Bayesian experimental design,
+    these methods score conditional distributions against a reference marginal. Under
+    exact Bayesian inference, lookahead conditionals average to the pre-update predictive,
+    making it natural to plug in the current model, while NMC commonly estimates the
+    marginal with a separate inner bank of samples. However, when approximate refits
+    break this identity, a separate reference introduces nonnegative marginal drift
+    in expected-KL objectives and a signed offset in entropy-difference objectives
+    that breaks equivalence with expected KL; under finite budgets, an independent
+    marginal bank also splits available posterior draws. We analyze when candidate-varying
+    drift reverses acquisition rankings and evaluate self-consistent mixture scoring,
+    which forms the marginal by averaging the scored conditionals at no extra refit
+    cost. In multi-round targeted image active learning, gene screening, and sequential
+    Bayesian experimental design, this simple change prevents severe entropy-difference
+    failures, recovers the benefit of lookahead refits when drift misaligns with target
+    information, and improves sample efficiency through draw reuse and self-inclusion
+    when budgets are tight. Although self-consistency does not guarantee exact posteriors
+    or universal gains, scoring lookahead conditionals against their own mixture is
+    a straightforward, sound default.
+- title: A Fused Gaussian Process Bandit Framework for Multi-Fidelity Bayesian Optimization
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.32092v2
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Muyun Lu
+  - Jose E Aguilar Escamilla
+  - Huazheng Wang
+  - Ying Lin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Bayesian optimization (BO) is widely used to maximize expensive black-box
+    functions when direct evaluation is costly. In many real-world applications, the
+    high-fidelity objective can be approximated by a series of lower-fidelity models
+    that provide partial but informative signals at substantially reduced cost. Multi-fidelity
+    BO (MFBO) algorithms aim to strategically combine these information sources to
+    achieve an optimal trade-off between accuracy and evaluation cost. However, existing
+    MFBO methods often oversimplify the complex dependencies between fidelity levels
+    or rely on heuristic acquisition functions that lack theoretical performance guarantees.
+    To address these limitations, we introduce a new formulation of the MFBO problem
+    as a fused Gaussian Process bandit and develop a corresponding Fused Gaussian
+    Process Upper Confidence Bound (FGP-UCB) algorithm. Our approach accurately predicts
+    the high-fidelity function by fusing multi-fidelity observations through an autoregressive
+    Gaussian Process model and explicitly quantifies the uncertainty arising from
+    parameter estimation across fidelity levels. The proposed method also provides
+    theoretical simple-regret guarantees, overcoming a key limitation of existing
+    MFBO algorithms that lack provable performance bounds. Effectiveness of the proposed
+    method is demonstrated via both theoretical analysis and empirical studies.
+- title: Gaussian Process Stochastic Frontiers with Two-Way Fixed Effects
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.34081v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Puguang Nie
+  - Jianxin Pan
+  - Xibin Zhang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Parametric frontier restrictions and unobserved time heterogeneity can
+    distort efficiency measurement in panel data. This paper develops a Bayesian stochastic
+    frontier model with a Gaussian process prior and unrestricted individual and time
+    effects that may be correlated with inputs. Conditional on inefficiency, orthogonal
+    projection eliminates both sets of fixed effects, yielding a restricted likelihood
+    that retains observation-specific inefficiency. Monte Carlo experiments show competitive
+    performance under correct parametric specification and improved performance when
+    benchmark models impose an incorrect frontier functional form or omit time effects.
+    An application to Spanish dairy farms observed from 1999 to 2010 yields similar
+    average technical efficiency across specifications, but a lower posterior mean
+    of average returns to scale, with greater uncertainty, under the Gaussian process
+    frontier. Models with year effects also yield more stable estimated efficiency
+    profiles than the benchmark with a quadratic trend and time-input interactions.
+    These findings show that conclusions about scale economies and efficiency dynamics
+    depend on both frontier flexibility and the treatment of time heterogeneity.
+- title: 'Robust Bayesian Quantile Regression: Targeted and Calibrated Posterior Inference'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.25186v3
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Dongu Han
+  - Genya Kobayashi
+  - Shonosuke Sugasawa
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Robustness to extreme observations does not guarantee correct quantile
+    targeting or valid uncertainty quantification. We investigate these distinct objectives
+    using a mixture of an asymmetric Laplace density and its log-Pareto scale mixture
+    (AL--LPAL), combining two-sided log-regularly varying tails with a logarithmically
+    unbounded center. We establish posterior propriety for every finite sample and
+    finite coefficient posterior moments of all positive orders. Although the working
+    density preserves its nominal quantile, misspecification can displace the posterior
+    intercept target. Under jointly increasing sample size and contamination magnitude,
+    allowing a nonvanishing contamination fraction and an unknown mixture weight,
+    a draw-wise residual-quantile correction restores the uncontaminated target. We
+    derive the local covariance structure induced by the logarithmic singularity and
+    establish corrected-posterior contraction at rate $n^{-1/3}(\log n)^{-2/3}$. At
+    this scale, the corrected posterior collapses around a random center with a Gaussian-process
+    argmax sampling limit, yielding asymptotically zero coverage of equal-tailed credible
+    intervals for contrasts whose limiting fluctuations have no atom at zero. We develop
+    an interval-calibration procedure combining finite-scale Gaussian-process simulation
+    with Bayesian-bootstrap residual quantiles and establish consistency of the plug-in
+    Gaussian-process reference under specified conditions. Simulations and an airline-delay
+    application demonstrate the practical benefits of targeting correction and uncertainty
+    calibration under extreme contamination.
+- title: Convergence Rates of GP-UCB with Estimated Covariance Parameters
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.01049v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Wang Haowei
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Bayesian optimization (BO) commonly estimates Gaussian process covariance
+    parameters by maximum likelihood in practice, whereas standard regret analyses
+    assume known parameters. In the Bayesian setting, we study how sequential maximum
+    likelihood estimation (MLE) of the marginal variance and length scale of a Matérn
+    kernel affects the convergence of GP-UCB. We first show that estimating covariance
+    parameters does not prevent no-regret convergence for any smoothness $ν&gt;0$
+    and finite dimension. However, the convergence rate depends not only on predictive
+    accuracy at evaluated locations but also on the extent to which the maximum acquisition
+    value underestimates the true optimum. To understand how covariance parameter
+    estimation affects this rate, we show that estimation errors in the marginal variance
+    and length scale can compensate for each other. Furthermore, we find that reducing
+    posterior uncertainty about the objective does not necessarily provide proportional
+    information about its covariance. Consequently, the accuracy required of covariance
+    parameter estimation depends on how the objective is learned during optimization.
+    Building on these findings, we identify sufficient conditions under which covariance
+    parameter estimation does not preclude an almost-sure regret rate of $O(\sqrt
+    T\log^2 T)$ for sequential-MLE GP-UCB.
+- title: 'Adaptive proposals for nonparametric equation-of-state inference with RIFT:
+    iterative Gaussian-process refinement in a compressed sequence representation'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.07424v2
+  category: nonparametric
+  subcategory: method
+  authors:
+  - R. O'Shaughnessy
+  - Z. Zhu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Nonparametric equation-of-state (EOS) models have two practical problems
+    for Bayesian inference: too many parameters, introducing observationally inaccessible
+    degrees of freedom; and no painless route to adaptive refinement, necessary to
+    forecast future observing scenarios. In this work we address both problems, providing
+    a framework for adaptive nonparametric EOS sampling which simultaneously provides
+    insight into the observationally-accessible effective dimensions. Applied to a
+    published Gaussian-process ensemble, this analysis reveals substantial sound-speed
+    freedom beyond what observations demand. Conversely, by concrete example, we demonstrate
+    that often-used schemes to use many EOS realizations will invariably break down
+    when challenged by new physics, as the observationally-accessible dimension increases
+    substantially. These functional adaptive sampling tools provide a path forward
+    to efficient computation, interpretation, and discovery for future analyses of
+    cold, beta-equilibrium nuclear matter.'
+- title: Laplace Bayesian transport maps for generative modeling of non-Gaussian climate
+    fields
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.23467v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Jacob A. Johnson
+  - Felix Jimenez
+  - Matthias Katzfuss
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Transport maps provide a powerful framework for the generative modeling
+    of complex, non-Gaussian spatial fields, such as those encountered in climate
+    science. By mapping a complicated target distribution to a standard Gaussian reference
+    distribution, they can serve as efficient stochastic surrogates. However, current
+    Bayesian transport maps, which are modeled using autoregressive Gaussian processes,
+    typically rely on empirical Bayes estimates that ignore hyperparameter uncertainty.
+    Here, we contrast this point-estimate approach with a fully Bayesian model that
+    provides posterior uncertainty quantification in transport map hyperparameters.
+    To avoid the high cost of Markov chain Monte Carlo (MCMC), we also propose a Laplace
+    approximation to the hyperparameter posteriors, which can be computed at negligible
+    additional computational cost relative to empirical Bayes. We provide numerical
+    evidence and a real-data climate application demonstrating that these Laplace
+    approximations can accurately capture most posterior summaries at a fraction of
+    the cost of MCMC, while maintaining good predictive properties. Thus, our approach
+    offers a scalable, uncertainty-aware framework for the generative modeling of
+    non-Gaussian climate fields.
