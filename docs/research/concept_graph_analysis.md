@@ -1,21 +1,21 @@
 # Concept Graph Analysis
 
-**Generated:** 154 nodes, 2153 edges, 1 components, 1 communities (modularity -274.401). Edges = co-occurrence.
+**Generated:** 154 nodes, 2154 edges, 1 components, 1 communities (modularity -274.458). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.0915, degree 115, df 2291
-- **Bayesian inference** — PR 0.0529, degree 101, df 1327
-- **Computational Methods** — PR 0.0503, degree 96, df 1382
+- **framework** — PR 0.0916, degree 115, df 2293
+- **Bayesian inference** — PR 0.0528, degree 101, df 1327
+- **Computational Methods** — PR 0.0503, degree 96, df 1383
 - **Inference & Posterior Estimation** — PR 0.0447, degree 94, df 1507
-- **Markov chain Monte Carlo** — PR 0.0414, degree 93, df 944
+- **Markov chain Monte Carlo** — PR 0.0415, degree 93, df 945
 - **likelihood** — PR 0.0342, degree 97, df 757
 - **uncertainty quantification** — PR 0.0313, degree 85, df 691
-- **MCMC** — PR 0.0311, degree 94, df 610
+- **MCMC** — PR 0.0312, degree 94, df 611
 - **Bayesian Deep Learning** — PR 0.0284, degree 70, df 1023
 - **variational inference** — PR 0.0237, degree 74, df 511
 - **dataset** — PR 0.0231, degree 93, df 471
-- **evidence** — PR 0.0229, degree 89, df 499
+- **evidence** — PR 0.0229, degree 89, df 500
 
 ## Bridge nodes (high betweenness — connect clusters)
 

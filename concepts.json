@@ -5,14 +5,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 2291,
+      "df": 2293,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 2291,
+      "papers": 2293,
       "top_cells": [
         "inference/method",
         "computation/method",
@@ -42,7 +42,7 @@
       "term": "Computational Methods",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1382,
+      "df": 1383,
       "match": {
         "type": "field",
         "field": "category",
@@ -54,7 +54,7 @@
         "computation/theory",
         "computation/systems"
       ],
-      "papers": 1382
+      "papers": 1383
     },
     {
       "term": "Bayesian inference",
@@ -97,14 +97,14 @@
       "term": "Markov chain Monte Carlo",
       "kind": "curated",
       "seed": true,
-      "df": 944,
+      "df": 945,
       "match": {
         "type": "text",
         "forms": [
           "markov chain monte carlo"
         ]
       },
-      "papers": 944,
+      "papers": 945,
       "top_cells": [
         "computation/method",
         "inference/method",
@@ -154,14 +154,14 @@
       "term": "MCMC",
       "kind": "curated",
       "seed": true,
-      "df": 610,
+      "df": 611,
       "match": {
         "type": "text",
         "forms": [
           "mcmc"
         ]
       },
-      "papers": 610,
+      "papers": 611,
       "top_cells": [
         "computation/method",
         "inference/method",
@@ -192,14 +192,14 @@
       "term": "evidence",
       "kind": "curated",
       "seed": true,
-      "df": 499,
+      "df": 500,
       "match": {
         "type": "text",
         "forms": [
           "evidence"
         ]
       },
-      "papers": 499,
+      "papers": 500,
       "top_cells": [
         "model-selection/method",
         "inference/method",
@@ -248,7 +248,7 @@
       "term": "Model Selection & Averaging",
       "kind": "taxonomy",
       "seed": true,
-      "df": 469,
+      "df": 470,
       "match": {
         "type": "field",
         "field": "category",
@@ -260,7 +260,7 @@
         "model-selection/evaluation",
         "model-selection/application"
       ],
-      "papers": 469
+      "papers": 470
     },
     {
       "term": "Bayesian optimization",
@@ -890,14 +890,14 @@
       "term": "Bayesian network",
       "kind": "curated",
       "seed": true,
-      "df": 75,
+      "df": 76,
       "match": {
         "type": "text",
         "forms": [
           "bayesian network"
         ]
       },
-      "papers": 75,
+      "papers": 76,
       "top_cells": [
         "deep-bayesian/method",
         "inference/method",
@@ -928,14 +928,14 @@
       "term": "variational Bayes",
       "kind": "curated",
       "seed": true,
-      "df": 72,
+      "df": 73,
       "match": {
         "type": "text",
         "forms": [
           "variational bayes"
         ]
       },
-      "papers": 72,
+      "papers": 73,
       "top_cells": [
         "computation/method",
         "computation/theory",
@@ -1023,14 +1023,14 @@
       "term": "Gibbs sampling",
       "kind": "curated",
       "seed": true,
-      "df": 64,
+      "df": 65,
       "match": {
         "type": "text",
         "forms": [
           "gibbs sampling"
         ]
       },
-      "papers": 64,
+      "papers": 65,
       "top_cells": [
         "inference/method",
         "nonparametric/method",
@@ -1156,14 +1156,14 @@
       "term": "posterior contraction",
       "kind": "curated",
       "seed": true,
-      "df": 48,
+      "df": 49,
       "match": {
         "type": "text",
         "forms": [
           "posterior contraction"
         ]
       },
-      "papers": 48,
+      "papers": 49,
       "top_cells": [
         "inference/theory",
         "nonparametric/method",
