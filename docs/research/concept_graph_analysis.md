@@ -1,28 +1,28 @@
 # Concept Graph Analysis
 
-**Generated:** 154 nodes, 2154 edges, 1 components, 1 communities (modularity -274.458). Edges = co-occurrence.
+**Generated:** 154 nodes, 2162 edges, 1 components, 1 communities (modularity -278.275). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.0916, degree 115, df 2293
-- **Bayesian inference** — PR 0.0528, degree 101, df 1327
-- **Computational Methods** — PR 0.0503, degree 96, df 1383
-- **Inference & Posterior Estimation** — PR 0.0447, degree 94, df 1507
-- **Markov chain Monte Carlo** — PR 0.0415, degree 93, df 945
-- **likelihood** — PR 0.0342, degree 97, df 757
-- **uncertainty quantification** — PR 0.0313, degree 85, df 691
-- **MCMC** — PR 0.0312, degree 94, df 611
-- **Bayesian Deep Learning** — PR 0.0284, degree 70, df 1023
-- **variational inference** — PR 0.0237, degree 74, df 511
-- **dataset** — PR 0.0231, degree 93, df 471
-- **evidence** — PR 0.0229, degree 89, df 500
+- **framework** — PR 0.0919, degree 116, df 2322
+- **Bayesian inference** — PR 0.0528, degree 101, df 1339
+- **Computational Methods** — PR 0.0506, degree 96, df 1418
+- **Inference & Posterior Estimation** — PR 0.0447, degree 94, df 1531
+- **Markov chain Monte Carlo** — PR 0.0415, degree 94, df 961
+- **likelihood** — PR 0.0341, degree 97, df 763
+- **uncertainty quantification** — PR 0.0313, degree 85, df 698
+- **MCMC** — PR 0.0310, degree 94, df 616
+- **Bayesian Deep Learning** — PR 0.0287, degree 72, df 1038
+- **variational inference** — PR 0.0236, degree 74, df 515
+- **dataset** — PR 0.0230, degree 93, df 475
+- **evidence** — PR 0.0228, degree 89, df 503
 
 ## Bridge nodes (high betweenness — connect clusters)
 
 - framework
 - Computational Methods
-- Inference & Posterior Estimation
 - Bayesian inference
+- Inference & Posterior Estimation
 - likelihood
 - MCMC
 - dataset
@@ -32,16 +32,16 @@
 
 ## Bridge edges (high edge-betweenness)
 
-- Bayesian optimization ↔ multi-armed bandit (weight 2, EB 126.0)
 - uncertainty quantification ↔ convergence diagnosis (weight 2, EB 126.0)
-- informative prior ↔ weakly informative prior (weight 3, EB 126.0)
 - framework ↔ TensorFlow Probability (weight 2, EB 126.0)
-- Inference & Posterior Estimation ↔ contextual bandit (weight 2, EB 101.6509)
-- framework ↔ coarse-to-fine (weight 3, EB 76.1667)
-- dataset ↔ literature review (weight 2, EB 69.7563)
-- framework ↔ hyperprior (weight 2, EB 68.5393)
-- review ↔ Surveys & Tutorials (weight 3, EB 67.1921)
-- Bayesian inference ↔ rstanarm (weight 2, EB 66.585)
+- Bayesian optimization ↔ multi-armed bandit (weight 2, EB 126.0)
+- informative prior ↔ weakly informative prior (weight 3, EB 126.0)
+- framework ↔ coarse-to-fine (weight 3, EB 76.5)
+- dataset ↔ literature review (weight 2, EB 69.6883)
+- framework ↔ contextual bandit (weight 2, EB 68.0706)
+- framework ↔ hyperprior (weight 2, EB 67.9589)
+- review ↔ Surveys & Tutorials (weight 3, EB 67.2067)
+- Bayesian inference ↔ rstanarm (weight 2, EB 66.5184)
 
 ## Communities (clusters of related concepts)
 
