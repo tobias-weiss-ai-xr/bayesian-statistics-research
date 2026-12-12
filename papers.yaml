@@ -137123,3 +137123,98 @@ papers:
     in scientific computing, materials modeling, and sustainable engineering. The thesis concludes by summarizing key findings,
     discussing current limitations, and outlining future research directions.'
   venue: Research Repository (Delft University of Technology)
+- title: Efficient Uncertainty Quantification in Deep Reinforcement Learning
+  date: 2026-04
+  url: https://resolver.tudelft.nl/310f94fd-d818-4c23-ba1f-bfff87ca5ec4
+  category: deep-bayesian
+  subcategory: theory
+  authors:
+  - M.A. Zanger
+  abstract: 'This dissertation concerns the efficient quantification of uncertainty in the field of deep reinforcement learning.
+    At the time of this writing, artificial intelligence is being adopted rapidly into the critical pipelines of numerous
+    scientific and societal domains — from autonomous driving and medical diagnostics to scientific discovery. A particular
+    class of machine learning models, deep neural networks, has been pivotal in this recent development due to their extraordinary
+    scalability and expressive power. Such models learn by optimizing vast sets of parameters to shape predictions according
+    to previous measurements, captured in large datasets. When we deploy such learned models for practical applications, however,
+    they are asked to make predictions for novel inputs not represented in their training data. Such predictions are the result
+    of inductive generalization — deriving insights about future situations from past experience — and are inherently subject
+    to uncertainty. For these predictions to be actionable, they must often be accompanied by a reliable measure of confidence.
+    This need to know what one does not know is addressed by the quantification of epistemic uncertainty, which arises from
+    the imperfection of a learned model, often due to a lack of sufficient relevant data. This stands in contrast to aleatoric
+    uncertainty — the irreducible, inherent randomness in a process — and it is this reducible, model-centric epistemic uncertainty
+    that forms the central object of inquiry for this dissertation. The challenge of epistemic uncertainty estimation becomes
+    especially tangible in the context of sequential decision-making problems. In such settings, an agent’s actions can have
+    long-term consequences that compound over time, shaping downstream outcomes and choices. Reinforcement learning, a paradigm
+    in which agents learn such decision-making strategies through direct interaction with an environment, faces several fundamental
+    challenges that hinge on reliable uncertainty estimation. Underpinning both efficient exploration and safe decision-making
+    is a principled understanding of an agent’s own epistemic uncertainty — the central topic of this thesis. Examining the
+    current research landscape of uncertainty quantification in deep learning, we observe a persistent tension between theoretically
+    well-motivated yet computationally expensive techniques on one hand, and computationally efficient yet less understood
+    methods on the other. Bayesian inference, widely regarded as the gold standard for reasoning about epistemic uncertainty,
+    is generally intractable for modern, large-scale neural networks. This has led to a spectrum of approximate methods —
+    including deep ensembles, advanced sampling techniques, and variational inference — that navigate this trade-off to varying
+    degrees. More pragmatic solutions often offer substantial computational savings but lack a deeper theoretical understanding
+    of what their uncertainty estimates represent, or how they behave in practice. From this landscape, we derive the research
+    mission for this dissertation: to develop and analyze uncertainty quantification methods that are both computationally
+    tractable and theoretically well-motivated. Our first line of inquiry investigates deep neural network ensembles. We hypothesize
+    that their efficacy is constrained not merely by the number of constituent models but by the quality of their diversity.
+    Focusing on distributional reinforcement learning, we show that architectural components such as projection operators
+    can induce inductive biases that shape generalization. We develop diverse projection ensembles, which induce diversity
+    through architecturally distinct members, and demonstrate empirically that this approach yields more robust uncertainty
+    signals and improved exploration performance. Our second line of inquiry pursues the goal of emulating ensemble uncertainty
+    within a single, efficient model. We introduce contextual similarity distillation, a technique enabling epistemic uncertainty
+    estimation with a single model trained via gradient descent. Using neural tangent kernel theory, we reinterpret ensemble
+    variance estimation as a tractable kernel regression problem. Complementarily, we provide a theoretical foundation for
+    random network distillation, showing that, in the infinite-width limit, its uncertainty corresponds to the predictive
+    variance of a deep ensemble. We further develop a Bayesian variant whose error signal matches the posterior predictive
+    variance of an infinitely wide Bayesian neural network. Finally, we address the estimation of long-term, cumulative uncertainty
+    in reinforcement learning. We propose a novel single-model method — universal value-function uncertainties — that quantifies
+    uncertainty over entire trajectories. Grounded in neural tangent kernel theory, we show that this method yields estimates
+    equivalent to those of a full ensemble, while retaining computational efficiency. In conclusion, this dissertation advances
+    uncertainty quantification in deep reinforcement learning by bridging the gap between theoretical rigor and computational
+    practicality. It provides both methodological innovations and theoretical insights toward more reliable, uncertainty-aware
+    autonomous agents.'
+  venue: Research Repository (Delft University of Technology)
+- title: Bayesian Computation for Stochastic Partial Di!erential Equations
+  date: 2026-04
+  url: https://resolver.tudelft.nl/40ff174f-4091-4d0e-8e32-fb1774141596
+  category: applications
+  subcategory: method
+  authors:
+  - Thorben Pieper-Sethmacher
+  abstract: 'Stochastic partial differential equations (SPDEs) are mathematical models that describe the evolution of dynamical
+    systems in space and time under the influence of random noise. The noise may represent the system’s inherent stochasticity,
+    model uncertainties, or extrinsic stochastic forces acting on the system. By marrying the deterministic dynamics of classical
+    partial differential equations with the influence of random noise, SPDEs allow for modeling of uncertainty in complex
+    spatio-temporal phenomena in a wide range of fields, including geophysics, neuroscience, and finance. In many real-world
+    applications, a process modelled by an SPDE is observed only discretely and partially. As an example, consider an evolving
+    firefront, whose fire intensity may be observed through satellite sensors at discrete points in time at a fixed spatial
+    resolution. The SPDE model, jointly with the observed data, defines two statistical problems. Firstly, there is the estimation
+    of the latent state of the system, given the observations. Typically, this is separated into two subproblems: the filtering
+    problem, dealing with online state estimation as new observations become available, and the smoothing problem, dealing
+    with offline state estimation given a full set of observations over a fixed time interval. Secondly, there is the question
+    of parameter estimation. Typically, any SPDE model is governed by a set of parameters. These might, for example, represent
+    physical constants that determine the dynamics of the system. In applications where such parameters are unknown, they
+    are to be estimated jointly with the unobserved signal, based on the observed data. This thesis develops Bayesian computational
+    approaches to statistical inference for SPDEs. Both state estimation, in the online and online setting, as well as parameter
+    estimation for discretely and partially observed semilinear SPDEs are addressed. It therefore fills a gap in the current
+    literature on statistics for SPDEs, which has so far focused primarily on frequentist parameter estimation or state estimation
+    of linear SPDEs. By introducing methodology that enables inference of the latent state, model calibration and uncertainty
+    quantification for semilinear SPDEs, based on incomplete and noisy data, this work broadens the applicability of SPDEs
+    in real-world settings. In Chapter 2, a class of exponential measure transformations for SPDEs is introduced. Conditions
+    are derived under which the transformed measure is of Girsanov-type such that the mild solution to the SPDE evolves according
+    to yet another SPDE with an additional drift term. An application this result gives rise to the infinite-dimensional diffusion
+    bridge - a mild solution to an SPDE conditioned on hitting a predefined terminal state. This generalises results previously
+    known only for linear systems. Moreover, the guided process, the mild solution to a tractable SPDE that steers a process
+    towards a terminal state, is introduced as an approximation to the diffusion bridge. Chapter 3 develops sampling methodology
+    for the intractable infinite-dimensional diffusion bridge. This serves as a fundamental building block for computational
+    Bayesian approaches to inference for discretely observed SPDEs. In the main result of Chapter 3, conditions are derived
+    under which absolute continuity holds between the laws of the guided process and the diffusion bridge. This legitimises
+    the guided process as a proposal distribution for importance sampling or Metropolis-Hastings schemes that target the law
+    of the infinite-dimensional diffusion bridge. In Chapter 4, these ideas are extended to build methodology for all of the
+    aforementioned statistical tasks. To address the filtering problem, a sequential Monte Carlo scheme is introduced, built
+    upon the law of the guided process between observation times as a proposal distribution. The smoothing and parameter inference
+    problems are solved by generalising the measure transformations of Chapter 2 to include conditioning and guiding based
+    on multiple observations. Building on these transformations and a reparametrisation of the conditioned process, a Gibbs
+    sampler is derived that samples from the joint posterior of the smoothed process and unknown model parameters.'
+  venue: Research Repository (Delft University of Technology)

@@ -3,23 +3,23 @@
   {
    "id": "applications",
    "name": "Applications",
-   "count": 451,
+   "count": 452,
    "trajectory": {
     "2023": 12,
     "2024": 55,
     "2025": 107,
-    "2026": 277
+    "2026": 278
    },
    "momentum": {
     "id": "applications",
     "name": "Applications",
-    "total": 451,
-    "recent": 282,
+    "total": 452,
+    "recent": 283,
     "prior": 106,
-    "growth_pct": 166.0,
-    "recent_share": 0.625,
-    "papers_per_month": 23.5,
-    "score": 228.5
+    "growth_pct": 167.0,
+    "recent_share": 0.626,
+    "papers_per_month": 23.6,
+    "score": 229.6
    }
   },
   {
@@ -47,23 +47,23 @@
   {
    "id": "deep-bayesian",
    "name": "Bayesian Deep Learning",
-   "count": 1039,
+   "count": 1040,
    "trajectory": {
     "2023": 69,
     "2024": 228,
     "2025": 302,
-    "2026": 440
+    "2026": 441
    },
    "momentum": {
     "id": "deep-bayesian",
     "name": "Deep Bayesian",
-    "total": 1039,
-    "recent": 470,
+    "total": 1040,
+    "recent": 471,
     "prior": 290,
-    "growth_pct": 62.1,
-    "recent_share": 0.452,
+    "growth_pct": 62.4,
+    "recent_share": 0.453,
     "papers_per_month": 39.2,
-    "score": 107.3
+    "score": 107.7
    }
   },
   {
@@ -242,7 +242,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 4210
+   "count": 4211
   },
   {
    "id": "survey",
@@ -257,7 +257,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1166
+   "count": 1167
   }
  ],
  "timeline": [
@@ -17434,6 +17434,11 @@
   [
    "2026-04",
    "applications",
+   "method"
+  ],
+  [
+   "2026-04",
+   "applications",
    "theory"
   ],
   [
@@ -17975,6 +17980,11 @@
    "2026-04",
    "deep-bayesian",
    "method"
+  ],
+  [
+   "2026-04",
+   "deep-bayesian",
+   "theory"
   ],
   [
    "2026-04",
@@ -29455,7 +29465,7 @@
    "recent": 26,
    "total": 41,
    "burst_score": 1.14,
-   "recent_share": 0.0081
+   "recent_share": 0.008
   },
   {
    "keyword": "posterior approximation",
@@ -29469,21 +29479,21 @@
    "recent": 965,
    "total": 1662,
    "burst_score": 1.05,
-   "recent_share": 0.2989
+   "recent_share": 0.2987
   },
   {
    "keyword": "posterior",
-   "recent": 1308,
-   "total": 2319,
+   "recent": 1310,
+   "total": 2321,
    "burst_score": 1.02,
-   "recent_share": 0.4051
+   "recent_share": 0.4054
   },
   {
    "keyword": "uncertainty quantification",
-   "recent": 384,
-   "total": 704,
-   "burst_score": 0.98,
-   "recent_share": 0.1189
+   "recent": 386,
+   "total": 706,
+   "burst_score": 0.99,
+   "recent_share": 0.1195
   },
   {
    "keyword": "model selection",
@@ -29508,10 +29518,10 @@
   },
   {
    "keyword": "variational inference",
-   "recent": 229,
-   "total": 519,
+   "recent": 230,
+   "total": 520,
    "burst_score": 0.8,
-   "recent_share": 0.0709
+   "recent_share": 0.0712
   },
   {
    "keyword": "conjugate prior",
