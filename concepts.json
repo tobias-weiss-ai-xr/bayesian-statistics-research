@@ -60,14 +60,14 @@
       "term": "Bayesian inference",
       "kind": "curated",
       "seed": true,
-      "df": 1353,
+      "df": 1354,
       "match": {
         "type": "text",
         "forms": [
           "bayesian inference"
         ]
       },
-      "papers": 1353,
+      "papers": 1354,
       "top_cells": [
         "inference/method",
         "computation/method",
@@ -79,7 +79,7 @@
       "term": "Bayesian Deep Learning",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1039,
+      "df": 1040,
       "match": {
         "type": "field",
         "field": "category",
@@ -91,7 +91,7 @@
         "deep-bayesian/application",
         "deep-bayesian/evaluation"
       ],
-      "papers": 1039
+      "papers": 1040
     },
     {
       "term": "Markov chain Monte Carlo",
@@ -135,14 +135,14 @@
       "term": "uncertainty quantification",
       "kind": "curated",
       "seed": true,
-      "df": 702,
+      "df": 704,
       "match": {
         "type": "text",
         "forms": [
           "uncertainty quantification"
         ]
       },
-      "papers": 702,
+      "papers": 704,
       "top_cells": [
         "deep-bayesian/method",
         "inference/method",
@@ -192,14 +192,14 @@
       "term": "variational inference",
       "kind": "curated",
       "seed": true,
-      "df": 516,
+      "df": 517,
       "match": {
         "type": "text",
         "forms": [
           "variational inference"
         ]
       },
-      "papers": 516,
+      "papers": 517,
       "top_cells": [
         "computation/method",
         "computation/theory",
@@ -285,7 +285,7 @@
       "term": "Applications",
       "kind": "taxonomy",
       "seed": true,
-      "df": 451,
+      "df": 452,
       "match": {
         "type": "field",
         "field": "category",
@@ -297,7 +297,7 @@
         "applications/application",
         "applications/survey"
       ],
-      "papers": 451
+      "papers": 452
     },
     {
       "term": "posterior distribution",
@@ -341,14 +341,14 @@
       "term": "calibration",
       "kind": "curated",
       "seed": true,
-      "df": 387,
+      "df": 388,
       "match": {
         "type": "text",
         "forms": [
           "calibration"
         ]
       },
-      "papers": 387,
+      "papers": 388,
       "top_cells": [
         "inference/method",
         "deep-bayesian/method",
@@ -434,14 +434,14 @@
       "term": "sequential Monte Carlo",
       "kind": "curated",
       "seed": true,
-      "df": 252,
+      "df": 253,
       "match": {
         "type": "text",
         "forms": [
           "sequential monte carlo"
         ]
       },
-      "papers": 252,
+      "papers": 253,
       "top_cells": [
         "computation/method",
         "computation/development",
@@ -491,14 +491,14 @@
       "term": "Bayesian neural network",
       "kind": "curated",
       "seed": true,
-      "df": 214,
+      "df": 215,
       "match": {
         "type": "text",
         "forms": [
           "bayesian neural network"
         ]
       },
-      "papers": 214,
+      "papers": 215,
       "top_cells": [
         "deep-bayesian/method",
         "deep-bayesian/theory",
@@ -719,14 +719,14 @@
       "term": "epistemic uncertainty",
       "kind": "curated",
       "seed": true,
-      "df": 115,
+      "df": 116,
       "match": {
         "type": "text",
         "forms": [
           "epistemic uncertainty"
         ]
       },
-      "papers": 115,
+      "papers": 116,
       "top_cells": [
         "deep-bayesian/method",
         "inference/method",
@@ -776,14 +776,14 @@
       "term": "posterior predictive",
       "kind": "curated",
       "seed": true,
-      "df": 102,
+      "df": 103,
       "match": {
         "type": "text",
         "forms": [
           "posterior predictive"
         ]
       },
-      "papers": 102,
+      "papers": 103,
       "top_cells": [
         "inference/method",
         "inference/theory",
@@ -852,14 +852,14 @@
       "term": "Metropolis-Hastings",
       "kind": "curated",
       "seed": true,
-      "df": 82,
+      "df": 83,
       "match": {
         "type": "text",
         "forms": [
           "metropolis-hastings"
         ]
       },
-      "papers": 82,
+      "papers": 83,
       "top_cells": [
         "computation/method",
         "inference/method",
@@ -944,6 +944,25 @@
       ]
     },
     {
+      "term": "importance sampling",
+      "kind": "curated",
+      "seed": true,
+      "df": 72,
+      "match": {
+        "type": "text",
+        "forms": [
+          "importance sampling"
+        ]
+      },
+      "papers": 72,
+      "top_cells": [
+        "computation/method",
+        "inference/method",
+        "inference/theory",
+        "computation/development"
+      ]
+    },
+    {
       "term": "Monte Carlo dropout",
       "kind": "curated",
       "seed": true,
@@ -960,25 +979,6 @@
         "deep-bayesian/theory",
         "computation/method",
         "inference/method"
-      ]
-    },
-    {
-      "term": "importance sampling",
-      "kind": "curated",
-      "seed": true,
-      "df": 71,
-      "match": {
-        "type": "text",
-        "forms": [
-          "importance sampling"
-        ]
-      },
-      "papers": 71,
-      "top_cells": [
-        "computation/method",
-        "inference/method",
-        "inference/theory",
-        "computation/development"
       ]
     },
     {
@@ -1194,14 +1194,14 @@
       "term": "aleatoric uncertainty",
       "kind": "curated",
       "seed": true,
-      "df": 46,
+      "df": 47,
       "match": {
         "type": "text",
         "forms": [
           "aleatoric uncertainty"
         ]
       },
-      "papers": 46,
+      "papers": 47,
       "top_cells": [
         "deep-bayesian/method",
         "deep-bayesian/theory",
@@ -1213,14 +1213,14 @@
       "term": "deep ensembles",
       "kind": "curated",
       "seed": true,
-      "df": 46,
+      "df": 47,
       "match": {
         "type": "text",
         "forms": [
           "deep ensembles"
         ]
       },
-      "papers": 46,
+      "papers": 47,
       "top_cells": [
         "deep-bayesian/method",
         "deep-bayesian/theory",

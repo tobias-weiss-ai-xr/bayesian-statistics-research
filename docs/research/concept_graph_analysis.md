@@ -1,20 +1,20 @@
 # Concept Graph Analysis
 
-**Generated:** 154 nodes, 2169 edges, 1 components, 1 communities (modularity -281.22). Edges = co-occurrence.
+**Generated:** 154 nodes, 2172 edges, 1 components, 1 communities (modularity -281.216). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.0917, degree 116, df 2337
-- **Bayesian inference** — PR 0.0529, degree 102, df 1353
-- **Computational Methods** — PR 0.0503, degree 96, df 1420
-- **Inference & Posterior Estimation** — PR 0.0447, degree 94, df 1544
+- **framework** — PR 0.0915, degree 116, df 2337
+- **Bayesian inference** — PR 0.0529, degree 102, df 1354
+- **Computational Methods** — PR 0.0502, degree 96, df 1420
+- **Inference & Posterior Estimation** — PR 0.0446, degree 94, df 1544
 - **Markov chain Monte Carlo** — PR 0.0415, degree 94, df 968
-- **likelihood** — PR 0.0346, degree 98, df 778
-- **uncertainty quantification** — PR 0.0312, degree 85, df 702
+- **likelihood** — PR 0.0345, degree 98, df 778
+- **uncertainty quantification** — PR 0.0313, degree 85, df 704
 - **MCMC** — PR 0.0309, degree 94, df 619
-- **Bayesian Deep Learning** — PR 0.0283, degree 72, df 1039
-- **variational inference** — PR 0.0235, degree 74, df 516
-- **evidence** — PR 0.0232, degree 90, df 520
+- **Bayesian Deep Learning** — PR 0.0283, degree 72, df 1040
+- **variational inference** — PR 0.0236, degree 74, df 517
+- **evidence** — PR 0.0231, degree 90, df 520
 - **dataset** — PR 0.0229, degree 93, df 478
 
 ## Bridge nodes (high betweenness — connect clusters)
@@ -39,7 +39,7 @@
 - framework ↔ coarse-to-fine (weight 3, EB 76.0)
 - dataset ↔ literature review (weight 2, EB 69.0216)
 - framework ↔ contextual bandit (weight 2, EB 68.0706)
-- review ↔ Surveys & Tutorials (weight 3, EB 67.6934)
+- review ↔ Surveys & Tutorials (weight 3, EB 67.6927)
 - Bayesian inference ↔ rstanarm (weight 2, EB 66.7684)
 - Computational Methods ↔ Indian buffet process (weight 2, EB 63.5439)
 

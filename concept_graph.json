@@ -22,13 +22,13 @@
       "id": 3,
       "term": "Bayesian inference",
       "kind": "curated",
-      "df": 1353
+      "df": 1354
     },
     {
       "id": 4,
       "term": "Bayesian Deep Learning",
       "kind": "taxonomy",
-      "df": 1039
+      "df": 1040
     },
     {
       "id": 5,
@@ -46,7 +46,7 @@
       "id": 7,
       "term": "uncertainty quantification",
       "kind": "curated",
-      "df": 702
+      "df": 704
     },
     {
       "id": 8,
@@ -64,7 +64,7 @@
       "id": 10,
       "term": "variational inference",
       "kind": "curated",
-      "df": 516
+      "df": 517
     },
     {
       "id": 11,
@@ -94,7 +94,7 @@
       "id": 15,
       "term": "Applications",
       "kind": "taxonomy",
-      "df": 451
+      "df": 452
     },
     {
       "id": 16,
@@ -112,7 +112,7 @@
       "id": 18,
       "term": "calibration",
       "kind": "curated",
-      "df": 387
+      "df": 388
     },
     {
       "id": 19,
@@ -142,7 +142,7 @@
       "id": 23,
       "term": "sequential Monte Carlo",
       "kind": "curated",
-      "df": 252
+      "df": 253
     },
     {
       "id": 24,
@@ -160,7 +160,7 @@
       "id": 26,
       "term": "Bayesian neural network",
       "kind": "curated",
-      "df": 214
+      "df": 215
     },
     {
       "id": 27,
@@ -232,7 +232,7 @@
       "id": 38,
       "term": "epistemic uncertainty",
       "kind": "curated",
-      "df": 115
+      "df": 116
     },
     {
       "id": 39,
@@ -250,7 +250,7 @@
       "id": 41,
       "term": "posterior predictive",
       "kind": "curated",
-      "df": 102
+      "df": 103
     },
     {
       "id": 42,
@@ -274,7 +274,7 @@
       "id": 45,
       "term": "Metropolis-Hastings",
       "kind": "curated",
-      "df": 82
+      "df": 83
     },
     {
       "id": 46,
@@ -302,15 +302,15 @@
     },
     {
       "id": 50,
-      "term": "Monte Carlo dropout",
+      "term": "importance sampling",
       "kind": "curated",
       "df": 72
     },
     {
       "id": 51,
-      "term": "importance sampling",
+      "term": "Monte Carlo dropout",
       "kind": "curated",
-      "df": 71
+      "df": 72
     },
     {
       "id": 52,
@@ -382,13 +382,13 @@
       "id": 63,
       "term": "aleatoric uncertainty",
       "kind": "curated",
-      "df": 46
+      "df": 47
     },
     {
       "id": 64,
       "term": "deep ensembles",
       "kind": "curated",
-      "df": 46
+      "df": 47
     },
     {
       "id": 65,
@@ -1044,12 +1044,12 @@
     {
       "source": 7,
       "target": 10,
-      "weight": 107
+      "weight": 108
     },
     {
       "source": 7,
       "target": 18,
-      "weight": 112
+      "weight": 113
     },
     {
       "source": 8,
@@ -2173,7 +2173,7 @@
     },
     {
       "source": 0,
-      "target": 51,
+      "target": 50,
       "weight": 30
     },
     {
@@ -2198,7 +2198,7 @@
     },
     {
       "source": 6,
-      "target": 51,
+      "target": 50,
       "weight": 19
     },
     {
@@ -2218,7 +2218,7 @@
     },
     {
       "source": 11,
-      "target": 51,
+      "target": 50,
       "weight": 7
     },
     {
@@ -2228,7 +2228,7 @@
     },
     {
       "source": 17,
-      "target": 51,
+      "target": 50,
       "weight": 11
     },
     {
@@ -2243,7 +2243,7 @@
     },
     {
       "source": 24,
-      "target": 51,
+      "target": 50,
       "weight": 3
     },
     {
@@ -2253,12 +2253,12 @@
     },
     {
       "source": 42,
-      "target": 51,
+      "target": 50,
       "weight": 5
     },
     {
       "source": 44,
-      "target": 51,
+      "target": 50,
       "weight": 5
     },
     {
@@ -2454,12 +2454,12 @@
     {
       "source": 4,
       "target": 7,
-      "weight": 302
+      "weight": 303
     },
     {
       "source": 4,
       "target": 10,
-      "weight": 71
+      "weight": 72
     },
     {
       "source": 7,
@@ -2514,7 +2514,7 @@
     {
       "source": 3,
       "target": 10,
-      "weight": 152
+      "weight": 153
     },
     {
       "source": 13,
@@ -2559,12 +2559,12 @@
     {
       "source": 4,
       "target": 64,
-      "weight": 34
+      "weight": 35
     },
     {
       "source": 7,
       "target": 64,
-      "weight": 31
+      "weight": 32
     },
     {
       "source": 13,
@@ -2588,7 +2588,7 @@
     },
     {
       "source": 2,
-      "target": 51,
+      "target": 50,
       "weight": 28
     },
     {
@@ -2598,7 +2598,7 @@
     },
     {
       "source": 3,
-      "target": 51,
+      "target": 50,
       "weight": 31
     },
     {
@@ -2608,7 +2608,7 @@
     },
     {
       "source": 5,
-      "target": 51,
+      "target": 50,
       "weight": 19
     },
     {
@@ -2618,13 +2618,13 @@
     },
     {
       "source": 25,
-      "target": 51,
+      "target": 50,
       "weight": 3
     },
     {
       "source": 3,
       "target": 7,
-      "weight": 194
+      "weight": 195
     },
     {
       "source": 0,
@@ -2694,7 +2694,7 @@
     {
       "source": 4,
       "target": 26,
-      "weight": 192
+      "weight": 193
     },
     {
       "source": 4,
@@ -2708,7 +2708,7 @@
     },
     {
       "source": 0,
-      "target": 50,
+      "target": 51,
       "weight": 40
     },
     {
@@ -2718,7 +2718,7 @@
     },
     {
       "source": 4,
-      "target": 50,
+      "target": 51,
       "weight": 61
     },
     {
@@ -2728,12 +2728,12 @@
     },
     {
       "source": 26,
-      "target": 50,
+      "target": 51,
       "weight": 13
     },
     {
       "source": 34,
-      "target": 50,
+      "target": 51,
       "weight": 72
     },
     {
@@ -2914,7 +2914,7 @@
     {
       "source": 10,
       "target": 26,
-      "weight": 26
+      "weight": 27
     },
     {
       "source": 10,
@@ -3064,7 +3064,7 @@
     {
       "source": 3,
       "target": 4,
-      "weight": 136
+      "weight": 137
     },
     {
       "source": 0,
@@ -3074,12 +3074,12 @@
     {
       "source": 4,
       "target": 38,
-      "weight": 82
+      "weight": 83
     },
     {
       "source": 7,
       "target": 38,
-      "weight": 43
+      "weight": 44
     },
     {
       "source": 6,
@@ -3104,7 +3104,7 @@
     {
       "source": 7,
       "target": 26,
-      "weight": 63
+      "weight": 64
     },
     {
       "source": 7,
@@ -3159,7 +3159,7 @@
     {
       "source": 7,
       "target": 15,
-      "weight": 11
+      "weight": 12
     },
     {
       "source": 9,
@@ -3409,7 +3409,7 @@
     {
       "source": 3,
       "target": 26,
-      "weight": 19
+      "weight": 20
     },
     {
       "source": 3,
@@ -3884,7 +3884,7 @@
     {
       "source": 4,
       "target": 63,
-      "weight": 33
+      "weight": 34
     },
     {
       "source": 10,
@@ -3894,12 +3894,12 @@
     {
       "source": 10,
       "target": 38,
-      "weight": 15
+      "weight": 16
     },
     {
       "source": 10,
       "target": 63,
-      "weight": 8
+      "weight": 9
     },
     {
       "source": 13,
@@ -3929,16 +3929,16 @@
     {
       "source": 38,
       "target": 63,
-      "weight": 28
+      "weight": 29
     },
     {
       "source": 9,
-      "target": 51,
+      "target": 50,
       "weight": 8
     },
     {
       "source": 22,
-      "target": 51,
+      "target": 50,
       "weight": 2
     },
     {
@@ -3983,7 +3983,7 @@
     },
     {
       "source": 1,
-      "target": 51,
+      "target": 50,
       "weight": 28
     },
     {
@@ -4108,7 +4108,7 @@
     },
     {
       "source": 13,
-      "target": 50,
+      "target": 51,
       "weight": 24
     },
     {
@@ -4118,7 +4118,7 @@
     },
     {
       "source": 21,
-      "target": 50,
+      "target": 51,
       "weight": 10
     },
     {
@@ -4239,7 +4239,7 @@
     {
       "source": 7,
       "target": 41,
-      "weight": 25
+      "weight": 26
     },
     {
       "source": 12,
@@ -4347,7 +4347,7 @@
       "weight": 3
     },
     {
-      "source": 51,
+      "source": 50,
       "target": 61,
       "weight": 3
     },
@@ -4448,8 +4448,8 @@
     },
     {
       "source": 23,
-      "target": 51,
-      "weight": 13
+      "target": 50,
+      "weight": 14
     },
     {
       "source": 23,
@@ -4458,7 +4458,7 @@
     },
     {
       "source": 40,
-      "target": 51,
+      "target": 50,
       "weight": 6
     },
     {
@@ -4753,7 +4753,7 @@
     },
     {
       "source": 2,
-      "target": 50,
+      "target": 51,
       "weight": 7
     },
     {
@@ -4768,12 +4768,12 @@
     },
     {
       "source": 5,
-      "target": 50,
+      "target": 51,
       "weight": 4
     },
     {
       "source": 7,
-      "target": 50,
+      "target": 51,
       "weight": 42
     },
     {
@@ -4788,7 +4788,7 @@
     },
     {
       "source": 10,
-      "target": 50,
+      "target": 51,
       "weight": 16
     },
     {
@@ -4798,7 +4798,7 @@
     },
     {
       "source": 17,
-      "target": 50,
+      "target": 51,
       "weight": 6
     },
     {
@@ -4813,7 +4813,7 @@
     },
     {
       "source": 18,
-      "target": 50,
+      "target": 51,
       "weight": 22
     },
     {
@@ -4828,7 +4828,7 @@
     },
     {
       "source": 19,
-      "target": 50,
+      "target": 51,
       "weight": 3
     },
     {
@@ -5149,7 +5149,7 @@
     {
       "source": 4,
       "target": 41,
-      "weight": 13
+      "weight": 14
     },
     {
       "source": 4,
@@ -5254,12 +5254,12 @@
     {
       "source": 38,
       "target": 64,
-      "weight": 8
+      "weight": 9
     },
     {
       "source": 63,
       "target": 64,
-      "weight": 5
+      "weight": 6
     },
     {
       "source": 3,
@@ -5269,7 +5269,7 @@
     {
       "source": 3,
       "target": 41,
-      "weight": 40
+      "weight": 41
     },
     {
       "source": 31,
@@ -5279,7 +5279,7 @@
     {
       "source": 7,
       "target": 63,
-      "weight": 16
+      "weight": 17
     },
     {
       "source": 26,
@@ -5289,7 +5289,7 @@
     {
       "source": 26,
       "target": 63,
-      "weight": 8
+      "weight": 9
     },
     {
       "source": 31,
@@ -5359,7 +5359,7 @@
     {
       "source": 3,
       "target": 38,
-      "weight": 17
+      "weight": 18
     },
     {
       "source": 31,
@@ -5459,7 +5459,7 @@
     {
       "source": 18,
       "target": 45,
-      "weight": 5
+      "weight": 6
     },
     {
       "source": 1,
@@ -5474,7 +5474,7 @@
     {
       "source": 3,
       "target": 63,
-      "weight": 7
+      "weight": 8
     },
     {
       "source": 34,
@@ -5654,7 +5654,7 @@
     {
       "source": 7,
       "target": 45,
-      "weight": 5
+      "weight": 6
     },
     {
       "source": 18,
@@ -5744,7 +5744,7 @@
     {
       "source": 18,
       "target": 23,
-      "weight": 6
+      "weight": 7
     },
     {
       "source": 3,
@@ -5869,7 +5869,7 @@
     {
       "source": 26,
       "target": 38,
-      "weight": 15
+      "weight": 16
     },
     {
       "source": 7,
@@ -5889,7 +5889,7 @@
     {
       "source": 10,
       "target": 64,
-      "weight": 6
+      "weight": 7
     },
     {
       "source": 1,
@@ -6259,7 +6259,7 @@
     {
       "source": 7,
       "target": 23,
-      "weight": 8
+      "weight": 9
     },
     {
       "source": 7,
@@ -6348,7 +6348,7 @@
     },
     {
       "source": 1,
-      "target": 50,
+      "target": 51,
       "weight": 4
     },
     {
@@ -6363,11 +6363,11 @@
     },
     {
       "source": 38,
-      "target": 50,
+      "target": 51,
       "weight": 13
     },
     {
-      "source": 50,
+      "source": 51,
       "target": 64,
       "weight": 10
     },
@@ -6549,7 +6549,7 @@
     {
       "source": 15,
       "target": 18,
-      "weight": 23
+      "weight": 24
     },
     {
       "source": 3,
@@ -6833,7 +6833,7 @@
     },
     {
       "source": 12,
-      "target": 51,
+      "target": 50,
       "weight": 5
     },
     {
@@ -6843,7 +6843,7 @@
     },
     {
       "source": 39,
-      "target": 51,
+      "target": 50,
       "weight": 2
     },
     {
@@ -7023,7 +7023,7 @@
     },
     {
       "source": 3,
-      "target": 50,
+      "target": 51,
       "weight": 11
     },
     {
@@ -7047,7 +7047,7 @@
       "weight": 17
     },
     {
-      "source": 50,
+      "source": 51,
       "target": 92,
       "weight": 6
     },
@@ -7084,7 +7084,7 @@
     {
       "source": 23,
       "target": 45,
-      "weight": 5
+      "weight": 6
     },
     {
       "source": 9,
@@ -7434,7 +7434,7 @@
     {
       "source": 10,
       "target": 41,
-      "weight": 10
+      "weight": 11
     },
     {
       "source": 10,
@@ -7473,7 +7473,7 @@
     },
     {
       "source": 16,
-      "target": 51,
+      "target": 50,
       "weight": 6
     },
     {
@@ -7759,7 +7759,7 @@
     {
       "source": 26,
       "target": 64,
-      "weight": 4
+      "weight": 5
     },
     {
       "source": 29,
@@ -7773,7 +7773,7 @@
     },
     {
       "source": 29,
-      "target": 50,
+      "target": 51,
       "weight": 6
     },
     {
@@ -7783,7 +7783,7 @@
     },
     {
       "source": 31,
-      "target": 50,
+      "target": 51,
       "weight": 7
     },
     {
@@ -7792,7 +7792,7 @@
       "weight": 4
     },
     {
-      "source": 50,
+      "source": 51,
       "target": 63,
       "weight": 6
     },
@@ -8008,11 +8008,11 @@
     },
     {
       "source": 13,
-      "target": 51,
+      "target": 50,
       "weight": 5
     },
     {
-      "source": 51,
+      "source": 50,
       "target": 65,
       "weight": 3
     },
@@ -8049,7 +8049,7 @@
     {
       "source": 15,
       "target": 45,
-      "weight": 4
+      "weight": 5
     },
     {
       "source": 15,
@@ -8107,7 +8107,7 @@
       "weight": 5
     },
     {
-      "source": 51,
+      "source": 50,
       "target": 60,
       "weight": 2
     },
@@ -8313,12 +8313,12 @@
     },
     {
       "source": 8,
-      "target": 51,
+      "target": 50,
       "weight": 13
     },
     {
       "source": 10,
-      "target": 51,
+      "target": 50,
       "weight": 7
     },
     {
@@ -8328,12 +8328,12 @@
     },
     {
       "source": 19,
-      "target": 51,
+      "target": 50,
       "weight": 3
     },
     {
       "source": 21,
-      "target": 51,
+      "target": 50,
       "weight": 6
     },
     {
@@ -8529,7 +8529,7 @@
     {
       "source": 15,
       "target": 23,
-      "weight": 3
+      "weight": 4
     },
     {
       "source": 15,
@@ -8754,7 +8754,12 @@
     {
       "source": 3,
       "target": 64,
-      "weight": 7
+      "weight": 8
+    },
+    {
+      "source": 41,
+      "target": 64,
+      "weight": 2
     },
     {
       "source": 12,
@@ -8828,21 +8833,21 @@
     },
     {
       "source": 4,
-      "target": 51,
+      "target": 50,
       "weight": 2
     },
     {
       "source": 7,
-      "target": 51,
-      "weight": 6
+      "target": 50,
+      "weight": 7
     },
     {
       "source": 34,
-      "target": 51,
+      "target": 50,
       "weight": 2
     },
     {
-      "source": 51,
+      "source": 50,
       "target": 64,
       "weight": 2
     },
@@ -9217,12 +9222,12 @@
       "weight": 3
     },
     {
-      "source": 51,
+      "source": 50,
       "target": 52,
       "weight": 2
     },
     {
-      "source": 51,
+      "source": 50,
       "target": 62,
       "weight": 2
     },
@@ -9383,7 +9388,7 @@
     },
     {
       "source": 14,
-      "target": 51,
+      "target": 50,
       "weight": 2
     },
     {
@@ -9433,7 +9438,7 @@
     },
     {
       "source": 35,
-      "target": 51,
+      "target": 50,
       "weight": 2
     },
     {
@@ -9758,7 +9763,7 @@
     },
     {
       "source": 25,
-      "target": 50,
+      "target": 51,
       "weight": 6
     },
     {
@@ -9778,7 +9783,7 @@
     },
     {
       "source": 30,
-      "target": 50,
+      "target": 51,
       "weight": 5
     },
     {
@@ -9798,7 +9803,7 @@
     },
     {
       "source": 39,
-      "target": 50,
+      "target": 51,
       "weight": 2
     },
     {
@@ -9813,7 +9818,7 @@
     },
     {
       "source": 35,
-      "target": 50,
+      "target": 51,
       "weight": 3
     },
     {
@@ -10058,8 +10063,8 @@
     },
     {
       "source": 18,
-      "target": 51,
-      "weight": 6
+      "target": 50,
+      "weight": 7
     },
     {
       "source": 18,
@@ -10233,7 +10238,7 @@
     },
     {
       "source": 8,
-      "target": 50,
+      "target": 51,
       "weight": 3
     },
     {
@@ -10244,17 +10249,17 @@
     {
       "source": 38,
       "target": 41,
-      "weight": 2
+      "weight": 3
     },
     {
       "source": 41,
-      "target": 50,
+      "target": 51,
       "weight": 3
     },
     {
       "source": 41,
       "target": 63,
-      "weight": 2
+      "weight": 3
     },
     {
       "source": 2,
@@ -10509,6 +10514,11 @@
     {
       "source": 15,
       "target": 52,
+      "weight": 2
+    },
+    {
+      "source": 15,
+      "target": 50,
       "weight": 2
     },
     {
@@ -10777,6 +10787,11 @@
       "weight": 3
     },
     {
+      "source": 45,
+      "target": 50,
+      "weight": 2
+    },
+    {
       "source": 9,
       "target": 52,
       "weight": 8
@@ -10867,7 +10882,7 @@
       "weight": 2
     },
     {
-      "source": 51,
+      "source": 50,
       "target": 69,
       "weight": 3
     },
@@ -10883,7 +10898,7 @@
     },
     {
       "source": 16,
-      "target": 50,
+      "target": 51,
       "weight": 2
     },
     {
@@ -10903,7 +10918,7 @@
     },
     {
       "source": 43,
-      "target": 51,
+      "target": 50,
       "weight": 2
     },
     {
@@ -11149,16 +11164,16 @@
     {
       "source": 26,
       "target": 41,
-      "weight": 3
+      "weight": 4
     },
     {
       "source": 28,
-      "target": 50,
+      "target": 51,
       "weight": 3
     },
     {
       "source": 46,
-      "target": 50,
+      "target": 51,
       "weight": 3
     },
     {
@@ -11774,7 +11789,7 @@
   ],
   "stats": {
     "concepts": 154,
-    "edges": 2169,
-    "papers": 5825
+    "edges": 2172,
+    "papers": 5827
   }
 }

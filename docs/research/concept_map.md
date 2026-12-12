@@ -1,6 +1,6 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 154 concepts, 2169 relationships from 5825 papers. Edges = co-occurrence (shared papers).
+**Generated:** 154 concepts, 2172 relationships from 5827 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
@@ -9,30 +9,30 @@
 | framework | curated | 2337 |
 | Inference & Posterior Estimation | taxonomy | 1544 |
 | Computational Methods | taxonomy | 1420 |
-| Bayesian inference | curated | 1353 |
-| Bayesian Deep Learning | taxonomy | 1039 |
+| Bayesian inference | curated | 1354 |
+| Bayesian Deep Learning | taxonomy | 1040 |
 | Markov chain Monte Carlo | curated | 968 |
 | likelihood | curated | 778 |
-| uncertainty quantification | curated | 702 |
+| uncertainty quantification | curated | 704 |
 | MCMC | curated | 619 |
 | evidence | curated | 520 |
-| variational inference | curated | 516 |
+| variational inference | curated | 517 |
 | Model Selection & Averaging | taxonomy | 488 |
 | Hierarchical & Multilevel Models | taxonomy | 488 |
 | dataset | curated | 478 |
 | Bayesian optimization | curated | 462 |
-| Applications | taxonomy | 451 |
+| Applications | taxonomy | 452 |
 | posterior distribution | curated | 426 |
 | consistent | curated | 417 |
-| calibration | curated | 387 |
+| calibration | curated | 388 |
 | Gaussian process | curated | 378 |
 | Bayesian Nonparametrics | taxonomy | 348 |
 | benchmark | curated | 346 |
 | Bayes factor | curated | 266 |
-| sequential Monte Carlo | curated | 252 |
+| sequential Monte Carlo | curated | 253 |
 | model selection | curated | 251 |
 | coverage | curated | 251 |
-| Bayesian neural network | curated | 214 |
+| Bayesian neural network | curated | 215 |
 | Bayesian nonparametric | curated | 201 |
 | survey | curated | 174 |
 | review | curated | 154 |
@@ -44,7 +44,7 @@
 | case study | curated | 122 |
 | experiment | curated | 122 |
 | Dirichlet process | curated | 119 |
-| epistemic uncertainty | curated | 115 |
+| epistemic uncertainty | curated | 116 |
 | Hamiltonian Monte Carlo | curated | 113 |
 
 ## Relationships (top concepts → related concepts)
@@ -91,15 +91,15 @@
 - likelihood — 266 shared paper(s)
 - MCMC — 234 shared paper(s)
 - posterior distribution — 197 shared paper(s)
-- uncertainty quantification — 194 shared paper(s)
+- uncertainty quantification — 195 shared paper(s)
 
 ### Bayesian Deep Learning
 
 - framework — 427 shared paper(s)
-- uncertainty quantification — 302 shared paper(s)
-- Bayesian neural network — 192 shared paper(s)
+- uncertainty quantification — 303 shared paper(s)
+- Bayesian neural network — 193 shared paper(s)
 - dataset — 137 shared paper(s)
-- Bayesian inference — 136 shared paper(s)
+- Bayesian inference — 137 shared paper(s)
 - BNN — 113 shared paper(s)
 - Bayesian deep learning — 102 shared paper(s)
 - calibration — 100 shared paper(s)
@@ -129,13 +129,13 @@
 ### uncertainty quantification
 
 - framework — 392 shared paper(s)
-- Bayesian Deep Learning — 302 shared paper(s)
-- Bayesian inference — 194 shared paper(s)
+- Bayesian Deep Learning — 303 shared paper(s)
+- Bayesian inference — 195 shared paper(s)
 - Inference & Posterior Estimation — 177 shared paper(s)
 - Computational Methods — 137 shared paper(s)
-- calibration — 112 shared paper(s)
+- calibration — 113 shared paper(s)
 - Markov chain Monte Carlo — 108 shared paper(s)
-- variational inference — 107 shared paper(s)
+- variational inference — 108 shared paper(s)
 
 ### MCMC
 
@@ -164,9 +164,9 @@
 - Computational Methods — 337 shared paper(s)
 - framework — 230 shared paper(s)
 - Markov chain Monte Carlo — 159 shared paper(s)
-- Bayesian inference — 152 shared paper(s)
+- Bayesian inference — 153 shared paper(s)
 - MCMC — 110 shared paper(s)
-- uncertainty quantification — 107 shared paper(s)
+- uncertainty quantification — 108 shared paper(s)
 - Inference & Posterior Estimation — 92 shared paper(s)
 - posterior distribution — 80 shared paper(s)
 
@@ -251,7 +251,7 @@
 
 - framework — 189 shared paper(s)
 - Inference & Posterior Estimation — 114 shared paper(s)
-- uncertainty quantification — 112 shared paper(s)
+- uncertainty quantification — 113 shared paper(s)
 - Bayesian Deep Learning — 100 shared paper(s)
 - Bayesian inference — 85 shared paper(s)
 - Computational Methods — 61 shared paper(s)
