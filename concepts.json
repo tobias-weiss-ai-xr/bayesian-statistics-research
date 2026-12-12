@@ -5,14 +5,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 2332,
+      "df": 2337,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 2332,
+      "papers": 2337,
       "top_cells": [
         "inference/method",
         "computation/method",
@@ -24,7 +24,7 @@
       "term": "Inference & Posterior Estimation",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1540,
+      "df": 1544,
       "match": {
         "type": "field",
         "field": "category",
@@ -36,13 +36,13 @@
         "inference/application",
         "inference/systems"
       ],
-      "papers": 1540
+      "papers": 1544
     },
     {
       "term": "Computational Methods",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1418,
+      "df": 1420,
       "match": {
         "type": "field",
         "field": "category",
@@ -54,20 +54,20 @@
         "computation/theory",
         "computation/systems"
       ],
-      "papers": 1418
+      "papers": 1420
     },
     {
       "term": "Bayesian inference",
       "kind": "curated",
       "seed": true,
-      "df": 1350,
+      "df": 1353,
       "match": {
         "type": "text",
         "forms": [
           "bayesian inference"
         ]
       },
-      "papers": 1350,
+      "papers": 1353,
       "top_cells": [
         "inference/method",
         "computation/method",
@@ -79,7 +79,7 @@
       "term": "Bayesian Deep Learning",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1038,
+      "df": 1039,
       "match": {
         "type": "field",
         "field": "category",
@@ -91,20 +91,20 @@
         "deep-bayesian/application",
         "deep-bayesian/evaluation"
       ],
-      "papers": 1038
+      "papers": 1039
     },
     {
       "term": "Markov chain Monte Carlo",
       "kind": "curated",
       "seed": true,
-      "df": 963,
+      "df": 968,
       "match": {
         "type": "text",
         "forms": [
           "markov chain monte carlo"
         ]
       },
-      "papers": 963,
+      "papers": 968,
       "top_cells": [
         "computation/method",
         "inference/method",
@@ -116,14 +116,14 @@
       "term": "likelihood",
       "kind": "curated",
       "seed": true,
-      "df": 773,
+      "df": 778,
       "match": {
         "type": "text",
         "forms": [
           "likelihood"
         ]
       },
-      "papers": 773,
+      "papers": 778,
       "top_cells": [
         "inference/method",
         "computation/method",
@@ -135,14 +135,14 @@
       "term": "uncertainty quantification",
       "kind": "curated",
       "seed": true,
-      "df": 700,
+      "df": 702,
       "match": {
         "type": "text",
         "forms": [
           "uncertainty quantification"
         ]
       },
-      "papers": 700,
+      "papers": 702,
       "top_cells": [
         "deep-bayesian/method",
         "inference/method",
@@ -154,14 +154,14 @@
       "term": "MCMC",
       "kind": "curated",
       "seed": true,
-      "df": 617,
+      "df": 619,
       "match": {
         "type": "text",
         "forms": [
           "mcmc"
         ]
       },
-      "papers": 617,
+      "papers": 619,
       "top_cells": [
         "computation/method",
         "inference/method",
@@ -173,18 +173,18 @@
       "term": "evidence",
       "kind": "curated",
       "seed": true,
-      "df": 517,
+      "df": 520,
       "match": {
         "type": "text",
         "forms": [
           "evidence"
         ]
       },
-      "papers": 517,
+      "papers": 520,
       "top_cells": [
         "model-selection/method",
-        "inference/method",
         "hierarchical/method",
+        "inference/method",
         "computation/method"
       ]
     },
@@ -192,14 +192,14 @@
       "term": "variational inference",
       "kind": "curated",
       "seed": true,
-      "df": 515,
+      "df": 516,
       "match": {
         "type": "text",
         "forms": [
           "variational inference"
         ]
       },
-      "papers": 515,
+      "papers": 516,
       "top_cells": [
         "computation/method",
         "computation/theory",
@@ -211,7 +211,7 @@
       "term": "Model Selection & Averaging",
       "kind": "taxonomy",
       "seed": true,
-      "df": 483,
+      "df": 488,
       "match": {
         "type": "field",
         "field": "category",
@@ -223,13 +223,13 @@
         "model-selection/evaluation",
         "model-selection/development"
       ],
-      "papers": 483
+      "papers": 488
     },
     {
       "term": "Hierarchical & Multilevel Models",
       "kind": "taxonomy",
       "seed": true,
-      "df": 481,
+      "df": 488,
       "match": {
         "type": "field",
         "field": "category",
@@ -241,20 +241,20 @@
         "hierarchical/development",
         "hierarchical/systems"
       ],
-      "papers": 481
+      "papers": 488
     },
     {
       "term": "dataset",
       "kind": "curated",
       "seed": true,
-      "df": 477,
+      "df": 478,
       "match": {
         "type": "text",
         "forms": [
           "dataset"
         ]
       },
-      "papers": 477,
+      "papers": 478,
       "top_cells": [
         "deep-bayesian/method",
         "inference/method",
@@ -285,7 +285,7 @@
       "term": "Applications",
       "kind": "taxonomy",
       "seed": true,
-      "df": 448,
+      "df": 451,
       "match": {
         "type": "field",
         "field": "category",
@@ -297,20 +297,20 @@
         "applications/application",
         "applications/survey"
       ],
-      "papers": 448
+      "papers": 451
     },
     {
       "term": "posterior distribution",
       "kind": "curated",
       "seed": true,
-      "df": 425,
+      "df": 426,
       "match": {
         "type": "text",
         "forms": [
           "posterior distribution"
         ]
       },
-      "papers": 425,
+      "papers": 426,
       "top_cells": [
         "inference/method",
         "computation/method",
@@ -322,14 +322,14 @@
       "term": "consistent",
       "kind": "curated",
       "seed": true,
-      "df": 416,
+      "df": 417,
       "match": {
         "type": "text",
         "forms": [
           "consistent"
         ]
       },
-      "papers": 416,
+      "papers": 417,
       "top_cells": [
         "computation/method",
         "model-selection/method",
@@ -396,14 +396,14 @@
       "term": "benchmark",
       "kind": "curated",
       "seed": true,
-      "df": 345,
+      "df": 346,
       "match": {
         "type": "text",
         "forms": [
           "benchmark"
         ]
       },
-      "papers": 345,
+      "papers": 346,
       "top_cells": [
         "computation/method",
         "inference/method",
@@ -415,14 +415,14 @@
       "term": "Bayes factor",
       "kind": "curated",
       "seed": true,
-      "df": 263,
+      "df": 266,
       "match": {
         "type": "text",
         "forms": [
           "bayes factor"
         ]
       },
-      "papers": 263,
+      "papers": 266,
       "top_cells": [
         "model-selection/method",
         "model-selection/theory",
@@ -450,41 +450,41 @@
       ]
     },
     {
-      "term": "coverage",
-      "kind": "curated",
-      "seed": true,
-      "df": 250,
-      "match": {
-        "type": "text",
-        "forms": [
-          "coverage"
-        ]
-      },
-      "papers": 250,
-      "top_cells": [
-        "inference/method",
-        "deep-bayesian/method",
-        "inference/theory",
-        "computation/method"
-      ]
-    },
-    {
       "term": "model selection",
       "kind": "curated",
       "seed": true,
-      "df": 248,
+      "df": 251,
       "match": {
         "type": "text",
         "forms": [
           "model selection"
         ]
       },
-      "papers": 248,
+      "papers": 251,
       "top_cells": [
         "model-selection/method",
         "model-selection/theory",
         "inference/method",
         "inference/theory"
+      ]
+    },
+    {
+      "term": "coverage",
+      "kind": "curated",
+      "seed": true,
+      "df": 251,
+      "match": {
+        "type": "text",
+        "forms": [
+          "coverage"
+        ]
+      },
+      "papers": 251,
+      "top_cells": [
+        "inference/method",
+        "deep-bayesian/method",
+        "inference/theory",
+        "computation/method"
       ]
     },
     {
@@ -510,14 +510,14 @@
       "term": "Bayesian nonparametric",
       "kind": "curated",
       "seed": true,
-      "df": 200,
+      "df": 201,
       "match": {
         "type": "text",
         "forms": [
           "bayesian nonparametric"
         ]
       },
-      "papers": 200,
+      "papers": 201,
       "top_cells": [
         "nonparametric/method",
         "inference/theory",
@@ -529,14 +529,14 @@
       "term": "survey",
       "kind": "curated",
       "seed": true,
-      "df": 172,
+      "df": 174,
       "match": {
         "type": "text",
         "forms": [
           "survey"
         ]
       },
-      "papers": 172,
+      "papers": 174,
       "top_cells": [
         "hierarchical/method",
         "inference/method",
@@ -548,19 +548,19 @@
       "term": "review",
       "kind": "curated",
       "seed": true,
-      "df": 152,
+      "df": 154,
       "match": {
         "type": "text",
         "forms": [
           "review"
         ]
       },
-      "papers": 152,
+      "papers": 154,
       "top_cells": [
         "deep-bayesian/method",
         "computation/method",
-        "applications/method",
-        "hierarchical/method"
+        "hierarchical/method",
+        "applications/method"
       ]
     },
     {
@@ -833,14 +833,14 @@
       "term": "marginal likelihood",
       "kind": "curated",
       "seed": true,
-      "df": 87,
+      "df": 88,
       "match": {
         "type": "text",
         "forms": [
           "marginal likelihood"
         ]
       },
-      "papers": 87,
+      "papers": 88,
       "top_cells": [
         "inference/method",
         "model-selection/method",
@@ -966,14 +966,14 @@
       "term": "importance sampling",
       "kind": "curated",
       "seed": true,
-      "df": 70,
+      "df": 71,
       "match": {
         "type": "text",
         "forms": [
           "importance sampling"
         ]
       },
-      "papers": 70,
+      "papers": 71,
       "top_cells": [
         "computation/method",
         "inference/method",
@@ -1115,6 +1115,25 @@
       ]
     },
     {
+      "term": "prior specification",
+      "kind": "curated",
+      "seed": true,
+      "df": 51,
+      "match": {
+        "type": "text",
+        "forms": [
+          "prior specification"
+        ]
+      },
+      "papers": 51,
+      "top_cells": [
+        "priors/method",
+        "inference/theory",
+        "priors/theory",
+        "nonparametric/method"
+      ]
+    },
+    {
       "term": "highest posterior density",
       "kind": "curated",
       "seed": true,
@@ -1150,25 +1169,6 @@
         "computation/development",
         "applications/method",
         "inference/method"
-      ]
-    },
-    {
-      "term": "prior specification",
-      "kind": "curated",
-      "seed": true,
-      "df": 49,
-      "match": {
-        "type": "text",
-        "forms": [
-          "prior specification"
-        ]
-      },
-      "papers": 49,
-      "top_cells": [
-        "priors/method",
-        "inference/theory",
-        "priors/theory",
-        "nonparametric/method"
       ]
     },
     {
@@ -1248,6 +1248,25 @@
       ]
     },
     {
+      "term": "reproducibility",
+      "kind": "curated",
+      "seed": true,
+      "df": 43,
+      "match": {
+        "type": "text",
+        "forms": [
+          "reproducibility"
+        ]
+      },
+      "papers": 43,
+      "top_cells": [
+        "inference/method",
+        "applications/method",
+        "applications/theory",
+        "computation/development"
+      ]
+    },
+    {
       "term": "HMC",
       "kind": "curated",
       "seed": true,
@@ -1286,25 +1305,6 @@
       ]
     },
     {
-      "term": "reproducibility",
-      "kind": "curated",
-      "seed": true,
-      "df": 42,
-      "match": {
-        "type": "text",
-        "forms": [
-          "reproducibility"
-        ]
-      },
-      "papers": 42,
-      "top_cells": [
-        "inference/method",
-        "applications/method",
-        "applications/theory",
-        "computation/development"
-      ]
-    },
-    {
       "term": "effective sample size",
       "kind": "curated",
       "seed": true,
@@ -1327,14 +1327,14 @@
       "term": "Stan",
       "kind": "curated",
       "seed": true,
-      "df": 39,
+      "df": 40,
       "match": {
         "type": "text",
         "forms": [
           "stan"
         ]
       },
-      "papers": 39,
+      "papers": 40,
       "top_cells": [
         "computation/development",
         "inference/method",
@@ -1360,6 +1360,25 @@
       "papers": 37
     },
     {
+      "term": "stochastic variational inference",
+      "kind": "curated",
+      "seed": true,
+      "df": 36,
+      "match": {
+        "type": "text",
+        "forms": [
+          "stochastic variational inference"
+        ]
+      },
+      "papers": 36,
+      "top_cells": [
+        "computation/method",
+        "computation/theory",
+        "inference/method",
+        "deep-bayesian/method"
+      ]
+    },
+    {
       "term": "Bayesian hierarchical model",
       "kind": "curated",
       "seed": true,
@@ -1376,25 +1395,6 @@
         "computation/method",
         "inference/method",
         "hierarchical/theory"
-      ]
-    },
-    {
-      "term": "stochastic variational inference",
-      "kind": "curated",
-      "seed": true,
-      "df": 35,
-      "match": {
-        "type": "text",
-        "forms": [
-          "stochastic variational inference"
-        ]
-      },
-      "papers": 35,
-      "top_cells": [
-        "computation/method",
-        "computation/theory",
-        "inference/method",
-        "deep-bayesian/method"
       ]
     },
     {
@@ -1458,14 +1458,14 @@
       "term": "autocorrelation",
       "kind": "curated",
       "seed": true,
-      "df": 29,
+      "df": 30,
       "match": {
         "type": "text",
         "forms": [
           "autocorrelation"
         ]
       },
-      "papers": 29,
+      "papers": 30,
       "top_cells": [
         "computation/method",
         "inference/method",
@@ -1531,6 +1531,25 @@
       ]
     },
     {
+      "term": "informative prior",
+      "kind": "curated",
+      "seed": true,
+      "df": 21,
+      "match": {
+        "type": "text",
+        "forms": [
+          "informative prior"
+        ]
+      },
+      "papers": 21,
+      "top_cells": [
+        "computation/method",
+        "applications/method",
+        "model-selection/method",
+        "inference/theory"
+      ]
+    },
+    {
       "term": "HPD",
       "kind": "curated",
       "seed": true,
@@ -1547,25 +1566,6 @@
         "inference/method",
         "deep-bayesian/method",
         "model-selection/method"
-      ]
-    },
-    {
-      "term": "informative prior",
-      "kind": "curated",
-      "seed": true,
-      "df": 20,
-      "match": {
-        "type": "text",
-        "forms": [
-          "informative prior"
-        ]
-      },
-      "papers": 20,
-      "top_cells": [
-        "computation/method",
-        "applications/method",
-        "model-selection/method",
-        "inference/theory"
       ]
     },
     {
@@ -1686,19 +1686,38 @@
       "term": "systematic review",
       "kind": "curated",
       "seed": true,
-      "df": 18,
+      "df": 19,
       "match": {
         "type": "text",
         "forms": [
           "systematic review"
         ]
       },
-      "papers": 18,
+      "papers": 19,
       "top_cells": [
         "hierarchical/method",
         "applications/theory",
         "deep-bayesian/method",
         "hierarchical/systems"
+      ]
+    },
+    {
+      "term": "PyMC",
+      "kind": "curated",
+      "seed": true,
+      "df": 18,
+      "match": {
+        "type": "text",
+        "forms": [
+          "pymc"
+        ]
+      },
+      "papers": 18,
+      "top_cells": [
+        "computation/development",
+        "hierarchical/method",
+        "hierarchical/theory",
+        "priors/method"
       ]
     },
     {
@@ -1756,25 +1775,6 @@
         "inference/method",
         "deep-bayesian/method",
         "nonparametric/method"
-      ]
-    },
-    {
-      "term": "PyMC",
-      "kind": "curated",
-      "seed": true,
-      "df": 17,
-      "match": {
-        "type": "text",
-        "forms": [
-          "pymc"
-        ]
-      },
-      "papers": 17,
-      "top_cells": [
-        "computation/development",
-        "hierarchical/method",
-        "hierarchical/theory",
-        "priors/method"
       ]
     },
     {

@@ -1,21 +1,21 @@
 # Concept Graph Analysis
 
-**Generated:** 154 nodes, 2165 edges, 1 components, 1 communities (modularity -280.378). Edges = co-occurrence.
+**Generated:** 154 nodes, 2169 edges, 1 components, 1 communities (modularity -281.22). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.0917, degree 116, df 2332
-- **Bayesian inference** — PR 0.0530, degree 102, df 1350
-- **Computational Methods** — PR 0.0504, degree 96, df 1418
-- **Inference & Posterior Estimation** — PR 0.0447, degree 94, df 1540
-- **Markov chain Monte Carlo** — PR 0.0414, degree 94, df 963
-- **likelihood** — PR 0.0344, degree 98, df 773
-- **uncertainty quantification** — PR 0.0312, degree 85, df 700
-- **MCMC** — PR 0.0309, degree 94, df 617
-- **Bayesian Deep Learning** — PR 0.0284, degree 72, df 1038
-- **variational inference** — PR 0.0235, degree 74, df 515
-- **evidence** — PR 0.0231, degree 89, df 517
-- **dataset** — PR 0.0229, degree 93, df 477
+- **framework** — PR 0.0917, degree 116, df 2337
+- **Bayesian inference** — PR 0.0529, degree 102, df 1353
+- **Computational Methods** — PR 0.0503, degree 96, df 1420
+- **Inference & Posterior Estimation** — PR 0.0447, degree 94, df 1544
+- **Markov chain Monte Carlo** — PR 0.0415, degree 94, df 968
+- **likelihood** — PR 0.0346, degree 98, df 778
+- **uncertainty quantification** — PR 0.0312, degree 85, df 702
+- **MCMC** — PR 0.0309, degree 94, df 619
+- **Bayesian Deep Learning** — PR 0.0283, degree 72, df 1039
+- **variational inference** — PR 0.0235, degree 74, df 516
+- **evidence** — PR 0.0232, degree 90, df 520
+- **dataset** — PR 0.0229, degree 93, df 478
 
 ## Bridge nodes (high betweenness — connect clusters)
 
@@ -36,12 +36,12 @@
 - framework ↔ TensorFlow Probability (weight 2, EB 126.0)
 - Bayesian optimization ↔ multi-armed bandit (weight 2, EB 126.0)
 - informative prior ↔ weakly informative prior (weight 3, EB 126.0)
-- framework ↔ coarse-to-fine (weight 3, EB 76.5)
-- dataset ↔ literature review (weight 2, EB 69.6883)
+- framework ↔ coarse-to-fine (weight 3, EB 76.0)
+- dataset ↔ literature review (weight 2, EB 69.0216)
 - framework ↔ contextual bandit (weight 2, EB 68.0706)
-- review ↔ Surveys & Tutorials (weight 3, EB 67.2062)
+- review ↔ Surveys & Tutorials (weight 3, EB 67.6934)
 - Bayesian inference ↔ rstanarm (weight 2, EB 66.7684)
-- Computational Methods ↔ Indian buffet process (weight 2, EB 63.5377)
+- Computational Methods ↔ Indian buffet process (weight 2, EB 63.5439)
 
 ## Communities (clusters of related concepts)
 
