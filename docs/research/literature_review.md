@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-05  
-**Corpus:** 5,803 papers across 9 categories
+**Generated:** 2026-12-12  
+**Corpus:** 5,825 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Inference & Posterior Estimation | 1540 |
-| 2 | Computational Methods | 1418 |
-| 3 | Bayesian Deep Learning | 1038 |
-| 4 | Model Selection & Averaging | 483 |
-| 5 | Hierarchical & Multilevel Models | 481 |
-| 6 | Applications | 448 |
+| 1 | Inference & Posterior Estimation | 1544 |
+| 2 | Computational Methods | 1420 |
+| 3 | Bayesian Deep Learning | 1039 |
+| 4 | Model Selection & Averaging | 488 |
+| 5 | Hierarchical & Multilevel Models | 488 |
+| 6 | Applications | 451 |
 | 7 | Bayesian Nonparametrics | 348 |
 | 8 | Prior Specification & Elicitation | 37 |
 
 **Time span:** 1972–2026 (median year 2009)
-**Dominant aspects:** Method (4203), Theory (1153), Development (323)
+**Dominant aspects:** Method (4210), Theory (1166), Development (324)
 
 ---
 
@@ -30,13 +30,13 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Priors | 37 | 22 | 7 | +214% | 60% | 1.8 |
-| Computation | 1418 | 861 | 312 | +176% | 61% | 71.8 |
-| Hierarchical | 481 | 296 | 111 | +167% | 62% | 24.7 |
-| Applications | 448 | 279 | 106 | +163% | 62% | 23.2 |
-| Model Selection | 483 | 282 | 110 | +156% | 58% | 23.5 |
+| Computation | 1420 | 862 | 313 | +175% | 61% | 71.8 |
+| Hierarchical | 488 | 303 | 111 | +173% | 62% | 25.2 |
+| Applications | 451 | 282 | 106 | +166% | 62% | 23.5 |
+| Model Selection | 488 | 285 | 111 | +157% | 58% | 23.8 |
 | Nonparametric | 348 | 194 | 82 | +137% | 56% | 16.2 |
-| Inference | 1540 | 808 | 367 | +120% | 52% | 67.3 |
-| Deep Bayesian | 1038 | 469 | 290 | +62% | 45% | 39.1 |
+| Inference | 1544 | 811 | 368 | +120% | 52% | 67.6 |
+| Deep Bayesian | 1039 | 470 | 290 | +62% | 45% | 39.2 |
 | Survey | 10 | 0 | 0 | — | 0% | 0.0 |
 
 ---
@@ -50,9 +50,9 @@
 | `applications/systems` | 1 |
 | `computation/survey` | 1 |
 | `computation/application` | 1 |
-| `inference/experiment` | 1 |
 | `priors/application` | 1 |
 | `deep-bayesian/survey` | 2 |
+| `hierarchical/experiment` | 2 |
 
 ---
 
@@ -61,7 +61,7 @@
 
 ### Inference & Posterior Estimation (`inference`)
 
-**Corpus size:** 1540 papers
+**Corpus size:** 1544 papers
 
 **Recent papers:**
 
@@ -73,7 +73,7 @@
 
 ### Computational Methods (`computation`)
 
-**Corpus size:** 1418 papers
+**Corpus size:** 1420 papers
 
 **Recent papers:**
 
@@ -85,7 +85,7 @@
 
 ### Bayesian Deep Learning (`deep-bayesian`)
 
-**Corpus size:** 1038 papers
+**Corpus size:** 1039 papers
 
 **Recent papers:**
 
@@ -97,19 +97,19 @@
 
 ### Model Selection & Averaging (`model-selection`)
 
-**Corpus size:** 483 papers
+**Corpus size:** 488 papers
 
 **Recent papers:**
 
 - [2026-12] P_hacking — https://doi.org/10.17632/d2g98jd9gs
 - [2026-12] Multichannel ringdown spectroscopy with greybody factors — https://arxiv.org/abs/2612.03836
-- [2026-11] Bayesian and frequentist constraints on dark energy parameterizations using non-CMB data — https://arxiv.org/abs/2611.01505
+- [2026-12] From stellar winds to pair instability: the metallicity-dependent maximum black-hole mass from  — https://arxiv.org/abs/2612.10168
 
 ---
 
 ### Hierarchical & Multilevel Models (`hierarchical`)
 
-**Corpus size:** 481 papers
+**Corpus size:** 488 papers
 
 **Recent papers:**
 
@@ -121,13 +121,13 @@
 
 ### Applications (`applications`)
 
-**Corpus size:** 448 papers
+**Corpus size:** 451 papers
 
 **Recent papers:**
 
 - [2026-12] Discrete Associated-Kernels for Smoothings: Theory, Methods, and Applications — https://doi.org/10.1201/9781042013951
-- [2026-11] Physics-informed Bayesian optimization of high-order harmonic generation in gases — https://arxiv.org/abs/2611.14119
-- [2026-11] Investigating Composite Modeling in Multi-Objective Bayesian Optimization for Scientific Design — https://arxiv.org/abs/2611.13565
+- [2026-12] Bayesian estimation and stochastic comparison of the alpha power transformed X-Lindley distribu — https://arxiv.org/abs/2612.07097
+- [2026-12] Lean 4 formalization of "Interactive Change Point Detection using optimisation approach and Bay — https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2106.09691
 
 ---
 

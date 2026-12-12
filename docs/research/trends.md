@@ -1,20 +1,20 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-05  
-**Window:** since 2025-12 — 3211 of 5803 papers
+**Generated:** 2026-12-12  
+**Window:** since 2025-12 — 3229 of 5825 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| posterior approximation | 50 | 84 | 1.1× |
+| posterior approximation | 50 | 85 | 1.1× |
 | evidence lower bound | 26 | 41 | 1.1× |
-| posterior | 1299 | 2308 | 1.0× |
-| prior | 960 | 1654 | 1.0× |
-| uncertainty quantification | 383 | 702 | 1.0× |
-| model selection | 134 | 249 | 1.0× |
-| hierarchical model | 89 | 168 | 1.0× |
-| variational inference | 229 | 518 | 0.8× |
+| posterior | 1308 | 2319 | 1.0× |
+| prior | 965 | 1662 | 1.0× |
+| uncertainty quantification | 384 | 704 | 1.0× |
+| model selection | 135 | 252 | 1.0× |
+| hierarchical model | 91 | 170 | 1.0× |
+| variational inference | 229 | 519 | 0.8× |
 | normalizing flow | 42 | 91 | 0.8× |
 | conjugate prior | 12 | 32 | 0.7× |
 | probabilistic programming | 20 | 58 | 0.6× |
@@ -33,10 +33,10 @@
 | `hierarchical/systems` | 5 | 7 | 71% |
 | `inference/evaluation` | 2 | 3 | 67% |
 | `computation/evaluation` | 2 | 3 | 67% |
-| `applications/method` | 237 | 363 | 65% |
+| `applications/method` | 238 | 364 | 65% |
 | `computation/development` | 193 | 302 | 64% |
-| `model-selection/theory` | 59 | 92 | 64% |
+| `model-selection/theory` | 61 | 96 | 64% |
 | `nonparametric/theory` | 16 | 25 | 64% |
-| `hierarchical/method` | 243 | 387 | 63% |
+| `hierarchical/method` | 247 | 391 | 63% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.
