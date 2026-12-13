@@ -35,7 +35,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install pyyaml
+        run: python3 -m pip install --user --break-system-packages pyyaml
       - name: Build + analyze concept graph
         run: |
           python3 tools/extract_concepts.py --papers papers.yaml --out concepts.json
