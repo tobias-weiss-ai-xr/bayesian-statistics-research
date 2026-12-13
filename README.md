@@ -1351,7 +1351,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **The Epistemic Abductive Filter: Closed-Form Possibilistic Estimation, Its Optimality, and Its Kalman Form** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202610.2608.v1)]
 - [2026] **The camtrapR R package: From data management to interactive ecological analysis of camera trap data** *Methods in Ecology and Evolution* [[paper](https://doi.org/10.1111/2041-210x.70409)]
 - [2026] **Variational Bayesian Inference** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_12)]
-- [2026] **Bayesian Inverse Optimisation under Uncertainty Posterior Inference for Hidden Decision Objectives** *Operations and Supply Chain Innovation* [[paper](https://doi.org/10.53941/osci.2026.100008)]
 - [2026] **Dynamic Sparse Bayesian Inference** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_15)]
 - [2026] **Bayesian Inference Based on Stochastic Optimization and Deep Learning** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_17)]
 - [2026] **A Unifying Perspective on Probabilities as Model Predictions** [[paper](https://arxiv.org/abs/2609.09855)]
@@ -4526,10 +4525,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 ##### 2018
 
 - [2018] **Figure 1: Flowchart intuition for the hierarchical Bayesian causal inference model.** [[paper](https://doi.org/10.7717/peerj.5760/fig-1)]
-
-##### 2010
-
-- [2010] **Bayesian Multilevel Models** *Applied Bayesian Hierarchical Methods* [[paper](https://doi.org/10.1201/9781584887218-c6)]
 
 ##### 2006
 

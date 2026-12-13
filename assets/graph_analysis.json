@@ -69,10 +69,9 @@
   {
    "id": "hierarchical",
    "name": "Hierarchical & Multilevel Models",
-   "count": 488,
+   "count": 487,
    "trajectory": {
     "2006": 1,
-    "2010": 1,
     "2018": 1,
     "2019": 2,
     "2023": 17,
@@ -83,35 +82,35 @@
    "momentum": {
     "id": "hierarchical",
     "name": "Hierarchical",
-    "total": 488,
+    "total": 487,
     "recent": 303,
     "prior": 111,
     "growth_pct": 173.0,
-    "recent_share": 0.621,
+    "recent_share": 0.622,
     "papers_per_month": 25.2,
-    "score": 235.1
+    "score": 235.2
    }
   },
   {
    "id": "inference",
    "name": "Inference & Posterior Estimation",
-   "count": 1544,
+   "count": 1543,
    "trajectory": {
     "2023": 82,
     "2024": 304,
     "2025": 382,
-    "2026": 776
+    "2026": 775
    },
    "momentum": {
     "id": "inference",
     "name": "Inference",
-    "total": 1544,
-    "recent": 811,
+    "total": 1543,
+    "recent": 810,
     "prior": 368,
-    "growth_pct": 120.4,
+    "growth_pct": 120.1,
     "recent_share": 0.525,
-    "papers_per_month": 67.6,
-    "score": 172.9
+    "papers_per_month": 67.5,
+    "score": 172.6
    }
   },
   {
@@ -242,7 +241,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 4211
+   "count": 4210
   },
   {
    "id": "survey",
@@ -257,7 +256,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1167
+   "count": 1166
   }
  ],
  "timeline": [
@@ -329,11 +328,6 @@
   [
    "2010-01",
    "model-selection",
-   "method"
-  ],
-  [
-   "2010-05",
-   "hierarchical",
    "method"
   ],
   [
@@ -27463,11 +27457,6 @@
   ],
   [
    "2026-10",
-   "inference",
-   "theory"
-  ],
-  [
-   "2026-10",
    "model-selection",
    "method"
   ],
@@ -29476,24 +29465,24 @@
   },
   {
    "keyword": "prior",
-   "recent": 965,
-   "total": 1662,
+   "recent": 964,
+   "total": 1661,
    "burst_score": 1.05,
-   "recent_share": 0.2987
+   "recent_share": 0.2985
   },
   {
    "keyword": "posterior",
-   "recent": 1310,
-   "total": 2321,
+   "recent": 1309,
+   "total": 2320,
    "burst_score": 1.02,
-   "recent_share": 0.4054
+   "recent_share": 0.4053
   },
   {
    "keyword": "uncertainty quantification",
-   "recent": 386,
-   "total": 706,
-   "burst_score": 0.99,
-   "recent_share": 0.1195
+   "recent": 385,
+   "total": 705,
+   "burst_score": 0.98,
+   "recent_share": 0.1192
   },
   {
    "keyword": "model selection",
