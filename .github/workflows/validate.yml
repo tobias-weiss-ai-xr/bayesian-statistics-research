@@ -40,9 +40,6 @@ jobs:
         continue-on-error: false
         run: python3 scripts/validate_papers.py
 
-        continue-on-error: false
-        run: grep -q '## 📊 Corpus Statistics' README.md || exit 1
-
   discover:
     if: github.event_name == 'schedule'
     runs-on: fleet-runner
