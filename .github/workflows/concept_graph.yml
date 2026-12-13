@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: fleet-runner
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
