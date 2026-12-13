@@ -5,14 +5,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 2337,
+      "df": 2336,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 2337,
+      "papers": 2336,
       "top_cells": [
         "inference/method",
         "computation/method",
@@ -24,7 +24,7 @@
       "term": "Inference & Posterior Estimation",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1544,
+      "df": 1543,
       "match": {
         "type": "field",
         "field": "category",
@@ -36,7 +36,7 @@
         "inference/application",
         "inference/systems"
       ],
-      "papers": 1544
+      "papers": 1543
     },
     {
       "term": "Computational Methods",
@@ -97,14 +97,14 @@
       "term": "Markov chain Monte Carlo",
       "kind": "curated",
       "seed": true,
-      "df": 968,
+      "df": 967,
       "match": {
         "type": "text",
         "forms": [
           "markov chain monte carlo"
         ]
       },
-      "papers": 968,
+      "papers": 967,
       "top_cells": [
         "computation/method",
         "inference/method",
@@ -135,14 +135,14 @@
       "term": "uncertainty quantification",
       "kind": "curated",
       "seed": true,
-      "df": 704,
+      "df": 703,
       "match": {
         "type": "text",
         "forms": [
           "uncertainty quantification"
         ]
       },
-      "papers": 704,
+      "papers": 703,
       "top_cells": [
         "deep-bayesian/method",
         "inference/method",
@@ -229,7 +229,7 @@
       "term": "Hierarchical & Multilevel Models",
       "kind": "taxonomy",
       "seed": true,
-      "df": 488,
+      "df": 487,
       "match": {
         "type": "field",
         "field": "category",
@@ -241,7 +241,7 @@
         "hierarchical/development",
         "hierarchical/systems"
       ],
-      "papers": 488
+      "papers": 487
     },
     {
       "term": "dataset",
@@ -303,14 +303,14 @@
       "term": "posterior distribution",
       "kind": "curated",
       "seed": true,
-      "df": 426,
+      "df": 425,
       "match": {
         "type": "text",
         "forms": [
           "posterior distribution"
         ]
       },
-      "papers": 426,
+      "papers": 425,
       "top_cells": [
         "inference/method",
         "computation/method",
@@ -928,14 +928,14 @@
       "term": "identifiability",
       "kind": "curated",
       "seed": true,
-      "df": 76,
+      "df": 75,
       "match": {
         "type": "text",
         "forms": [
           "identifiability"
         ]
       },
-      "papers": 76,
+      "papers": 75,
       "top_cells": [
         "inference/method",
         "inference/theory",
@@ -1420,14 +1420,14 @@
       "term": "posterior consistency",
       "kind": "curated",
       "seed": true,
-      "df": 34,
+      "df": 33,
       "match": {
         "type": "text",
         "forms": [
           "posterior consistency"
         ]
       },
-      "papers": 34,
+      "papers": 33,
       "top_cells": [
         "inference/theory",
         "computation/development",
@@ -1607,25 +1607,6 @@
       ]
     },
     {
-      "term": "contraction rate",
-      "kind": "curated",
-      "seed": true,
-      "df": 20,
-      "match": {
-        "type": "text",
-        "forms": [
-          "contraction rate"
-        ]
-      },
-      "papers": 20,
-      "top_cells": [
-        "inference/theory",
-        "nonparametric/method",
-        "inference/method",
-        "computation/development"
-      ]
-    },
-    {
       "term": "BMA",
       "kind": "curated",
       "seed": true,
@@ -1680,6 +1661,25 @@
         "nonparametric/method",
         "inference/method",
         "deep-bayesian/method"
+      ]
+    },
+    {
+      "term": "contraction rate",
+      "kind": "curated",
+      "seed": true,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "contraction rate"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "inference/theory",
+        "nonparametric/method",
+        "inference/method",
+        "computation/development"
       ]
     },
     {

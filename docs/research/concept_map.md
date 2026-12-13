@@ -1,28 +1,28 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 154 concepts, 2172 relationships from 5827 papers. Edges = co-occurrence (shared papers).
+**Generated:** 154 concepts, 2171 relationships from 5825 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| framework | curated | 2337 |
-| Inference & Posterior Estimation | taxonomy | 1544 |
+| framework | curated | 2336 |
+| Inference & Posterior Estimation | taxonomy | 1543 |
 | Computational Methods | taxonomy | 1420 |
 | Bayesian inference | curated | 1354 |
 | Bayesian Deep Learning | taxonomy | 1040 |
-| Markov chain Monte Carlo | curated | 968 |
+| Markov chain Monte Carlo | curated | 967 |
 | likelihood | curated | 778 |
-| uncertainty quantification | curated | 704 |
+| uncertainty quantification | curated | 703 |
 | MCMC | curated | 619 |
 | evidence | curated | 520 |
 | variational inference | curated | 517 |
 | Model Selection & Averaging | taxonomy | 488 |
-| Hierarchical & Multilevel Models | taxonomy | 488 |
+| Hierarchical & Multilevel Models | taxonomy | 487 |
 | dataset | curated | 478 |
 | Bayesian optimization | curated | 462 |
 | Applications | taxonomy | 452 |
-| posterior distribution | curated | 426 |
+| posterior distribution | curated | 425 |
 | consistent | curated | 417 |
 | calibration | curated | 388 |
 | Gaussian process | curated | 378 |
@@ -52,22 +52,22 @@
 ### framework
 
 - Bayesian inference — 651 shared paper(s)
-- Inference & Posterior Estimation — 617 shared paper(s)
+- Inference & Posterior Estimation — 616 shared paper(s)
 - Computational Methods — 568 shared paper(s)
 - Bayesian Deep Learning — 427 shared paper(s)
-- Markov chain Monte Carlo — 404 shared paper(s)
-- uncertainty quantification — 392 shared paper(s)
+- Markov chain Monte Carlo — 403 shared paper(s)
+- uncertainty quantification — 391 shared paper(s)
 - likelihood — 327 shared paper(s)
 - MCMC — 277 shared paper(s)
 
 ### Inference & Posterior Estimation
 
 - Bayesian inference — 682 shared paper(s)
-- framework — 617 shared paper(s)
+- framework — 616 shared paper(s)
 - likelihood — 306 shared paper(s)
-- posterior distribution — 222 shared paper(s)
-- Markov chain Monte Carlo — 190 shared paper(s)
-- uncertainty quantification — 177 shared paper(s)
+- posterior distribution — 221 shared paper(s)
+- Markov chain Monte Carlo — 189 shared paper(s)
+- uncertainty quantification — 176 shared paper(s)
 - MCMC — 138 shared paper(s)
 - calibration — 114 shared paper(s)
 
@@ -108,12 +108,12 @@
 
 - Computational Methods — 683 shared paper(s)
 - MCMC — 469 shared paper(s)
-- framework — 404 shared paper(s)
+- framework — 403 shared paper(s)
 - Bayesian inference — 329 shared paper(s)
-- Inference & Posterior Estimation — 190 shared paper(s)
+- Inference & Posterior Estimation — 189 shared paper(s)
 - likelihood — 179 shared paper(s)
 - variational inference — 159 shared paper(s)
-- posterior distribution — 129 shared paper(s)
+- posterior distribution — 128 shared paper(s)
 
 ### likelihood
 
@@ -128,14 +128,14 @@
 
 ### uncertainty quantification
 
-- framework — 392 shared paper(s)
+- framework — 391 shared paper(s)
 - Bayesian Deep Learning — 303 shared paper(s)
 - Bayesian inference — 195 shared paper(s)
-- Inference & Posterior Estimation — 177 shared paper(s)
+- Inference & Posterior Estimation — 176 shared paper(s)
 - Computational Methods — 137 shared paper(s)
 - calibration — 113 shared paper(s)
-- Markov chain Monte Carlo — 108 shared paper(s)
 - variational inference — 108 shared paper(s)
+- Markov chain Monte Carlo — 107 shared paper(s)
 
 ### MCMC
 
@@ -227,10 +227,10 @@
 
 ### posterior distribution
 
-- Inference & Posterior Estimation — 222 shared paper(s)
+- Inference & Posterior Estimation — 221 shared paper(s)
 - Bayesian inference — 197 shared paper(s)
-- framework — 176 shared paper(s)
-- Markov chain Monte Carlo — 129 shared paper(s)
+- framework — 175 shared paper(s)
+- Markov chain Monte Carlo — 128 shared paper(s)
 - Computational Methods — 119 shared paper(s)
 - likelihood — 100 shared paper(s)
 - MCMC — 86 shared paper(s)

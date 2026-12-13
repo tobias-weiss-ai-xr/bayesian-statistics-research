@@ -173027,21 +173027,20 @@ papers:
     constitutive relation between the pressure and cell density the model can be written
     as a porous medium equation with a growth term. We prove Lipschitz continuity
     of the mild solutions of the model with respect to the diffusion parameter (the
-    exponent $\gamma $ in the pressure-density law) in the $L^{1}$ norm. While of
-    independent analytical interest, our motivation for this result is to provide
-    a vital step towards using Bayesian inverse problem methodology for parameter
-    estimation based on experimental data—such stability estimates are indispensable
-    for applying sampling algorithms, which rely on the gradient of the likelihood
-    function. For the implicit-in-time resolvent discretization we show that the same
-    stability estimate holds uniformly with respect to the time step. We also prove
-    that the posterior $\pi ^{n}(\gamma \mid D)$ constructed from an approximation
-    with $n$ implicit steps converges to the exact posterior in total variation with
-    error bounded by $Cn^{-1/2}$, equivalently with order $\tau ^{1/2}$ on a fixed
-    observation horizon when $\tau $ is proportional to $n^{-1}$. These estimates
-    quantify the deterministic bias introduced by the partial differential equation
-    time discretization and provide a principled way to balance forward-solver accuracy
-    and sampling error in Markov Chain Monte Carlo and Metropolis-Adjusted Langevin
-    Algorithm implementations.
+    exponent \gamma in the pressure-density law) in the L^{1} norm. While of independent
+    analytical interest, our motivation for this result is to provide a vital step
+    towards using Bayesian inverse problem methodology for parameter estimation based
+    on experimental data—such stability estimates are indispensable for applying sampling
+    algorithms, which rely on the gradient of the likelihood function. For the implicit-in-time
+    resolvent discretization we show that the same stability estimate holds uniformly
+    with respect to the time step. We also prove that the posterior \pi ^{n}(\gamma
+    \mid D) constructed from an approximation with n implicit steps converges to the
+    exact posterior in total variation with error bounded by Cn^{-1/2}, equivalently
+    with order \tau ^{1/2} on a fixed observation horizon when \tau is proportional
+    to n^{-1}. These estimates quantify the deterministic bias introduced by the partial
+    differential equation time discretization and provide a principled way to balance
+    forward-solver accuracy and sampling error in Markov Chain Monte Carlo and Metropolis-Adjusted
+    Langevin Algorithm implementations.
   venue: IMA Journal of Numerical Analysis
 - title: Monte Carlo Assessment of Two-Level Bayesian Hierarchical Structural Equation
     Modeling with Few Clusters
@@ -173096,7 +173095,7 @@ papers:
     graph is augmented by nearest-region links for 33 island units without land neighbors.
     Weakly informative priors are selected through a grid search. The model is specified
     in PyMC, and its posterior parameters are estimated using Markov chain Monte Carlo
-    with the No-U-Turn Sampler (MCMC-NUTS). All reported parameter blocks attain$\hat{R}=1.00$;
+    with the No-U-Turn Sampler (MCMC-NUTS). All reported parameter blocks attain\hat{R}=1.00;
     the smallest bulk and tail effective sample sizes are 1,309 and 1,981, respectively.
     Eleven of sixteen fixed-effect coefficients have 95% credible intervals excluding
     zero. Because the outcome is derived from an index that most predictors help construct,
@@ -173426,22 +173425,22 @@ papers:
   - Digvijay Shivaji Wadekar
   abstract: Gaia astrometry reveals dormant black holes (BHs) in binaries, and the
     spectra of their luminous companions give the metallicity of each system. Gaia
-    BHs can therefore measure how the maximum BH mass $m_{max}$ changes with metallicity,
+    BHs can therefore measure how the maximum BH mass m_{max} changes with metallicity,
     between the wind-dominated regime near solar metallicity and the pair-instability
     limit at low metallicity. We build a model of the BH mass distribution motivated
     by population-synthesis models, and fit it in a hierarchical Bayesian analysis
     that accounts for the Gaia selection. Applied to the Gaia DR4 BHs, the analysis
-    favors a mass function that flattens toward low metallicity (Bayes factor ${\sim}14$
+    favors a mass function that flattens toward low metallicity (Bayes factor {\sim}14
     against a metallicity-independent power-law index) and places the onset of pair
-    instability above $\sim 36\,M_\odot$, without yet bounding it from above. The
-    heaviest DR4 BHs already exceed $30\, M_\odot$, which disfavors wind prescriptions
-    that keep BHs below this mass at all metallicities. Using mock catalogs, we forecast
-    that the ${\sim}45$ BHs expected in DR5 will measure $m_{max}$ at solar metallicity
-    to within $\pm2\, M_\odot$ and its slope toward low metallicity to $20-30\%$,
-    a precision sufficient to discriminate between commonly used wind prescriptions.
-    Furthermore, an optimistic scenario with ${\sim}100$ DR5 BHs can locate the onset
-    of pair instability to within $\pm4\, M_\odot$, comparable to leading constraints
-    from gravitational-wave observations.
+    instability above \sim 36\,M_\odot, without yet bounding it from above. The heaviest
+    DR4 BHs already exceed 30\, M_\odot, which disfavors wind prescriptions that keep
+    BHs below this mass at all metallicities. Using mock catalogs, we forecast that
+    the {\sim}45 BHs expected in DR5 will measure m_{max} at solar metallicity to
+    within \pm2\, M_\odot and its slope toward low metallicity to 20-30\%, a precision
+    sufficient to discriminate between commonly used wind prescriptions. Furthermore,
+    an optimistic scenario with {\sim}100 DR5 BHs can locate the onset of pair instability
+    to within \pm4\, M_\odot, comparable to leading constraints from gravitational-wave
+    observations.
   venue: arXiv
 - title: 'Reproducibility Data and Code for Predictive Performance and Clinical Readiness
     of Machine-Learning Models for Future Incident Injury Risk in Association Football
