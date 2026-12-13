@@ -6331,7 +6331,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **LUMO: Designing Luminous Contact Morphology for Repeatable Whole-Finger Contact Observation** [[paper](https://arxiv.org/abs/2609.18165)]
 - [2026] **Mixed-integer optimization for multi-year military aircraft fleet management** [[paper](https://arxiv.org/abs/2609.11710)]
 - [2026] **Multi-Objective Human-in-the-Loop Bayesian Optimization of a Lower-Limb Exoskeleton** [[paper](https://arxiv.org/abs/2609.30695)] [[project](https://dynamicmobility.github.io/mohilo/)]
-- [2026] **No-Regret Bayesian Optimization with Finite-Library Input-Warped Kernels** [[paper](https://arxiv.org/abs/2609.02993)] [[code](https://github.com/edvin-ketabati/bogp-paper-experiments)]
+- [2026] **No-Regret Bayesian Optimization with Finite-Library Input-Warped Kernels** [[paper](https://arxiv.org/abs/2609.02993)]
 - [2026] **Online Automated Algorithm Design with Large Language Models** [[paper](https://arxiv.org/abs/2609.25325)]
 - [2026] **Physics-guided inverse design of Co-based superalloys using machine learning and multi-objective optimization for enhanced γ' solvus temperature** [[paper](https://arxiv.org/abs/2609.27405)]
 - [2026] **Scalable Bayesian Optimization of Composite Functions for Image-Based Inverse Problems in Materials Characterization** [[paper](https://arxiv.org/abs/2609.02126)]
