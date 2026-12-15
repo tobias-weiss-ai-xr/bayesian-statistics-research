@@ -173724,3 +173724,1538 @@ papers:
     of the conditioned process, a Gibbs sampler is derived that samples from the joint
     posterior of the smoothed process and unknown model parameters.'
   venue: Research Repository (Delft University of Technology)
+- title: 'Sanity in Gaussianity: Theoretical minimum for Gaussian process modeling'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.14140v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Mengwu Guo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: These notes provide a concise treatment of the mathematical foundations
+    of Gaussian process modeling, with an emphasis on the connections between Bayesian
+    inference, variational formulations, reproducing kernel Hilbert spaces, and approximation
+    theory. Particular attention is devoted to the equivalence of weight-space and
+    function-space formulations, the variational characterization of kernel-based
+    predictors, and the relationship between posterior uncertainty and deterministic
+    interpolation error estimates. The aim is to facilitate a coherent mathematical
+    understanding of Gaussian process modeling.
+- title: Bias-aware Bayesian Optimization for Bilevel Learning in Inverse Problems
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.15004v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Mike Baumann
+  - Simone Göttlich
+  - Simon Weissmann
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Hyperparameter selection for variational inverse problems can be formulated
+    as a bilevel optimization problem in which each evaluation of the outer objective
+    requires solving one or several lower-level reconstruction problems. In large-scale
+    inverse problems, solving these problems to high accuracy can be computationally
+    expensive, while derivatives of the upper-level objective may be unavailable.
+    We propose a bias-aware Bayesian optimization framework that explicitly accounts
+    for the error introduced by inexact lower-level solves. The outer objective is
+    modeled by a Gaussian process, while computable error bounds for the approximate
+    inner solutions yield bounds on the resulting observation bias. We incorporate
+    these bias bounds into Gaussian process confidence intervals and derive a corresponding
+    bias-aware acquisition rule. We establish high-probability regret bounds and characterize
+    accuracy schedules that preserve sublinear cumulative regret. We further adapt
+    a confidence-gap optimality certificate to biased evaluations and establish sufficient
+    conditions for finite termination with a prescribed accuracy guarantee. Numerical
+    experiments on signal denoising and computed tomography demonstrate that adapting
+    the accuracy of the inner solves can substantially reduce computational effort
+    compared to fixed high-accuracy evaluations, while retaining accurate hyperparameter
+    selection and informative optimality certificates.
+- title: Neural Feature Gaussian Processes for Calibrating a Soil Moisture Model
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.15799v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Anis Pakrashi
+  - Murali Haran
+  - Shan Zuidema
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Water balance models (WBMs) are physics-based computer models that simulate
+    high-resolution soil moisture to estimate water availability and evaluate hydrological
+    risks such as floods and droughts. Their utility depends on rigorously calibrating
+    parameters against observations while accounting for uncertainty. However, calibration
+    poses a severe challenge because WBM outputs are high-dimensional, spatio-temporal,
+    and expensive to simulate. Standard Gaussian process (GP) calibration is intractable
+    for such data, while neural posterior estimation (NPE) struggles with uncertainty
+    quantification and scarce training simulations. To resolve this, we introduce
+    a neural-feature Gaussian process (Nf-GP) framework that bridges the flexibility
+    of NPE with the reliable performance and uncertainty quantification of GP in low-sample
+    settings. Nf-GP utilizes deep neural networks to extract essential low-dimensional
+    features from model outputs and observations, which a GP then uses for emulation
+    and Bayesian calibration. Nf-GP succeeds in simulated scenarios where NPE performs
+    poorly and standard GPs are infeasible. We use Nf-GP to calibrate our soil moisture
+    model, providing inference and insights about two important parameters that impact
+    drought and flood risk. Our approach has broad potential applications in environmental
+    science and other disciplines where model simulations are computationally expensive
+    and outputs are high-dimensional.
+- title: 'Posterior-Width UCB: Nearly Tight Bayesian Cumulative Regret Bound via Sharp
+    Exploration Coefficients'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.11358v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Yilin Zheng
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In Bayesian optimization, the Gaussian process upper confidence bound
+    (GP-UCB) acquisition function explores through its exploration coefficient, the
+    multiple of the posterior standard deviation that it adds to the posterior mean.
+    Existing regret analyses calibrate this coefficient by union bounds, so that its
+    square grows logarithmically in the number of rounds on continuous domains. We
+    ask how large the coefficient has to be. We call the smallest nonnegative coefficient
+    with which the upper confidence bound covers the objective over the whole domain
+    the \emph{posterior width}, and show that its worst-case order over all designs
+    with $n$ noisy observations is $\sqrt{\log\log n}$ for the squared exponential
+    (SE) kernel. We then propose posterior-width UCB (PW-UCB), which draws its coefficient
+    from the conditional law of the posterior width at the current history and has
+    no tuning parameter. Via a localization argument in expectation, we show that
+    PW-UCB attains a Bayesian cumulative regret of $O(\sqrt T\log\log T)$ for the
+    SE kernel, matching the lower bound $Ω(\sqrt T)$ up to the factor $\log\log T$.
+- title: 'Additive Gaussian processes for two-way functional ANOVA: Application to
+    a mineral flotation experiment'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.10838v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Gabriel Riutort-Mayol
+  - Yandira Cuvero
+  - Jorge Mateu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Factorial experiments with functional responses require modeling treatment
+    effects and their interactions as functions over the underlying domain. We formulate
+    the analysis within a Bayesian two-way functional ANOVA framework based on additive
+    Gaussian processes. Mixed-domain kernel functions for Gaussian processes combine
+    continuous kernels over the functional input domain with categorical kernels representing
+    the experimental factor levels, allowing the functional response to be decomposed
+    into main and interaction effects under appropriate identifiability constraints.
+    As a methodological extension, we generalize standard categorical kernel functions
+    to accommodate dependence between factor levels when appropriate. The framework
+    is motivated by a mineral flotation experiment coming from an engineering process
+    of copper sulfide ores providing bubbles of mineral particles. Bubbles and their
+    sizes are interpreted here as replicated marked spatial point patterns. In this
+    application, the modeled response and corresponding factorial effects are further
+    decomposed into spatial and bubble-size contributions, allowing treatment-related
+    changes to be attributed to these two components. The analysis reveals a clear
+    effect of frother concentration and negative interactions with increased airflow
+    at the highest frother concentration, with treatment-related variation primarily
+    associated with bubble size rather than spatial location.
+- title: 'I Don''t Think It''s Gonna Be a Long, Long Time: Short Gamma-Ray Burst Observations
+    Allow for Early Neutron Star Mergers'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.08246v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Sanika Khadkikar
+  - Floor S. Broekgaarden
+  - Michael Zevin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Short gamma-ray bursts are thought to originate predominantly from binary
+    neutron star mergers. Thus, the star formation histories of their host galaxies
+    can constrain the delay time distribution (DTD), the distribution of times between
+    progenitor star formation and merger. The DTD is commonly modeled as a power law
+    truncated below a minimum delay time, and the minimum delay previously inferred
+    from short gamma-ray burst hosts is in apparent tension with the rapid mergers
+    needed for early $r$-process enrichment. We analyze 68 well-localized short gamma-ray
+    bursts and their host galaxies using five parametric DTD models and a flexible
+    Gaussian process model. Parametric models with comparable Bayesian evidence predict
+    DTDs that differ by orders of magnitude below $\sim$100 Myr, showing that the
+    inferred minimum delay depends strongly on the assumed functional form. With the
+    Gaussian process, we infer that a fraction $0.17^{+0.20}_{-0.14}$ of binary neutron
+    star mergers occur within 150 Myr of progenitor star formation. At longer delay
+    times, the DTD is reasonably described by a power law with slope $α= -1.46^{+0.28}_{-0.29}$,
+    shallower than but still consistent with that inferred under a truncated power
+    law. At shorter delay times the DTD is weakly constrained, but the observations
+    permit rapidly merging binaries that a truncated power law excludes. Overall,
+    our work shows that short gamma-ray burst host observations alone do not rule
+    out binary neutron star mergers as a source of early $r$-process enrichment.
+- title: 'Learning the robust optimum: a single-loop Bayesian framework for multidisciplinary
+    design optimization under uncertainty'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.08453v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Bingran Wang
+  - Dongjin Lee
+  - Gyeolhee Lee
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Modern aerospace system design increasingly relies on high-fidelity,
+    multidisciplinary simulation models to assess performance and reliability. In
+    early-stage conceptual design, however, these models are often subject to significant
+    uncertainty arising from operating conditions, environmental variability, and
+    modelling assumptions. Accounting for such uncertainties within multidisciplinary
+    design optimization (MDO) frameworks remains challenging, as conventional multidisciplinary
+    design optimization under uncertainty (MDOUU) approaches typically rely on nested,
+    double-loop structures that incur prohibitive computational cost. This limitation
+    restricts the practical use of MDOUU in aerospace system design, particularly
+    when every model evaluation is computationally expensive. This paper presents
+    look-ahead Bayesian optimization under uncertainty (LA-BOUU): a single-loop Bayesian
+    framework for low- to moderate-dimensional MDOUU problems. The approach builds
+    a Gaussian process surrogate in the joint design--uncertainty space and reformulates
+    MDOUU as a sequential learning problem. Uncertainty quantification and optimization
+    are therefore combined to a single-loop process, and each iteration requires only
+    one model evaluation. The framework is evaluated on a scalable analytical benchmark
+    and an aerostructural wing design problem. Numerical results show that the proposed
+    LA-BOUU method exhibits better performance than the existing methods for low-
+    to moderate-dimensional MDOUU problems under a limited computational budget.'
+- title: Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics
+    Learning
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.18115v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Matthis R. Vosberg
+  - Niklas Wahlström
+  - Thomas B. Schön
+  - Matthias A. Müller
+  - Thomas Seel
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Port-Hamiltonian neural networks learn energy-consistent dynamics models
+    from data, but provide no measure of their predictive uncertainty. Related energy-constrained
+    Gaussian Process (GP) models quantify this uncertainty in closed form, yet their
+    cubic computational cost restricts them to sparse data. To resolve this limitation,
+    we propose Bayesian Hamiltonian Neural Networks (B-HNNs), which approximate a
+    system's energy function, the Hamiltonian, with a neural Bayesian last layer,
+    enabling closed-form uncertainty quantification of both the Hamiltonian and the
+    state dynamics. A closed-form expectation-maximization algorithm then learns the
+    aleatoric measurement noise and the exact last-layer posterior, which captures
+    epistemic uncertainty due to missing data, at negligible cost on top of standard
+    network training. We show that every posterior sample yields an energy-consistent
+    port-Hamiltonian system, enabling multi-step uncertainty propagation, and that,
+    for fixed features, the model is equivalent to an exact GP port-Hamiltonian system
+    with a learned finite-rank kernel. On simulated benchmarks, B-HNNs recover the
+    noise level, distinguish in- from out-of-distribution states, and scale to datasets
+    beyond the reach of GPs, requiring less training computation from $N\approx230$
+    on. Thus, B-HNNs provide uncertainty-aware, energy-consistent models for non-sparse
+    data, e.g., for stochastic control or safety-critical applications.
+- title: Bayesian Optimization for Tea Brewing
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.16419v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Yuhao Zhang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Bayesian optimization (BO) is often encountered either through theoretical
+    treatments or through applications in scientifically specialized domains. This
+    work provides an accessible, end-to-end introduction to experimental BO through
+    a more familiar problem of finding one evaluator's preferred black-tea recipe.
+    A Gaussian-process surrogate and an exploration-modified lower confidence bound
+    acquisition function guided a real sequence of tasting experiments. The design
+    space was expanded progressively from steeping time, to steeping time and sugar,
+    and finally to steeping time, sugar, and milk. The best measured recipe used a
+    steeping time of 332 s, 13 g of sugar, and 44 ml of milk. By presenting the complete
+    workflow within an experimentally familiar setting, this study provides a practical
+    reference for experimentalists considering BO for their own applications. At its
+    current state this work should be regarded as a single-evaluator tutorial and
+    proof of concept rather than a generalized sensory study or a systematic comparison
+    of optimization strategies.
+- title: 'DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled
+    Bayesian Optimization for Prompt Search'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.02673v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Ruotian Wu
+  - Ahmad Rashid
+  - Syed Shariyar Murtaza
+  - Utkarsh Soni
+  - Eugene Wen
+  venue: ''
+  code_url: https://github.com/manulife-ai/dualbo
+  project_url: ''
+  abstract: 'Black-box prompt optimization is limited by both the quality of generated
+    candidates and the reliability of candidate selection. Direct reflection-based
+    rewriting often produces similar local variants, restricting the search space
+    available to the optimizer. Meanwhile, Bayesian optimization (BO) based only on
+    prompt behavior over a small minibatch can exhibit high posterior uncertainty
+    when observations are sparse. We present DualBO, a prompt-search framework that
+    addresses both limitations. First, staged strategy-oriented generation proposes
+    distinct rewriting strategies before instantiating them as prompt candidates,
+    reducing average pairwise F1 from 0.68 to 0.32. Second, a dual-view Gaussian Process
+    surrogate combines task-grounded correctness vectors with semantic prompt embeddings
+    for more stable candidate selection. Experiments over 10 runs on ETHOS, ARC, MMLU-Pro,
+    and HotpotQA show that DualBO consistently outperforms behavior-only and semantic-only
+    BO and is competitive with reflection-based optimizers while using substantially
+    fewer model calls. Code for our work is available at: https://github.com/manulife-ai/dualbo.'
+- title: 'Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions:
+    An Industrial Case Study'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.15966v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Huanran Li
+  - Zeinab Sadeghipour
+  - Majid Laali
+  - Sait Cakmak
+  - Elizabeth Santorella
+  venue: ''
+  code_url: https://github.com/facebookresearch/benchmarking-with-surrogates-paper
+  project_url: ''
+  abstract: 'Surrogate-based benchmarking replaces expensive function evaluations
+    in black-box optimization (BBO) with a cheap regression model fit to logged data.
+    But conclusions drawn on the surrogate are useful only if they transfer to the
+    objective it replaces. Using 585 datasets from industrial Ads-ranking tuning campaigns,
+    we fit nine surrogate models and compare Bayesian Optimization (BO) against Random
+    Search (RS) on the induced objectives, treating the well-documented BO advantage
+    under direct evaluation as a diagnostic anchor for surrogate reliability. Predictive
+    and ranking fidelity prove dissociable: tree-based surrogates generalize best
+    under cross-validation, yet recover the anchor ordering less reliably than linear
+    surrogates, whose smooth landscapes match the assumptions of BO''s internal Gaussian
+    Process (GP). Cross-validated accuracy is therefore not sufficient to certify
+    a surrogate benchmark, and with fewer than 30 samples no surrogate class we evaluate
+    recovers the anchor consistently. Code and data are available at https://github.com/facebookresearch/benchmarking-with-surrogates-paper.'
+- title: 'BOING: Optimizing Bayesian Optimization with Information Geometry'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.15950v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Saksham Kiroriwal
+  - Julius Pfrommer
+  - Jürgen Beyerer
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: As the dimensionality of Bayesian Optimization (BO) increases, maximizing
+    the Acquisition Function (AF) becomes the dominant computational bottleneck, even
+    outweighing the cost of updating the model with new evidence. Previous methods
+    rely on iterative numerical optimization, such as gradient-based ADAM, L-BFGS,
+    or trust-region optimization. We introduce BOING, a single-step AF optimizer that
+    exploits the information geometry of the statistical manifold on which the AF
+    is defined. It performs optimization on the manifold (2-dimensional for Gaussian
+    Processes) instead of the high-dimensional input space. BOING achieves competitive
+    or superior BO performance on a wide range of benchmark examples and acquisition
+    functions. We report better AF optimization and multifold computation speedups
+    compared to L-BFGS for high-dimensional BO while using similar GPU memory as other
+    iterative methods like L-BFGS or Adam.
+- title: 'TIPBO: TabPFN-Informed Priors for High-Dimensional Bayesian Optimization'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.14220v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Ruinan Wang
+  - Ian Nabney
+  - Mohammad Golbabaee
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Bayesian optimization has long struggled with the curse of dimensionality:
+    in high-dimensional spaces, limited evaluations weakly constrain surrogate models
+    and make performance depend heavily on structural assumptions. Recent high-dimensional
+    BO (HDBO) methods introduce such structure through embeddings, subspaces, learned
+    surrogates, and other restrictions, often reporting gains over standard Gaussian-process
+    BO (GPBO). We show that these comparisons can be confounded by benchmark geometry:
+    many analytic benchmarks commonly used in HDBO place the optimum at the origin
+    or have optima with identical coordinate values, favoring optimizers whose candidate-generation
+    geometry aligns with these structures. We therefore re-evaluate representative
+    HDBO methods under a meta-tuned, 10-seed protocol on 50 shifted-weighted analytic
+    tasks and 20 real-world high-dimensional tasks. This reassessment shows that standard
+    GPBO can remain highly competitive: BO with dimension-scaled priors (BO-DSP),
+    which simply scales its automatic relevance determination (ARD) lengthscale prior
+    with ambient dimension, often matches or outperforms specialized HDBO methods.
+    Motivated by these findings, we propose TabPFN-Informed Priors for Bayesian Optimization
+    (TIPBO), which uses a Tabular Prior-Data Fitted Network (TabPFN) to strengthen
+    rather than replace the GP surrogate. TIPBO converts TabPFN predictive means and
+    input gradients into a prior-mean signal and an ARD lengthscale prior for a residual
+    GP, preserving GP posterior uncertainty for acquisition. Against six representative
+    baseline methods, TIPBO achieves a mean rank of 1.49 in regret-AUC across 70 benchmark
+    tasks and ranks in the top two on 65 of 70 tasks.'
+- title: Multiscale Graph-Spectral Kernel Learning for Small-Sample Multimodal Alzheimer's
+    Disease Classification
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.18662v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Aidan Chen
+  - Chee-Ming Ting
+  - Junn Yong Loo
+  - Fuad Noman
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Gray-matter (GM) and fractional-anisotropy (FA) MRI provide complementary
+    structural information for Alzheimer's disease (AD) classification, yet identifying
+    informative anatomical scales and cross-modal interactions remains challenging
+    in small cohorts. Existing multimodal, graph-based, and Bayesian approaches address
+    multiscale representation, anatomical structure, and relevance learning largely
+    separately. We propose AG-SMKL, an Atlas-Graph Spectral Multiple Kernel Learning
+    framework that represents regional GM and FA on a shared atlas graph, decomposes
+    them into raw, smooth, and residual signals at multiple heat-diffusion scales,
+    constructs unimodal and scale-matched cross-modal kernels, and learns their relevance
+    through Gaussian-process evidence using the full training fold. On OASIS-3 (N
+    = 244), AG-SMKL achieves 82.4% accuracy and 0.891 AUC, the highest mean performance
+    on both metrics among the evaluated methods. Ablations show that evidence-based
+    kernel weighting improves accuracy by approximately 5.7 percentage points over
+    uniform kernel averaging, while the learned relevances consistently concentrate
+    on the coarsest-scale GM residual, highlighting the importance of suppressing
+    broad subject-level variation.
+- title: Variational Orthogonal Random Features for Online Gaussian Processes
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.40135v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Yuhao Liu
+  - Yuanqing Song
+  - Petar M. Djurić
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Random Fourier features (RFFs) provide an efficient approximation of Gaussian
+    processes (GPs) for large data sets and data streams. Standard RFFs draw the frequencies
+    independently, and with a finite number of features these draws often cluster
+    and leave parts of the spectrum uncovered. Orthogonal random features reduce this
+    redundancy by hard constraints or by regularizers that lack a Bayesian interpretation.
+    In this paper, we propose a hierarchical determinantal point process (H-DPP) prior
+    that promotes spectral diversity through probabilistic repulsion and acts as a
+    soft orthogonality prior on the frequency matrix. We show that the prior induces
+    a Maxwell--Boltzmann spectral density, which corresponds to a band-pass Mexican
+    hat kernel in the input domain. We also show that the widely used Frobenius-norm
+    orthogonality penalty is a second-order approximation of the H-DPP evidence lower
+    bound, which gives this penalty a probabilistic interpretation. We embed the prior
+    in an online variational GP method that alternates recursive Bayesian updates
+    of the weights with stochastic variational updates of the frequencies, and we
+    prove that the recursive weight updates attain a cumulative regret of order $\log
+    T$. On four UCI benchmarks, the method matches or improves the test RMSE of i.i.d.\
+    and hard-orthogonal random features, and on a data stream of 6.86 million flight
+    records, it improves both RMSE and MNLL over online GP baselines.
+- title: Filtration-Based Orthogonalized Moment Aberration for General Treatment Designs
+    with Structured Experimental Units
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.40955v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Ming-Chung Chang
+  - Yun-Hsuan Lien
+  - Che-Shi Lee
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Modern experiments often involve complex treatment spaces and heterogeneous
+    experimental units. We propose filtration-based orthogonalized moment aberration
+    (F-OMA), a model-free framework for constructing general treatment designs. First,
+    F-OMA accommodates diverse treatment filtrations, including effect-hierarchy,
+    geometric and partition-based, and spectral and multiresolution filtrations, recovering
+    classical aberration and certain space-filling criteria as special cases. Second,
+    independently specified positive semidefinite unit kernels accommodate nested
+    and crossed block structures, partially-relaxed orthogonal block structures (PR-OBS),
+    and more general experimental-unit relationships. Third, we characterize simultaneous
+    optimality under unknown PR-OBS stratum weights and establish statistical interpretations
+    through treatment--unit interaction variance, kernel discrepancies, and a layer-weighted
+    prediction-error bound under additional assumptions. We also develop a constrained
+    multistart local-search algorithm, implemented in the FOMA R package, for practical
+    design construction. Numerical studies compare F-OMA with alternative initializers
+    for Bayesian optimization under nested and crossed unit structures, using unit-aware
+    and unit-blind Gaussian process surrogates. Together, these developments extend
+    aberration-based experimental design to more general treatment and unit structures.
+- title: 'Optimistic Predicate Logic: Rethinking Multi-Objective Bayesian Optimization'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.02926v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Quoc Phong Nguyen
+  - Sunil Gupta
+  - Bryan Kian Hsiang Low
+  - Patrick Jaillet
+  - Svetha Venkatesh
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study multi-objective Bayesian optimization (MOBO) on finite domains
+    with independent evaluation resources, so different objectives can be evaluated
+    concurrently at different inputs. We introduce optimistic predicate logic (OPL)
+    to express the correctness of a candidate Pareto set through pairwise objective
+    comparisons. The verification yield (VY) tree propagates comparison scores to
+    a root score and identifies a comparison to query. An availability mask restricts
+    queries to objectives still available in the current batch. The confidence-bound
+    variant, OPL-CB, certifies exact set recovery at a zero root score on the confidence
+    event under a no-ties condition. The expected-improvement variant, OPL-EI, bounds
+    the posterior probability of violating an individual comparison by at least a
+    specified tolerance. For fixed Gaussian-process models under the no-ties condition,
+    we use the first query of each nonempty batch to bound the cumulative OPL-CB root
+    score. Its best-iterate value vanishes under an information-gain growth condition.
+    We also derive a two-sided additive error for dominated selections and inadequate
+    coverage. Across five benchmarks, the ranking of OPL-CB and OPL-EI by the reported
+    coverage-based error varies across tasks.
+- title: 'Gaussian process forecasting of fiscal revenue: probabilistic forecasts
+    from short annual series'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.04903v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Jia Cai
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Budget offices forecast fiscal revenue from short annual series and many
+    collinear candidate predictors. Gaussian process (GP) regression suits this setting:
+    it learns a flexible relation between revenue growth and economic indicators from
+    few observations and returns a full predictive distribution. We give, to our knowledge,
+    the first out-of-sample evaluation of GP regression for fiscal revenue. A GP that
+    learns the level of growth from a short window carries past growth forward, so
+    we anchor it on a robust univariate forecast: the theta forecast is the prior
+    mean, and a GP on lagged indicators selected inside each training window models
+    the deviation from it. Fully Bayesian inference with Student-t noise guards against
+    overconfidence and outliers, and a conformal layer pooled across revenue series
+    calibrates the intervals. With its specification fixed on a development period,
+    the anchored GP is the most accurate covariate-based forecaster and statistically
+    indistinguishable from the strongest benchmark, the theta method. Its predictive
+    distributions are far better calibrated than those of a conventional GP. In simulation
+    it is the most accurate forecaster when the indicators carry signal and stays
+    close to the best benchmark when they do not.'
+- title: Learned Beam Refinement for Full-Duplex Wireless Communication Systems
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.12723v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Ethan Y. Ge
+  - Ian P. Roberts
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Beamforming is a promising enabler of in-band full-duplex massive multiple-input
+    multiple-output (MIMO) communication systems, yet designing effective beams in
+    practice is often hindered by the high overhead of explicitly estimating high-dimensional
+    self-interference channels. Rather than explicitly estimate the full self-interference
+    channel, we instead propose a closed-loop local beam refinement framework guided
+    by a small sequence of scalar self-interference probing measurements. Starting
+    from conventional beam alignment, our framework combines a transformer neural
+    process surrogate with upper-quantile probing and correlation-calibrated stopping
+    to guide local probing and halt early while restricting refined service to directly
+    measured beam pairs. Decoupling self-interference prediction from the service
+    interval allows a single trained model to adapt the number of probing measurements
+    it takes based on both its observations and the interval length. Simulations incorporating
+    28 GHz phased-array self-interference measurements demonstrate that our approach
+    collects roughly 11 probing measurements across 625 candidate pairs on average
+    over a 100-slot service interval to achieve 86.7% median normalized effective
+    sum spectral efficiency (1.59x half-duplex), outperforming STEER+, Gaussian-process
+    Bayesian optimization, and fixed-budget policies.
+- title: 'SKIP-BO: Structural knowledge-informed priors with a kernel ensemble for
+    constrained Bayesian optimization'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.09521v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Jongwon Park
+  - Inhyo Lee
+  - Junseo Park
+  - Sukheon Kang
+  - Seunghwa Ryu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Bayesian optimization (BO) is attractive for costly structural design,
+    where only tens of analyses are affordable and the first iterations largely determine
+    the practical cost. However, at this data-scarce stage, a suitable Gaussian process
+    (GP) kernel is difficult to select in advance, and maximum likelihood length-scale
+    estimates are unstable. Generic length-scale priors carry no structural information,
+    whereas manual prior elicitation demands time and statistical expertise. This
+    study aims to improve early search efficiency using structural knowledge available
+    before analysis. We propose SKIP-BO, a constrained BO framework combining an ensemble
+    (TRIO) averaging acquisition functions of three Matérn kernels with maximum a
+    posteriori estimation using design-variable-specific length-scale priors elicited
+    by a large language model (LLM) from structural-mechanics knowledge and frozen
+    before optimization. SKIP-BO was evaluated on a 25-bar space truss and auxetic
+    slit tubes. With priors on the objective GP only, the lower-risk setting, the
+    five-iteration mean gap to the reference design decreased from 9.23% to 7.70%
+    for the truss and from 33.68% to 14.81% for the tubes relative to TRIO without
+    priors. It was also lower than that of the post hoc best single kernel and comparable
+    at the final iteration, which TRIO alone did not consistently achieve. Magnitude-matched
+    and axis-permuted priors, and fully Bayesian marginalization (truss only), did
+    not reproduce the full early gain, suggesting that the priors provide both an
+    appropriate length-scale magnitude and the relative ordering of design variables.
+    These findings indicate that mechanics knowledge, elicited once by an LLM, can
+    reduce costly analyses in structural design.
+- title: Flow-Field Design for Iron-Chromium Redox Flow Batteries Using the FlowBD-A1
+    Agent
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.36767v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Zekun Jiang
+  - Shengwei Yuan
+  - Junliang Xiao
+  - Peihua Wu
+  - Siao Zhang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'In an iron-chromium redox flow battery, a better flow field must gain
+    more in electrochemical performance than it costs in pumping power. FlowBD-A1
+    is an artificial intelligence (AI) agent for interdigitated flow-field design:
+    it fits a Gaussian process (GP) to completed simulations and chooses the next
+    designs by active learning or Bayesian optimization. We tested it by replaying
+    400 archived simulations, each described by channel depth and carbon-cloth utilization.
+    Grouped five-fold validation gave a GP root-mean-square error of 0.737 percentage
+    points and an $R^2$ of 0.891. Expected improvement and upper confidence bound
+    recovered the highest archived efficiency (78.7748%) in all 40 runs within 120
+    evaluations, compared with 12 of 40 for random search. Most cases above 78% fell
+    in a narrow utilization band (0.617-0.619), but the highest value lay at the sparsely
+    sampled boundary (1.00). Uncertainty sampling found it within 25 evaluations in
+    all 40 runs. Simulated fields show that this design''s deep, wide channels and
+    narrow rib drive the same flow through the electrode as neighboring geometries
+    at the lowest inlet pressure. When simulations are expensive, these results favor
+    exploring sparsely sampled regions early.'
+- title: 'Bayesian phase-property maps for molten salt design: Application to LiF-NaF-KF'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.17575v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Danil Bortok
+  - Irina Yarysheva
+  - Timofei Miryashkin
+  - Mikhail Polovinkin
+  - Nikita Rybin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Materials design requires balancing target properties with phase stability
+    under operating conditions. For molten-salt electrolytes, this means combining
+    high ionic conductivity and low viscosity with a low liquidus temperature. We
+    construct phase-property maps across the full LiF-NaF-KF composition range using
+    moment tensor potentials trained on density functional theory data, Bayesian free-energy
+    reconstruction, and Gaussian process models of density, viscosity, and ionic conductivity.
+    The reconstruction resolves asymmetric solid solutions and equilibria involving
+    up to four phases. The maps quantify statistical uncertainty and support composition
+    selection under liquidus-temperature constraints. For the liquidus limits considered,
+    the highest predicted conductivity within the liquid region occurs on the LiF-NaF
+    cotectic, a valley in the liquidus surface. With a liquidus-temperature limit
+    of 823 K, the selected mixture is predicted to have approximately 33% higher conductivity
+    and only 0.6% higher viscosity than the calculated ternary eutectic composition,
+    both evaluated at 823 K. Without fitting to experiment, liquidus boundaries agree
+    with measurements and density is reproduced within a few percent on average. Conductivity
+    agrees well for measured ternary mixtures except eutectic FLiNaK, where deviations
+    are larger. These maps connect phase stability and competing properties to guide
+    the selection of compositions and operating temperatures.
+- title: Bayesian Time-to-event Density Regression with Application to High Dimensional
+    Data
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.12402v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Arnab Kumar Maity
+  - Debdeep Pati
+  - Indrajit Ghosh
+  - Bani K. Mallick
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Selecting genes associated with survival from high-throughput expression
+    data usually relies on a parametric model for the event times, and can fail when
+    that model is wrong. We propose a Bayesian linear transformation model for right-censored
+    survival times in which an unknown monotone transformation of the log time follows
+    a Gaussian linear regression. The transformation has a Gaussian process prior
+    constrained to be nondecreasing; an affine transformation gives the log-normal
+    accelerated failure time model. The predictors shift the location of the response
+    on the transformed scale, not its scale or shape. A horseshoe prior on the coefficients
+    allows more predictors than subjects, and censored times are imputed by data augmentation.
+    In simulations with non-normal log event times, the model selected exactly the
+    data-generating predictors in at least 94 of 100 replicates in every setting,
+    against 19 to 83 for a log-normal model with the same prior at the smaller sample
+    size, and predicted held-out observations better throughout. In glioblastoma data
+    from The Cancer Genome Atlas, with 48 and 17,814 genes, it had a smaller DIC and
+    WAIC than the log-normal model, but no coefficient had a 95% credible interval
+    excluding zero, and the two predicted held-out survival about equally well.
+- title: 'BayesianAgent: Guiding Agentic Evolution with Bayesian Optimization'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.12718v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Xixian Liu
+  - Jianan Zhao
+  - Ya Shi Zhang
+  - Zhiyu Wang
+  - Wenhao Huang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Agents that iteratively improve executable solutions must allocate a limited
+    experimental budget across a growing set of candidates. Most existing systems
+    use rule-based selection informed by observed performance and experimental history.
+    However, these rules do not explicitly learn to predict the gain from the next
+    expansion and quantify uncertainty in that prediction. We introduce BayesianAgent,
+    a Bayesian optimization approach that learns where to invest further experiments
+    from completed outcomes. Its central intuition is that an experiment can inform
+    the improvement potential of related candidates, including those with little direct
+    evidence. A Gaussian process learns expansion gains and their uncertainty, sharing
+    evidence across candidates. Joint Thompson sampling then selects the next candidate
+    to expand, balancing promising refinements with opportunities whose value remains
+    uncertain. We compare all methods under matched experimental budgets. Across 15
+    AlphaEvolve mathematical optimization tasks and 22 MLE-bench Lite tasks, we evaluate
+    BayesianAgent against the MLEvolve baseline. It achieves the best AlphaEvolve
+    average rank (1.96) over three seeds and the highest mean gold and medal rates
+    on MLE-bench Lite (43.94% and 69.70%) among evaluated methods. On AlphaEvolve's
+    fixed decision menus, it achieves a normalized policy value of 61.19%, compared
+    with 53.22% for greedy parent selection. These results support learning from experimental
+    outcomes to guide subsequent allocation in agentic evolution.
+- title: Simulation-based forward modelling of the ACT thermal Sunyaev-Zel'dovich
+    profile around DESI luminous red galaxies
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37935v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Alicja Brzezowska
+  - Boryana Hadzhiyska
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The thermal Sunyaev-Zel'dovich (tSZ) effect probes the thermodynamic state
+    of diffuse ionized gas by tracing the integrated electron pressure around galaxies
+    and clusters. Interpreting tSZ measurements in halo outskirts is, however, challenging,
+    because the measured signal receives substantial contributions from correlated
+    large-scale structure. This requires modelling both the halo gas profiles and
+    their surrounding matter distribution. In this work, we develop the public code
+    AbacustSZ.py, a simulation-based framework for generating tSZ maps from the light
+    cones of the Abacus N-body simulation. AbacustSZ.py paints generalized Navarro-Frenk-White
+    (gNFW) pressure profiles onto light-cone halos, retaining the two-halo contribution
+    directly from the underlying simulation. Furthermore, it can preserve the projected
+    morphology of each halo, using elliptical footprints derived from the halo shapes
+    and redistributing the signal according to the local dark-matter distribution.
+    We apply AbacustSZ.py to the stacked ACT tSZ profiles around DESI photometric
+    luminous red galaxies (LRGs). As AbacustSZ.py is optimised for fast evaluation
+    of different pressure-profile scenarios, we perform 130 forward model evaluations,
+    and a Gaussian-process emulator interpolates the predictions across the gNFW parameter
+    space for Bayesian inference. We show that the data prefer a much shallower, smaller
+    pressure profile than the fiducial calibration of Battaglia et al. (2012).
+- title: High-Dimensional Black-Box Optimization via Guidance Sampling of Diffusion
+    Models
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.22965v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Xiaoyan Hu
+  - Rohit Sonker
+  - Jalal Butt
+  - Jiayu Chen
+  - Egemen Kolemen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Many real-world optimization problems involve optimizing black-box objectives
+    for which only a limited number of evaluations are available. Bayesian optimization
+    (BO) is a powerful framework for such problems, but its effectiveness often deteriorates
+    in high-dimensional spaces. Recent work leverages diffusion models for black-box
+    optimization, often through pre-training a reward-conditioned score network to
+    steer generation towards high-reward samples. Alternatively, gradient-based guidance
+    methods assume access to a differentiable reward function from which guidance
+    gradients are queried. However, these approaches either require large amounts
+    of labeled data for offline training or access to exact reward gradients, limiting
+    their applicability in black-box settings. We propose BReaD (Black-box Reward-guided
+    Sampling of Diffusion Model), a guidance sampling framework for optimizing black-box
+    rewards without assuming access to a labeled dataset or reward gradients. The
+    proposed method uses a Gaussian process (GP) as a differentiable surrogate for
+    the unknown objective and actively queries labels for the generated samples. We
+    provide a theoretical analysis of the total-variation distance between the generated
+    distribution and the target distribution. Using Upper Confidence Bound (UCB) as
+    guidance signals, our method balances exploration and exploitation during generation
+    and enables the discovery of high-reward regions in the data space. Numerical
+    experiments on scientific discovery and image generation tasks demonstrate that
+    our framework can effectively optimize black-box rewards in low-data scenarios.
+- title: Non-Myopic Multi-Fidelity Bayesian Optimization via Direct Regret Optimization
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.11493v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Yuru Cui
+  - Yuxin Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Multi-fidelity Bayesian optimization combines cheap, approximate evaluations
+    of an expensive black-box function with costly, accurate ones. Most multi-fidelity
+    methods are myopic, and choose each query with a fixed acquisition function. We
+    propose MF-DRO, which extends the non-myopic single-fidelity method Direct Regret
+    Optimization (DRO) to multiple fidelities, learning both the fidelity and the
+    location of the next query. In each loop, MF-DRO simulates trajectories that switch
+    between fidelities on an ensemble of Kennedy-O'Hagan Gaussian processes, and trains
+    a decision transformer with a fidelity head and a location head on these trajectories.
+    The simulations are generated by rules (teachers) of different strength, from
+    a max-value entropy acquisition to a uniformly random rule. Each trajectory is
+    labeled by the information it provides about the optimum as the return. The transformer,
+    conditioned on a high target return, proposes several real queries per loop, and
+    the length of this sequence adapts to the reliability of the surrogate's predictions.
+    All training data are simulated, so the budget is spent only on the queries the
+    transformer proposes. MF-DRO is among the best methods on every benchmark, across
+    synthetic problems of 2 to 10 dimensions with two and four fidelities and a materials
+    band-gap screen.
+- title: LLM-Assisted Co-Optimization of RTL and Synthesis Algorithms via Bottleneck
+    Analysis
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.29582v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Yikang Ouyang
+  - Yang Luo
+  - Dongsheng Zuo
+  - Xiaoxiao Liang
+  - Yuzhe Ma
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Post-synthesis power, performance, and area (PPA) depend jointly on the
+    register-transfer-level (RTL) code and the synthesis algorithms. However, the
+    benefits of RTL optimization may be limited by bottlenecks in synthesis algorithms,
+    and vice versa, leaving opportunities for better PPA unexplored by methods that
+    optimize either level alone. In this work, we present a large language model (LLM)-assisted
+    framework for regional co-optimization of RTL and synthesis algorithms via bottleneck
+    analysis. A key insight behind our approach is that RTL structures and the Boolean
+    networks used in synthesis expose complementary opportunities for addressing bottlenecks
+    that lead to suboptimal PPA in different regions of the circuit. Our bottleneck
+    analysis uses a Gaussian process (GP) to assess whether optimizing RTL or synthesis
+    algorithms is more promising for each region. The GP learns from regional graph
+    representations and PPA feedback. Using the GP's predictions and predictive uncertainty,
+    Bayesian optimization (BO) provides guidance that an LLM Router combines with
+    circuit analysis to choose how to address each region's bottlenecks. Self-improving
+    LLM workers then optimize the RTL or synthesis algorithms in their assigned regions,
+    and their regional changes are greedily integrated into the current design configuration.
+    Experiments on 16 RTL designs show average improvements of 103.27% in worst negative
+    slack (WNS), 1.23% in area, and 13.26% in power relative to the initial designs.
+    These improvements exceed those of the strongest baseline for each metric by 47.80,
+    2.75, and 13.17 percentage points, respectively.
+- title: Multiobjective Aerodynamic DesignOptimization Across Operating Conditions
+    with Decoupled Evaluations
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.11151v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Peter Bachman
+  - Ashwin Renganathan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Principled aerodynamic design optimization must account for varying operating
+    conditions across an aircraft's flight envelope, including cruise. Multiobjective
+    optimization enables simultaneous consideration of these conditions to obtain
+    a set of Pareto-optimal designs. However, repeated computational fluid dynamics
+    (CFD) simulations across all conditions are computationally expensive. We propose
+    a sample-efficient multiobjective Bayesian optimization (MOBO) framework using
+    Gaussian process (GP) surrogates to quantify epistemic uncertainty in the objectives
+    and constraints. Existing MOBO approaches often employ independent GPs and evaluate
+    all objectives jointly, overlooking inherent correlations among outputs. Exploiting
+    these correlations enables decoupled evaluations that reduce computational cost
+    while maximizing information gain. This is particularly relevant to aerodynamic
+    design, where lift and drag can be correlated across operating conditions and
+    expensive to evaluate. Our methodology employs a multitask GP to jointly learn
+    objectives, constraints, and their correlations. We introduce a two-step decoupling
+    scheme that uses total correlation to determine when decoupling is appropriate
+    and mutual information to select an optimal subset of tasks to evaluate at each
+    iteration. The proposed approach is competitive with or outperforms state-of-the-art
+    coupled and decoupled baselines on synthetic and real-world test cases. For aerodynamic
+    design optimization of a 9-dimensional NACA~0012 airfoil and a 227-dimensional
+    NASA Common Research Model, our approach reduces the number of expensive Reynolds-averaged
+    Navier-Stokes (RANS) simulations requested by the optimizer by approximately 40%
+    and 66%, respectively.
+- title: 'LLM-Assisted Multi-Fidelity Bayesian Optimization: Fusing Expert Knowledge
+    with Numerical Data'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.24377v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Dongjun Han
+  - Mingyu Lee
+  - Ikjin Lee
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Multi-fidelity Bayesian optimization (MFBO) reduces engineering design
+    cost by combining inexpensive low-fidelity (LF) models with a few accurate high-fidelity
+    (HF) evaluations and sequentially selecting designs to evaluate. However, when
+    HF data are scarce, the LF-HF discrepancy is difficult to learn from numerical
+    data alone, especially when physics omitted in the LF model makes it design-dependent.
+    Yet even without sufficient data, domain experts often know which physics the
+    LF model omits and under which conditions its effect grows. Existing multi-fidelity
+    (MF) models cannot use such qualitative knowledge directly, but large language
+    models (LLMs) can interpret it and compare designs accordingly. The proposed LLM-Assisted
+    MFBO adds a knowledge basis to the conventional MF model: from an expert description
+    of the omitted physics, an LLM judges which of two designs requires the larger
+    signed residual correction, and a pairwise Gaussian process converts these judgments
+    into the basis. HF data calibrate its contribution and sign, so the knowledge
+    is not trusted blindly. On a lithium-ion battery design problem, the proposed
+    method reduced the regret area under the curve of conventional MFBO by 61%. Knowledge
+    quality, rather than the choice of LLM, determined whether the search was accelerated,
+    as shown by a controlled study that varied the two independently. A knowledge-level
+    ablation further quantified the contribution of each knowledge statement. These
+    results show that LLM-interpreted expert knowledge can complement numerical data
+    as an information source in MFBO.'
+- title: Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.38107v2
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Shangqian Chen
+  - Guojiang Zhao
+  - Yu Zeng
+  - Xinye Li
+  - Hongshuai Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Foundation models for 3D molecular generation, property prediction, and
+    interatomic potentials have matured rapidly as standalone artifacts. Yet translating
+    them into industrial discovery pipelines remains difficult: teams rely on black-box
+    predictors that cannot be retrained per campaign, out-of-distribution surrogate
+    errors trigger reward hacking in reinforcement learning, and point-cloud generators
+    suffer cross-scale gradient interference and charge artifacts. Here we introduce
+    Loom, a composable framework weaving reusable property predictors, hot-swappable
+    interatomic potentials, and 3D generators into a physics-grounded recursive self-improvement
+    loop without modifying external predictor weights. First, a unified asset protocol
+    and declarative critic bus mount differentiable 3D networks, QSAR ensembles, chemistry
+    rules, and force fields behind applicability-domain and mechanical strain gates.
+    Second, a heteroscedastic Gaussian-process atlas separates generator dispersion
+    from epistemic uncertainty, confining inner reinforcement learning to trusted
+    regimes while routing blindspot scaffolds to quantum calibration via zero-retrain
+    Bayesian residual wrappers. Third, scale-decoupled topological policy optimization
+    and zero-displacement valence grounding ensure low-strain, closed-shell 3D structures
+    across octree autoregressive and flow-matching backbones. Across scaffold-disjoint
+    OE62 benchmarks, Loom restores unit calibration slope, eliminates spurious zwitterions,
+    cuts cross-foundation hacking gaps by $4.6\times$ under synthesis constraints,
+    and delivers $4.4\times$ to $9.65\times$ blind hit growth over offline and live
+    PBE0/def2-TZVP self-improvement rounds, while sparse octree weaving surpasses
+    $21.6\times$ costlier flow matching in unbiased PBE0 hit yield.'
+- title: 'LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.06880v2
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Mingyuan Hou
+  - Qiaozhu Zhai
+  - Wenkai Zhang
+  - Yuhang Zhu
+  - Hongbin Pei
+  venue: AAAI 2027. Code available at https
+  code_url: ''
+  project_url: ''
+  abstract: 'LLM-assisted Bayesian optimization (BO) has shown promise for accelerating
+    expensive black-box optimization by leveraging semantic and contextual knowledge
+    that standard BO often ignores. Existing methods typically use LLMs to propose
+    candidates, initialize the search, or provide preferences, but rarely validate
+    or calibrate hypotheses against observations, potentially leaving hallucinated
+    knowledge to undermine optimization performance and surrogate reliability. To
+    address these challenges, we propose LIMBO, a BO framework that couples efficient
+    search with optimization-oriented interpretability through a feedback loop: LLM-derived
+    mechanism hypotheses are encoded as human-inspectable basis functions to construct
+    the surrogate and accelerate cold-start search, while observations acquired during
+    BO calibrate the hypotheses that explain high-performing regions, where expert
+    interpretation is most actionable. LIMBO injects LLM-derived domain knowledge
+    into the surrogate as mechanism basis functions and jointly models these with
+    a residual Gaussian process, allowing observations to assess and adjust the contribution
+    of each proposed mechanism hypothesis. It further uses the KL divergence between
+    the mechanism-only posterior and the full mechanism-residual posterior as a discrepancy
+    signal to guide sampling toward regions where the mechanism branch and the data-driven
+    surrogate disagree. After each evaluation, the resulting evidence is fed back
+    to the LLM to revise the mechanisms for the next iteration. Comprehensive experiments
+    on 6 synthetic benchmarks, hyperparameter optimization tasks, and chemical optimization
+    problems demonstrate that LIMBO improves optimization efficiency and surrogate
+    prediction accuracy in high-performing regions while remaining robust to unreliable
+    LLM-generated mechanism hypotheses.'
+- title: 'The Danger of Double Precision: Working Precision as a Hidden Constraint
+    in Gaussian Process Maximum Likelihood'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.33647v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Thomas A. Scott
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Gaussian process (GP) hyperparameters are routinely fitted by maximizing
+    the marginal likelihood in IEEE double precision, although for smooth kernels
+    and noiseless data the covariance matrix is often more ill conditioned than double
+    precision can resolve. For a squared-exponential kernel on a design with a Bayesian-optimization
+    cluster, refits over a range of significand widths, judged against a high-precision
+    reference, show that the double-precision fit is a different model and that fits
+    converge only once the width exceeds the base-2 logarithm of the covariance condition
+    number, about 70 bits. Cholesky failure acts as an implicit conditioning constraint,
+    caused mostly by rounding of the kernel entries; the constrained solution predicted
+    from the working precision alone is within 20% of the best Powell fits at five
+    of the six precisions from 40 to 64 bits, with a local expansion proved for the
+    idealized problem. Across 43 kernels, designs and problem settings, including
+    negative controls that double precision already resolves, the bits needed follow
+    the log condition number at the reference optimum plus a tolerance-dependent offset,
+    and at the loosest tolerance double precision suffices for the Matern 1.5 kernel
+    but not for the squared-exponential kernel on clustered designs. Double-precision
+    hyperparameters overstate the posterior standard deviation near the design cluster
+    and, on a quadratic objective whose likelihood heads to the flat limit, stall
+    closed-loop active learning. Promoting the whole likelihood to 80 significand
+    bits recovers the reference accuracy on every fixed design tested, whereas a fixed
+    jitter trades failures for a posterior bias.
+- title: 'Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of
+    Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed
+    Failure Rate'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.35497v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Neelesh S. Upadhye
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A ready-mixed concrete producer who adopts a new low-carbon mix must release
+    it before its 28-day compressive strength, which decides compliance, can be measured.
+    We present a case study of this quality decision on 103 laboratory mixes from
+    a public data set, over 300 replications, using established statistical tools.
+    A Gaussian process strength model of the kind used in constrained Bayesian optimization
+    predicted strength with a root mean squared error of 0.9 MPa, yet at the cheapest
+    mix it rated compliant it stated a compliance probability of 0.985 while that
+    mix complied in only 0.727 of replications. Choosing the most favorable mix selects
+    the mixes whose strength the model overstates. We then apply weighted conformal
+    prediction, with the likelihood ratio fixed by the design of the calibration tests,
+    as a release protocol whose probability of releasing a strength-failing mix is
+    bounded in finite samples without assuming the model correct, and compare it with
+    code-style strength margins, reuse of tested recipes and the model-probability
+    rule on the same replications. The failure-rate bound held at every carbon budget,
+    but the protocol released a mix in only 14.6% of cases, calibration on laboratory
+    strengths did not certify delivered batches, and in an expected-loss comparison
+    code-style margins or reuse of tested recipes were the better policies. The case
+    study separates two goals often run together in practice, a guaranteed failure
+    rate for a released product and a useful release policy, and gives five recommendations
+    for releasing a product on a model prediction.
+- title: The Milky Way Rotation Curve from Non-Dirichlet General Relativity
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.13955v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - K. Sravan Kumar
+  - Wolfgang J. R. Enzi
+  - David J. Bacon
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We investigate the Milky Way galactic rotation curve within a non-Dirichlet
+    formulation of general relativity (ND-GR) based on the Einstein-Hilbert (EH) action
+    for finite timelike hypersurfaces. We retain the canonical momentum associated
+    with the induced hypersurface geometry and use statistical area-to-volume coarse-graining
+    to construct an effective gravitational source. We solve the resulting stationary
+    spherical weak-field equation for the observed baryonic distribution. We confront
+    the predicted circular velocities with 54 measurements from Gaia/APOGEE stellar
+    kinematics and inner-Galaxy HI/CO observations of the Milky Way (MW) galaxy, accounting
+    for radial correlations through a Gaussian-process covariance. We compare the
+    ND-GR prediction with those from standard (Dirichlet) GR assuming an Einasto dark
+    matter halo with and without stellar-to-halo mass relation (SHMR) priors. We found
+    that ND-GR and the Einasto profile free from SHMR constraints have nearly equal
+    Bayesian evidence. When we impose the SHMR prior, ND-GR is preferred by a logarithmic
+    Bayes factor of approximately $8.2$. Furthermore, finite-radius matching of the
+    ND-GR solution gives a Keplerian exterior consistent with recent Gaia-based reconstructions
+    of the MW rotation curve. The inferred matching radius and effective Galactic
+    mass are $17.42^{+0.37}_{-0.32}\,{\rm kpc}$ and $1.957^{+0.039}_{-0.025}\times10^{11}M_\odot$,
+    respectively. Thus, our analysis provides a geometrical explanation of the MW
+    galactic rotational curve from non-Dirichlet GR without dark matter or modification
+    of the EH action. In a companion paper, we further test the formalism with the
+    143 galaxies from the Spitzer Photometry and Accurate Rotation Curves (SPARC)
+    data.
+- title: 'An Automated Framework for Aero-Structural Shape Optimization: Application
+    to Corner-Recessed Steel Arch Sections'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.41259v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Wenkai Du
+  - Guangzhong Gao
+  - Jialei He
+  - Yu Li
+  - Hua Bai
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Cross-sectional geometry plays a critical role in the wind-resistant design
+    of slender steel structures, governing both aerodynamic excitation and structural
+    resistance. However, aerodynamic modifications aimed at vibration mitigation often
+    conflict with structural stability, while the computational burden of repeated
+    unsteady simulations hinders joint aero-structural optimization. To address these
+    challenges, this paper presents an automated multi-objective aero-structural shape
+    optimization framework. A Python-driven workflow integrates parametric geometry
+    generation, automatic meshing, aeroelastic simulations, and structural finite-element
+    analysis, with sectional and dynamic properties updated for each candidate geometry.
+    Multi-objective Bayesian optimization using Gaussian processes directs sequential
+    batch exploration, while an adaptive wind-speed sampling strategy concentrates
+    evaluations around rapidly varying vibration regimes. The framework is demonstrated
+    on a 200 m-span bare steel arch, simultaneously minimizing the peak vibration
+    amplitude across a prescribed wind-speed range and maximizing the in-plane and
+    out-of-plane compression-bending stability margins. The resulting Pareto front
+    achieves a 25.2% increase in hypervolume relative to the initial Latin hypercube
+    design set. Crucially, the adaptive wind-speed sampling successfully captures
+    a sharp response peak that uniform sampling misses, while reducing solver core-hours
+    by 69.9%. The identified trade-offs provide actionable engineering insights into
+    the balanced design of bluff steel structures against aerodynamic instability
+    and structural failure.
+- title: 'From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization
+    of VLA Policies'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.08215v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Jiurun Song
+  - Chang Liu
+  - Davood Soleymanzadeh
+  - Minghui Zheng
+  - Xiao Liang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Vision-language-action (VLA) policies exhibit broad manipulation capabilities,
+    yet even simple changes in object placement can sharply degrade their performance.
+    A key observation is that spatial shifts can disrupt the policy''s early actions,
+    preventing the robot from reaching states where its learned manipulation skills
+    can succeed. For flow-based VLAs such as $π_{0.5}$, actions are generated from
+    sampled noise, and different noise initializations can lead to markedly different
+    behaviors. This inspires the central idea behind our work: can we identify effective
+    noise interventions from just a few demonstrations and reuse them across unseen
+    object locations? We introduce AIMS-VLA, a framework that transforms a few human
+    demonstrations into reusable noise tickets and learns their spatial effectiveness
+    through Bayesian active exploration. Each demonstration is distilled into a compact,
+    two-phase noise intervention that steers the frozen policy toward a favorable
+    interaction state before standard Gaussian noise sampling resumes. Short exploratory
+    rollouts measure each option''s approach error, informing a shared Gaussian-process
+    posterior over spatial approach reachability. Guided by this posterior, a knowledge-gradient
+    strategy selects placements with the highest expected coverage gain, tests available
+    options, and requests demonstrations only when none reaches the target. Exploration
+    stops when further placements no longer justify their cost. At deployment, the
+    maps select the base policy or a ticket for the target location without exploratory
+    trials. We evaluate AIMS-VLA on dense grids of feasible placements across LIBERO
+    and on real-world disassembly with varying part positions. Our method improves
+    the full-task success rate of $π_{0.5}$ by 56.00 and 52.22 percentage points in
+    simulation and on a real robot, respectively, with fewer than six new demonstrations
+    per task on average.'
+- title: 'VG-GP: Uncertainty-Gated Visuo-Geometric Memory for Negative-Transfer-Resistant
+    Grasp Adaptation'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.31826v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Yonglong Zhang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Pretrained antipodal grasping networks generalize well to canonical shapes
+    but frequently fail zero-shot on novel objects with irregular mass distributions,
+    thin rims, or unfamiliar handles. While episodic experience memory adapts a frozen
+    base policy without retraining, naive retrieval suffers from visual appearance
+    bias, negative transfer from overriding working base grasps, and degenerate closed-loop
+    acquisition. We present VG-GP, a plug-and-play Visuo-Geometric Gaussian Process
+    memory framework for closed-loop $SE(2)$ residual grasp transfer. First, we fuse
+    color-invariant surface-normal DINOv2 features, canonical $SE(2)$ gripper-aligned
+    3D local heightmaps, and contact-geometry descriptors under a product kernel with
+    Automatic Relevance Determination (ARD) lengthscales learned strictly on source
+    objects. Second, we model the joint posterior over the base grasp and candidate
+    $SE(2)$ alternatives, overriding the base policy only when the joint-covariance
+    Lower Confidence Bound (LCB) clears a risk-sensitive threshold. Third, an online
+    counterfactual curation gate using single-record necessity and sufficiency interventions
+    quarantines source experiences causing negative transfer. Fourth, we close the
+    acquisition loop via Bayesian Expected Improvement (EI) over equal-budget $SE(2)$
+    probes. Across 42 disjoint YCB objects in ManiSkill3 (20 source, 12 development,
+    10 held-out test), VG-GP wraps a pretrained GR-ConvNet base policy and raises
+    physical lift rate across all 22 unseen objects from 38.6% (34/88) to 53.4% (47/88)
+    with zero regressions (+13 rescues, 0 losses; object-clustered 95% CI [+6.8%,
+    +22.7%], exact McNemar $p = 0.00024$). On the 10 held-out objects, EI active acquisition
+    reaches 45.0% (18/40 vs. 32.5% base, 5/7 of oracle headroom), achieves 55.0% probe
+    divergence over passive fallback, and monotonically reduces epistemic uncertainty.
+- title: Probabilistic Machine Learning for Total Kinetic Energy Distributions in
+    Neutron-Induced Fission
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.33379v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Vaia Prassa
+  - Martha Papadopoulou
+  - Christos Bompotas
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The incident-neutron-energy dependence of post-neutron total-kinetic-energy
+    (TKE) distributions, particularly their width in the multichance-fission regime,
+    provides a sensitive test of fission calculations. We investigate how the General
+    Description of Fission Observables (GEF) and probabilistic machine-learning models
+    trained on GEF reproduce measured TKE distributions, emphasizing their width at
+    high incident-neutron energies and extrapolation beyond the training range. Gaussian
+    process regression (GPR), GPR with a white-noise kernel, a mixture density network
+    (MDN), and a Bayesian mixture density network (BMDN) are evaluated on a common
+    calculated dataset. An extended MDN/BMDN analysis uses 1,025 GEF spectra from
+    20 target nuclei and 60 measured distributions. Training ranges of up to 20, 40,
+    and approximately 76 MeV are compared with matched-size controls extending to
+    30 or 40 MeV while preserving the number of spectra per target. Above 40 MeV,
+    the BMDN width mean absolute error relative to experiment decreases from 5.63
+    MeV for training up to 20 MeV to 2.70 and 2.53 MeV for two matched-size 30-MeV
+    controls and 1.77 MeV for the matched-size 40-MeV control. Predictive-interval
+    coverage relative to GEF above 40 MeV rises from 52.3% to 92.3% between the 20-MeV
+    and full training ranges. Agreement with measured mean TKE and widths is target
+    dependent, with no uniform ordering among GEF, MDN, and BMDN. The results demonstrate
+    the sensitivity of high-energy widths to training-energy coverage, with improvements
+    already evident at 30 MeV. The comparatively slow variation of GEF widths at high
+    energies limits the extent to which these improvements can be attributed to learning
+    nontrivial energy dependence. Adequate training-energy coverage is critical for
+    reproducing the calculated high-energy evolution, while agreement with experiment
+    remains constrained by the underlying fission model.
+- title: Optimizer or physics? Machine-learning surrogates for collision-based preparation
+    of multipartite entangled quantum states
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.29384v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Duc-Kha Vu
+  - Minh Tam Nguyen
+  - Özgür E. Müstacaplıoğlu
+  - Fatih Ozaydin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Repeated partial-SWAP collisions can prepare symmetric Dicke states, including
+    the $W$ state, without measurement or postselection. The collision sequence uses
+    only two global collision angles, and its fidelity is evaluated after a final
+    layer of local phase rotations is optimized numerically, so each candidate pair
+    requires a many-qubit simulation and a phase fit. We study when learned surrogates
+    reduce the number of such evaluations, and what limits the best-found fidelity,
+    for 65 Dicke targets with 11--20 qubits in noiseless simulations. At 50 evaluations
+    per target, Gaussian-process Bayesian optimization (GP-BO) exceeds fixed Sobol
+    and grid designs by 0.088 and 0.063 in mean best-found fidelity. Bounded Nelder--Mead
+    reaches 0.760 against 0.762 for GP-BO, and has the higher three-seed mean on 41
+    of the 61 targets with a reference value; in this two-parameter problem, adaptivity
+    matters far more than the choice between the two methods. A neural-network ensemble
+    pretrained on 750 observations from smaller systems needs 32\% fewer new evaluations
+    per target than GP-BO at comparable fidelity, but the full neural search takes
+    1.6 times the wall time of GP-BO in our implementation. In a separate source-only
+    test, the best of five neural proposals per target exceeds the best of five population-model
+    proposals by 0.070 in mean fidelity. Exact symmetries and state diagnostics help
+    explain why the leading adaptive methods reach similar family-mean fidelities.
+    The collisions conserve the magnitude of the bare Dicke overlap and the total-spin
+    weights, and for the best controls on a 12-target diagnostic panel, 79% of the
+    infidelity is an amplitude deficit that a final phase layer cannot remove, which
+    motivates interleaved phase control.
+- title: Random forest-guided trust-region Bayesian optimisation for constrained structural
+    design in mixed-variable, conditional design spaces
+  date: 2026-11
+  url: https://arxiv.org/abs/2612.00459v1
+  category: nonparametric
+  subcategory: method
+  authors:
+  - Tom van der Wee
+  - Raluca-Ioana Ciobotia
+  - Saullo G. P. Castro
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Crashworthiness design combines expensive, non-smooth simulations with
+    constraints and mixed or conditional variables. Gaussian processes (GPs) need
+    dedicated kernels for conditional variables, whereas tree-based models handle
+    them natively but lack a reliable uncertainty estimate. This work extends Bayesian
+    Optimisation inside a Grove (BOinG), a global random forest with a local GP, to
+    constrained, conditional problems and separates its router, which selects the
+    conditional branch, from its region builder, which places the local trust region.
+    Of three variants, BOinG-cEI routes by a constrained expected improvement, BOinG-inc
+    by Thompson sampling, and FuRBO-Tree also builds the region from inspector points
+    ranked by gradient-boosted trees. On the constrained 15D Ackley function, FuRBO-Tree
+    spends 75.9% of its evaluations in the feasible region, against 24.0% for BOinG-cEI
+    and 12.5% for a GP. On a 46-topology conditional truss, BOinG-cEI finds a feasible
+    design in all 30 seeds, against 23 for a hierarchical GP. Neither router dominates:
+    greedy routing is best on well-separated branches, and Thompson sampling finds
+    the optimal branch more often on overlapping ones. In 80 crash-tube mass-minimisation
+    problems, the GP has the best mean rank at every level, but the lightest designs
+    lie on the crushing-distance limit: only 13% to 35% of the final GP designs remain
+    feasible on a finer mesh, against 23% to 47% for the tree-based variants. BOinG-cEI
+    is recommended for constrained, conditional problems, FuRBO-Tree when feasibility
+    is hard to find in a continuous space, and the GP for the crash tube, after a
+    check on a finer mesh.'
+- title: Stabilised Tempering for Transdimensional Monte Carlo
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.06848v1
+  category: computation
+  subcategory: method
+  authors:
+  - Laurence Davies
+  - Francesca R. Crucinio
+  - Matthew Sutton
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Geometric tempering is a simple, target-agnostic device for helping Markov
+    chain Monte Carlo methods move between an initial distribution and a target distribution,
+    and can mitigate some sampling difficulties by introducing intermediate distributions.
+    Its ease of implementation has made it a default choice in transdimensional problems.
+    However, some problems exhibit probability mass teleportation wherein the sequence
+    of intermediate distributions can exhibit dropout of probability mass in regions
+    of the state space, or in entire models, only for that mass to return at the final
+    target. We study this mechanism in transdimensional sequential Monte Carlo and
+    formulate an ideal KL-geometric mass-stabilised path whose marginal model log-odds
+    move at constant speed. We develop a local tangent approximation to this path
+    and characterise its curvature-induced error. The tangent construction is implemented
+    in sequential Monte Carlo, with online evidence recycling used as an optional
+    estimator-variance reduction device, and is examined in exact and challenging
+    numerical examples.
+- title: 'Pypomp: Inference for partially observed Markov process models in Python
+    with JAX'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.07757v1
+  category: computation
+  subcategory: method
+  authors:
+  - Aaron J. Abkemeier
+  - Jun Chen
+  - Kevin Tan
+  - Jesse Wheeler
+  - Bo Yang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Nonlinear, non-Gaussian partially observed Markov process (POMP) models
+    arise in various areas including epidemiology, ecology, and robotics. Model-based
+    inferences typically involve computationally intensive Monte Carlo methods. We
+    introduce Pypomp, a Python library for data analysis via POMP models that uses
+    JAX to take advantage of GPU hardware, automatic differentiation, and just-in-time
+    compilation. Pypomp provides a framework for model development and statistical
+    inference, following the approach of the extensively used pomp R package. Pypomp
+    is designed to have high performance: on our benchmark tasks, Pypomp running on
+    one GPU can filter as many particles per second as 16,000 CPU cores running compiled
+    pomp. Pypomp was also faster on these tasks than other GPU-compatible particle
+    filter libraries. Pypomp provides a differentiable particle filter, with a tunable
+    bias-variance tradeoff for the log-likelihood gradient, enabling support for gradient-based
+    Bayesian and maximum likelihood methods.'
+- title: Extended variance estimation in Sequential Monte Carlo
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.13796v1
+  category: computation
+  subcategory: method
+  authors:
+  - Frédéric Cérou
+  - Patrick Héas
+  - Mathias Rousset
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This paper proposes and analyses estimators of generic second-order Feynman-Kac
+    averages from the output of a given run of a multinomial Sequential Monte Carlo
+    (SMC) method. Second-order Feynman-Kac averages can be used in particular to express
+    the asymptotic variance of classical SMC estimation of target expectations. Such
+    estimators rely on coalescence patterns within the genealogical tree generated
+    by the considered SMC simulation. Unbiasedness and standard convergence rates
+    of \(\mathcal{O}(1/N)\) for the quadratic error are established using a martingale
+    argument. This extends previous works as the second-order target is generic and
+    need not match the specific weights and probability transitions of the SMC sample
+    used to construct the proposed estimators. We apply these results to estimate
+    the full asymptotic variance landscape and its derivatives when using a parametric
+    family of SMC schemes. These estimators are subsequently used for variance optimization
+    in a companion paper.
+- title: Approximate Bayesian inference with exchangeable distributions for neurosymbolic
+    AI
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.07231v1
+  category: computation
+  subcategory: method
+  authors:
+  - Lennert De Smet
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Approximate Bayesian inference has driven significant advances in probabilistic
+    machine learning at the basis of modern generative modelling. However, many successful
+    Bayesian methods, such as variational inference or sequential Monte Carlo, often
+    struggle in discrete domains with complex structure. In particular, their application
+    to the challenges of neurosymbolic AI, i.e. learning and reasoning under uncertainty,
+    is largely unexplored. Exploring the potential and opportunities of approximate
+    Bayesian inference for neurosymbolic AI forms our three main contributions. First,
+    the introduction of FiNS, a principled and general-purpose approach to learning
+    and reasoning at scale that maintains statistical guarantees at test time. Second,
+    a theoretical understanding of what properties a reasonable approximation to a
+    neurosymbolic problem should have and how to practically enforce these properties
+    in FiNS. Third, an empirical evaluation showing that FiNS reaches state-of-the-art
+    performance on large neurosymbolic benchmarks at a favourable computational cost.
+    The validation confirms FiNS provides approximations with symbolic properties
+    such as consistency with background knowledge and generalisation from smaller
+    to larger domains.
+- title: Interpretable Specifications for Sequential Refinement of LLM Output
+  date: 2026-11
+  url: https://arxiv.org/abs/2612.11784v1
+  category: computation
+  subcategory: method
+  authors:
+  - Samuel Chege Maina
+  - Felermino D. M. A. Ali
+  - Elizabeth A. Ankrah
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Cross-lingual deployment of large language models requires adapting task
+    instructions across languages, potentially inducing instruction interpretation
+    drift: the loss of constraints, required elements, and prohibitions despite high
+    surface-level semantic similarity. Detecting drift is insufficient; effective
+    deployment requires mechanisms to repair it. We introduce Specification-Guided
+    Output Refinement (SGOR), which improves cross-lingual instruction compliance
+    by operating directly on generated outputs. SGOR encodes instructions as structured
+    specifications covering task type, constraints, required elements, prohibitions,
+    output structure, and pragmatic requirements, including implicit organizational,
+    audience, and cultural expectations. Given a target-language output, SGOR extracts
+    the specification, assesses compliance, identifies gaps, and iteratively refines
+    the output using Sequential Monte Carlo sampling over causally ordered stages.
+    Rao-Blackwellisation, adaptive tempering, compliance-gap-informed proposals, and
+    systematic resampling improve inference efficiency under limited particle budgets.
+    We evaluate SGOR against three controlled ablation baselines across five languages
+    and three generator models. In matched-item comparisons using identical initial
+    outputs, SGOR achieves the highest mean gain in instruction-following fidelity
+    and the lowest variance. However, a simpler iterative baseline (DCI) remains competitive
+    at approximately one-third of the cost. SGOR''s advantage is concentrated in challenging
+    cases involving low-quality initial outputs, multi-hop reasoning, and culturally
+    grounded tasks. Moreover, achievable gains depend more on initial output quality
+    than on the refinement strategy. These findings motivate quality-gated routing,
+    reserving computationally expensive refinement for cases where it offers the greatest
+    benefit.'
+- title: A multilayer network-based modelling framework for epizootic haemorrhagic
+    disease virus transmission in France
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.24620v1
+  category: computation
+  subcategory: method
+  authors:
+  - Viney Kumar
+  - Gaël Beaunée
+  - Sandie Arnoux
+  - Fabien Corbière
+  - Benoît Durand
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Epizootic haemorrhagic disease virus serotype 8 (EHDV-8) emerged in France
+    in September 2023 but its transmission dynamics remain poorly characterised. We
+    adapted a stochastic, spatially explicit compartmental model developed for bluetongue
+    to reconstruct the 2023-24 EHDV-8 epidemic in cattle in mainland France. The model
+    represented transmission across cantons, incorporating cattle demography, pasture
+    cover, relative Culicoides abundance and temperature-dependent vector processes.
+    Three networks represented between-canton spread through short-range vector dispersal
+    (pasture network), non-commercial cattle movements between pastures of the same
+    farm (farm network), and cattle trade (trade network). Using approximate Bayesian
+    computation with sequential Monte Carlo (ABC-SMC), we calibrated the model to
+    canton-week seroprevalence estimates derived from bulk-tank milk measurements.
+    Calibration narrowed the plausible range of the baseline vector-mediated transmission
+    parameter and favoured higher movement intensities through the farm network, although
+    movement intensity remained uncertain. Simulation-based parameter recovery showed
+    that calibration generally identified parameter regions capable of reproducing
+    epidemic patterns comparable to the pseudo-observed data, although predictive
+    performance varied among datasets and was typically lower than that obtained with
+    the generating parameters. When applied to observed data, the calibrated model
+    captured several features of the observed weekly median seroprevalence across
+    sampled cantons, although discrepancies remained at some sampling times and predictive
+    uncertainty was substantial. These results demonstrate how bulk-tank milk surveillance
+    can inform the reconstruction of EHDV-8 epidemic patterns within a national-scale
+    transmission framework. This framework provides a basis for future evaluation
+    and optimisation of vaccination strategies.
+- title: Inverse Quickest Change Detection
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.38726v2
+  category: computation
+  subcategory: method
+  authors:
+  - Saqib Abbas Baba
+  - Kumar Vijay Mishra
+  - Lance Kaplan
+  - Arpan Chattopadhyay
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In recent years, inverse cognition techniques that model intelligent targets
+    capable of evading, estimating, and entrapping cognitive radar systems have garnered
+    growing attention. Prior work has primarily focused on designing inverse stochastic
+    filters that enable a target to infer the tracking accuracy of an interrogating
+    radar. In this work, we shift the focus to the detection aspect of the problem.
+    Specifically, we consider a cognitive radar employing Bayesian quickest change
+    detection (QCD) to identify, with minimal delay, a change in the statistical distribution
+    of noisy target observations, subject to false alarm constraints. The radar declares
+    a change once the posterior probability of the target's entry into its coverage
+    surpasses a predefined threshold. In response, we model an intelligent target
+    as an inverse agent aiming to estimate the radar's detection time. The target
+    leverages its knowledge of its own state, exact entry time in the radar's coverage,
+    and partial observations of the radar's actions. To this end, we develop an inverse
+    QCD framework that uses a particle filter (PF) to approximate the radar's posterior
+    distribution and compute a detection statistic to infer whether a change detection
+    decision has occurred. We also address the case where the radar's detection threshold
+    is unknown by introducing an online PF-based estimator, enabling the target to
+    adaptively learn the radar's decision boundary. Furthermore, we compare alternative
+    detection statistics, including the posterior mean of the radar's QCD statistic
+    and a direct likelihood ratio test, analyzing trade-offs between detection delay
+    and false alarm rate. Numerical simulations validate our proposed techniques and
+    demonstrate their robustness under diverse operational scenarios.
+- title: Disentangling learning-rate shifts from strategy switches in human reward
+    learning
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.08619v1
+  category: computation
+  subcategory: method
+  authors:
+  - Xingche Guo
+  - Yuan Bian
+  - Yuanjia Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'In reward learning tasks, people can change both how strongly feedback
+    updates their expectations and how strongly those expectations guide their choices.
+    Standard reinforcement learning (RL) models hold both the choice policy and learning
+    rate fixed, while recent RL-hidden Markov models (RL-HMMs) allow only the policy
+    to switch across latent states. We introduce strategy and rate switching in reinforcement
+    learning (STARS-RL), a nested family of four RL-HMMs in which the policy, the
+    learning rate, both, or neither can switch between fast- and slow-learning states
+    while learned values carry over across transitions. State-dependent learning rates
+    make values depend on the full state history, breaking standard forward recursion
+    and rendering exact likelihood evaluation intractable. We address this via Monte
+    Carlo maximum likelihood estimation, using particle filtering with ancestor tracing
+    to estimate rates and policies jointly. In both Probabilistic Reward Task (PRT,
+    n=527) and Iowa Gambling Task (IGT, n=617), we find a pattern mirroring an exploration-exploitation
+    trade-off: people learn rapidly when relying on non-value cues, but update slowly
+    when exploiting learned values. Allowing a second learning rate improved held-out
+    PRT prediction across all four cohorts and achieved the lowest Bayesian information
+    criterion in six IGT studies and a ten-study pooled analysis.'
