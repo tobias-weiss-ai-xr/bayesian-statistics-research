@@ -94,23 +94,23 @@
   {
    "id": "inference",
    "name": "Inference & Posterior Estimation",
-   "count": 1545,
+   "count": 1544,
    "trajectory": {
     "2023": 82,
     "2024": 304,
     "2025": 382,
-    "2026": 777
+    "2026": 776
    },
    "momentum": {
     "id": "inference",
     "name": "Inference",
-    "total": 1545,
-    "recent": 812,
+    "total": 1544,
+    "recent": 811,
     "prior": 368,
-    "growth_pct": 120.7,
-    "recent_share": 0.526,
-    "papers_per_month": 67.7,
-    "score": 173.3
+    "growth_pct": 120.4,
+    "recent_share": 0.525,
+    "papers_per_month": 67.6,
+    "score": 172.9
    }
   },
   {
@@ -256,7 +256,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1169
+   "count": 1168
   }
  ],
  "timeline": [
@@ -27467,11 +27467,6 @@
   ],
   [
    "2026-10",
-   "inference",
-   "theory"
-  ],
-  [
-   "2026-10",
    "model-selection",
    "method"
   ],
@@ -29535,24 +29530,24 @@
   },
   {
    "keyword": "prior",
-   "recent": 971,
-   "total": 1668,
+   "recent": 970,
+   "total": 1667,
    "burst_score": 1.05,
-   "recent_share": 0.2993
+   "recent_share": 0.2991
   },
   {
    "keyword": "posterior",
-   "recent": 1318,
-   "total": 2329,
+   "recent": 1317,
+   "total": 2328,
    "burst_score": 1.02,
-   "recent_share": 0.4063
+   "recent_share": 0.4061
   },
   {
    "keyword": "uncertainty quantification",
-   "recent": 386,
-   "total": 706,
+   "recent": 385,
+   "total": 705,
    "burst_score": 0.98,
-   "recent_share": 0.119
+   "recent_share": 0.1187
   },
   {
    "keyword": "model selection",
@@ -29573,7 +29568,7 @@
    "recent": 42,
    "total": 91,
    "burst_score": 0.83,
-   "recent_share": 0.0129
+   "recent_share": 0.013
   },
   {
    "keyword": "variational inference",
@@ -29586,7 +29581,7 @@
    "keyword": "conjugate prior",
    "recent": 12,
    "total": 32,
-   "burst_score": 0.67,
+   "burst_score": 0.68,
    "recent_share": 0.0037
   },
   {

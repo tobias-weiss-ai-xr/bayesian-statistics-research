@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-18  
-**Window:** since 2025-12 — 3244 of 5839 papers
+**Window:** since 2025-12 — 3243 of 5838 papers
 
 ## 🔥 Keyword Bursts
 
@@ -9,9 +9,9 @@
 |---------|--------|-------|-------|
 | posterior approximation | 50 | 85 | 1.1× |
 | evidence lower bound | 26 | 41 | 1.1× |
-| posterior | 1318 | 2329 | 1.0× |
-| prior | 971 | 1668 | 1.0× |
-| uncertainty quantification | 386 | 706 | 1.0× |
+| posterior | 1317 | 2328 | 1.0× |
+| prior | 970 | 1667 | 1.0× |
+| uncertainty quantification | 385 | 705 | 1.0× |
 | model selection | 137 | 254 | 1.0× |
 | hierarchical model | 92 | 171 | 1.0× |
 | variational inference | 232 | 522 | 0.8× |

@@ -1354,7 +1354,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Variational Bayesian Inference** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_12)]
 - [2026] **Dynamic Sparse Bayesian Inference** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_15)]
 - [2026] **Bayesian Inference Based on Stochastic Optimization and Deep Learning** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_17)]
-- [2026] **Bayesian Inverse Optimisation under Uncertainty Posterior Inference for Hidden Decision Objectives** *Operations and Supply Chain Innovation* [[paper](https://doi.org/10.53941/osci.2026.100008)]
 - [2026] **A Unifying Perspective on Probabilities as Model Predictions** [[paper](https://arxiv.org/abs/2609.09855)]
 - [2026] **Almost-Uniform Bayesian Convergence to the Truth Is Not Characterized by Countable Additivity on Conditional Hitting Times** [[paper](https://arxiv.org/abs/2609.20683)]
 - [2026] **Asymptotics and finite sample bounds for prediction and smoothing in Wright-Fisher hidden Markov models** [[paper](https://arxiv.org/abs/2609.22444)]
