@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5825,
+    "total_papers": 5839,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -16,24 +16,24 @@
   },
   "by_category": {
     "applications": 452,
-    "computation": 1420,
+    "computation": 1423,
     "deep-bayesian": 1040,
-    "hierarchical": 487,
-    "inference": 1543,
-    "model-selection": 488,
-    "nonparametric": 348,
-    "priors": 37,
+    "hierarchical": 490,
+    "inference": 1545,
+    "model-selection": 490,
+    "nonparametric": 350,
+    "priors": 39,
     "survey": 10
   },
   "by_subcategory": {
     "application": 47,
     "development": 324,
-    "evaluation": 23,
+    "evaluation": 24,
     "experiment": 4,
-    "method": 4210,
+    "method": 4220,
     "survey": 19,
     "systems": 32,
-    "theory": 1166
+    "theory": 1169
   },
   "by_year": {
     "1972": 1,
@@ -58,25 +58,25 @@
     "2023": 290,
     "2024": 964,
     "2025": 1466,
-    "2026": 3083
+    "2026": 3097
   },
   "by_cell": {
-    "inference/method": 973,
-    "computation/method": 965,
+    "inference/method": 974,
+    "computation/method": 966,
     "deep-bayesian/method": 803,
-    "inference/theory": 536,
-    "hierarchical/method": 390,
-    "model-selection/method": 371,
+    "inference/theory": 537,
+    "hierarchical/method": 393,
+    "model-selection/method": 372,
     "applications/method": 365,
-    "nonparametric/method": 321,
+    "nonparametric/method": 323,
     "computation/development": 302,
     "deep-bayesian/theory": 205,
-    "computation/theory": 141,
-    "model-selection/theory": 96,
+    "computation/theory": 142,
+    "model-selection/theory": 97,
     "applications/theory": 81,
     "hierarchical/theory": 68,
     "nonparametric/theory": 25,
-    "priors/method": 22,
+    "priors/method": 24,
     "deep-bayesian/application": 15,
     "priors/theory": 14,
     "inference/application": 12,
@@ -93,9 +93,9 @@
     "inference/development": 6,
     "model-selection/application": 5,
     "applications/application": 4,
+    "computation/evaluation": 4,
     "inference/evaluation": 3,
     "inference/survey": 3,
-    "computation/evaluation": 3,
     "model-selection/systems": 3,
     "deep-bayesian/survey": 2,
     "hierarchical/experiment": 2,
@@ -121,23 +121,23 @@
     },
     {
       "keyword": "prior",
-      "papers": 964
+      "papers": 971
     },
     {
       "keyword": "posterior",
-      "papers": 1309
+      "papers": 1318
     },
     {
       "keyword": "uncertainty quantification",
-      "papers": 385
+      "papers": 386
     },
     {
       "keyword": "model selection",
-      "papers": 135
+      "papers": 137
     },
     {
       "keyword": "hierarchical model",
-      "papers": 91
+      "papers": 92
     },
     {
       "keyword": "normalizing flow",
@@ -145,7 +145,7 @@
     },
     {
       "keyword": "variational inference",
-      "papers": 230
+      "papers": 232
     },
     {
       "keyword": "conjugate prior",
@@ -156,35 +156,35 @@
     {
       "id": "priors",
       "name": "Priors",
-      "total": 37,
-      "recent": 22,
+      "total": 39,
+      "recent": 24,
       "prior": 7,
-      "growth_pct": 214.3,
-      "recent_share": 0.595,
-      "papers_per_month": 1.8,
-      "score": 273.8
-    },
-    {
-      "id": "computation",
-      "name": "Computation",
-      "total": 1420,
-      "recent": 862,
-      "prior": 313,
-      "growth_pct": 175.4,
-      "recent_share": 0.607,
-      "papers_per_month": 71.8,
-      "score": 236.1
+      "growth_pct": 242.9,
+      "recent_share": 0.615,
+      "papers_per_month": 2.0,
+      "score": 304.4
     },
     {
       "id": "hierarchical",
       "name": "Hierarchical",
-      "total": 487,
-      "recent": 303,
+      "total": 490,
+      "recent": 306,
       "prior": 111,
-      "growth_pct": 173.0,
-      "recent_share": 0.622,
-      "papers_per_month": 25.2,
-      "score": 235.2
+      "growth_pct": 175.7,
+      "recent_share": 0.624,
+      "papers_per_month": 25.5,
+      "score": 238.1
+    },
+    {
+      "id": "computation",
+      "name": "Computation",
+      "total": 1423,
+      "recent": 865,
+      "prior": 313,
+      "growth_pct": 176.4,
+      "recent_share": 0.608,
+      "papers_per_month": 72.1,
+      "score": 237.2
     },
     {
       "id": "applications",
@@ -200,35 +200,35 @@
     {
       "id": "model-selection",
       "name": "Model Selection",
-      "total": 488,
-      "recent": 285,
+      "total": 490,
+      "recent": 287,
       "prior": 111,
-      "growth_pct": 156.8,
-      "recent_share": 0.584,
-      "papers_per_month": 23.8,
-      "score": 215.2
+      "growth_pct": 158.6,
+      "recent_share": 0.586,
+      "papers_per_month": 23.9,
+      "score": 217.2
     },
     {
       "id": "nonparametric",
       "name": "Nonparametric",
-      "total": 348,
-      "recent": 194,
+      "total": 350,
+      "recent": 196,
       "prior": 82,
-      "growth_pct": 136.6,
-      "recent_share": 0.557,
-      "papers_per_month": 16.2,
-      "score": 192.3
+      "growth_pct": 139.0,
+      "recent_share": 0.56,
+      "papers_per_month": 16.3,
+      "score": 195.0
     },
     {
       "id": "inference",
       "name": "Inference",
-      "total": 1543,
-      "recent": 810,
+      "total": 1545,
+      "recent": 812,
       "prior": 368,
-      "growth_pct": 120.1,
-      "recent_share": 0.525,
-      "papers_per_month": 67.5,
-      "score": 172.6
+      "growth_pct": 120.7,
+      "recent_share": 0.526,
+      "papers_per_month": 67.7,
+      "score": 173.3
     },
     {
       "id": "deep-bayesian",
@@ -264,7 +264,7 @@
       "2023": 67,
       "2024": 193,
       "2025": 330,
-      "2026": 830
+      "2026": 833
     },
     "deep-bayesian": {
       "2023": 69,
@@ -279,13 +279,13 @@
       "2023": 17,
       "2024": 55,
       "2025": 124,
-      "2026": 287
+      "2026": 290
     },
     "inference": {
       "2023": 82,
       "2024": 304,
       "2025": 382,
-      "2026": 775
+      "2026": 777
     },
     "model-selection": {
       "1987": 1,
@@ -301,19 +301,19 @@
       "2023": 19,
       "2024": 66,
       "2025": 122,
-      "2026": 271
+      "2026": 273
     },
     "nonparametric": {
       "2023": 19,
       "2024": 58,
       "2025": 92,
-      "2026": 179
+      "2026": 181
     },
     "priors": {
       "2023": 3,
       "2024": 5,
       "2025": 7,
-      "2026": 22
+      "2026": 24
     },
     "survey": {
       "1972": 1,
@@ -340,62 +340,62 @@
       "recent": 50,
       "total": 85,
       "burst_score": 1.06,
-      "recent_share": 0.0155
+      "recent_share": 0.0154
     },
     {
       "keyword": "prior",
-      "recent": 964,
-      "total": 1661,
+      "recent": 971,
+      "total": 1668,
       "burst_score": 1.05,
-      "recent_share": 0.2985
+      "recent_share": 0.2993
     },
     {
       "keyword": "posterior",
-      "recent": 1309,
-      "total": 2320,
+      "recent": 1318,
+      "total": 2329,
       "burst_score": 1.02,
-      "recent_share": 0.4053
+      "recent_share": 0.4063
     },
     {
       "keyword": "uncertainty quantification",
-      "recent": 385,
-      "total": 705,
+      "recent": 386,
+      "total": 706,
       "burst_score": 0.98,
-      "recent_share": 0.1192
+      "recent_share": 0.119
     },
     {
       "keyword": "model selection",
-      "recent": 135,
-      "total": 252,
+      "recent": 137,
+      "total": 254,
       "burst_score": 0.97,
-      "recent_share": 0.0418
+      "recent_share": 0.0422
     },
     {
       "keyword": "hierarchical model",
-      "recent": 91,
-      "total": 170,
+      "recent": 92,
+      "total": 171,
       "burst_score": 0.97,
-      "recent_share": 0.0282
+      "recent_share": 0.0284
     },
     {
       "keyword": "normalizing flow",
       "recent": 42,
       "total": 91,
       "burst_score": 0.83,
-      "recent_share": 0.013
+      "recent_share": 0.0129
     },
     {
       "keyword": "variational inference",
-      "recent": 230,
-      "total": 520,
+      "recent": 232,
+      "total": 522,
       "burst_score": 0.8,
-      "recent_share": 0.0712
+      "recent_share": 0.0715
     },
     {
       "keyword": "conjugate prior",
       "recent": 12,
       "total": 32,
-      "burst_score": 0.68,
+      "burst_score": 0.67,
       "recent_share": 0.0037
     },
     {
@@ -407,8 +407,8 @@
     }
   ],
   "source_breakdown": {
-    "arxiv": 3596,
-    "doi": 2067,
+    "arxiv": 3598,
+    "doi": 2079,
     "other": 162
   },
   "venues": [
@@ -418,7 +418,7 @@
     },
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 108
+      "papers": 110
     },
     {
       "name": "SSRN Electronic Journal",
@@ -461,12 +461,12 @@
       "papers": 16
     },
     {
-      "name": "Mechanical Systems and Signal Processing",
-      "papers": 15
+      "name": "arXiv",
+      "papers": 16
     },
     {
-      "name": "arXiv",
-      "papers": 14
+      "name": "Mechanical Systems and Signal Processing",
+      "papers": 15
     },
     {
       "name": "Preprints.org",
@@ -524,6 +524,12 @@
         "recent_share": 0.8
       },
       {
+        "cell": "computation/evaluation",
+        "total": 4,
+        "recent": 3,
+        "recent_share": 0.75
+      },
+      {
         "cell": "hierarchical/systems",
         "total": 7,
         "recent": 5,
@@ -536,16 +542,16 @@
         "recent_share": 0.64
       },
       {
+        "cell": "priors/method",
+        "total": 24,
+        "recent": 15,
+        "recent_share": 0.62
+      },
+      {
         "cell": "inference/systems",
         "total": 8,
         "recent": 5,
         "recent_share": 0.62
-      },
-      {
-        "cell": "priors/method",
-        "total": 22,
-        "recent": 13,
-        "recent_share": 0.59
       },
       {
         "cell": "priors/theory",
@@ -570,12 +576,6 @@
         "total": 6,
         "recent": 3,
         "recent_share": 0.5
-      },
-      {
-        "cell": "hierarchical/application",
-        "total": 7,
-        "recent": 3,
-        "recent_share": 0.43
       }
     ]
   },

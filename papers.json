@@ -598,6 +598,137 @@
   "venue": ""
  },
  {
+  "title": "Neural Posterior Inference by Bayesian-Informed Losses",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.25367",
+  "category": "inference",
+  "subcategory": "method",
+  "authors": [
+   "Adrian Schlosser",
+   "Maximilian Lewald",
+   "Adrian P. Schirra"
+  ],
+  "abstract": "Bayesian inverse problems provide principled image reconstruction together with posterior uncertainty estimates, but accurate inference often requires computationally expensive iterative solvers. We introduce a deterministic deeplearning framework that uses Bayesian-Informed losses during training and does not require precomputed reconstruction targets (ground truth). In the linear-Gaussian setting, our models learn both the Wiener posterior mean and posterior covariance vector actions. We further extend this principle beyond linear-Gaussian inference to MAP estimation for generic nonlinear inverse problems. Experiments on masking, convolutional responses, and lognormal signals show close agreement with conventional state-of-the-art reference solutions, achieving reconstruction peak signal-to-noise ratios (PSNRs) of approximately 60 dB, strong Fourier-domain agreement, and over 95% agreement for covariance-vector products. At 1024 x 1024 resolution, the learned inference operators provide speedups of up to 1000 compared with iterative reference inference. These results demonstrate that objective-driven neural networks can provide fast approximations of both Bayesian reconstruction and uncertainty while retaining the structure of the underlying inference problem.",
+  "venue": "arXiv"
+ },
+ {
+  "title": "Benchmarking Bayesian phylogenetic inference from nucleotide sequence data",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1007/s13258-026-01828-x",
+  "category": "computation",
+  "subcategory": "evaluation",
+  "authors": [
+   "Yujin Chung"
+  ],
+  "abstract": "",
+  "venue": "Genes & Genomics"
+ },
+ {
+  "title": "Latent Ring Inference Across Small-World Network Models",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.22517",
+  "category": "computation",
+  "subcategory": "theory",
+  "authors": [
+   "Marios Papamichalis",
+   "Regina Ruane"
+  ],
+  "abstract": "One growing small-world graph can reveal how edge probability falls with distance even when the original neighbors remain uncertain. For a smooth latent ring we give conditions under which density, decay, and the distance-independent floor are consistently estimable, yet every estimated ring recovers a vanishing fraction of original neighbor pairs in expectation. We derive observed-graph likelihoods for four mechanisms and compare what Markov chain Monte Carlo (MCMC), variational inference, and expectation--maximization on small graphs recover. A check based on the adjacency spectrum and triangle count makes the reported smooth-ring parameter estimates consistent under the same separation and growth conditions. Across 200 fresh smooth rings, MCMC estimated the distance profile with error 6.3% of mean edge probability, versus 13.5% for a spectral order and 26.7% after likelihood refinement, using identical priors and posterior means. A separate finite-budget audit at 384 vertices bounded the population mean absolute error from the exact posterior mean curve by .00981 under a specified prior-predictive distribution (95% confidence). For a preserved ring, using the two-backbone-edges-per-vertex constraint reduced inspections spent on original edges by 24% against a classifier given feasibility and degree information at the higher tested shortcut density. On 288 shortcut-addition graphs, retaining dependence between width and shortcut rate raised nominal 95% interval coverage from 197 to 275 graphs.",
+  "venue": "arXiv"
+ },
+ {
+  "title": "Normal Linear Regression",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1201/9781003775331-3",
+  "category": "priors",
+  "subcategory": "method",
+  "authors": [
+   "Joshua C. C. Chan"
+  ],
+  "abstract": "The normal linear regression model is a fundamental building block in statistics and econometrics, and many nonlinear and multivariate models can be viewed as extensions of it. This chapter derives the likelihood for the normal linear regression model and develops Bayesian inference under two widely used prior specifications: the natural conjugate normal-inverse-gamma prior, which yields closed-form results, and the independent normal and inverse-gamma prior, which requires simulation. For the conjugate case, it presents the posterior distribution, guidance on eliciting hyperparameters, and closed-form expressions for the predictive density and the marginal likelihood. For the independent prior, it derives the full conditional distributions and implements a Gibbs sampler. Both approaches are illustrated by forecasting US PCE inflation with an autoregressive model. The emphasis throughout is on results that generalize: the same posterior computations and sampling strategies reappear, in more elaborate form, in later chapters.",
+  "venue": "Chapman & Hall/CRC eBooks"
+ },
+ {
+  "title": "Reconstruction of ion and electron energy distribution functions via Bayesian deconvolution with nested sampling",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1007/s44205-026-00235-4",
+  "category": "model-selection",
+  "subcategory": "method",
+  "authors": [
+   "Nicola Orsini",
+   "Giulia Becatti",
+   "Manuel Mart\u00edn Saravia"
+  ],
+  "abstract": "Accurate reconstruction of the ion energy distribution function (IEDF) from retarding potential analyzer (RPA) measurements is a key challenge in plasma diagnostics for electric propulsion. The standard approach, based on numerical differentiation of the current-voltage characteristic (IVC), is sensitive to noise amplification and typically requires filtering or smoothing steps, whose heuristically chosen parameters implicitly affect the shape of the IEDF. This paper presents a Bayesian deconvolution methodology for IEDF reconstruction that avoids direct differentiation entirely. The approach, originally developed for reconstructing the electron energy distribution function from Langmuir probe data, is extended here to RPA measurements through a physical model of the ion collection process. Based on nested sampling, the method yields complete posterior distributions for all plasma parameters, rigorously quantifying uncertainties and correlations. Two complementary strategies for handling unknown instrument noise are presented and cross-validated: a data binning procedure and a Jeffreys prior approach in which the noise variance is treated as a free scale parameter. The methodology is validated against synthetic data for cases involving two and three ion populations, and against experimental data from a high-current hollow cathode and a high-power nested Hall thruster. In all cases, accurate and robust IEDF reconstruction is demonstrated. The IEDF is explicitly parametrized as a sum of Gaussian ion populations, and Bayesian model selection through Bayes factors is discussed as a principled criterion for assessing this assumption and the number of populations. The modular design ensures adaptability to different plasma conditions and provides a natural framework for future extensions.",
+  "venue": "Journal of Electric Propulsion"
+ },
+ {
+  "title": "Mindful self-compassion in psychiatric rehabilitation: data reanalysis from two clinical trials using Bayesian hierarchical models",
+  "date": "2026-12",
+  "url": "https://doi.org/10.3389/fpsyg.2026.1889196",
+  "category": "hierarchical",
+  "subcategory": "method",
+  "authors": [
+   "Andrea Andorfer",
+   "Hugo Senra",
+   "Michaela Hiebler"
+  ],
+  "abstract": "Introduction Mindful Self-Compassion (MSC) has been shown to enhance mental health, but evidence in clinical psychiatric populations remains limited. Bayesian statistics provide an alternative inferential framework that may offer advantages for the analysis of multilevel clinical data, in comparison with the frequentist approach. Methods This study reanalyzed the efficacy of an adapted six-week MSC program in psychiatric rehabilitation across two clinical trials using Bayesian hierarchical models. Participants completed the Self-Compassion Scale (SCS), Brief Symptom Inventory (BSI-18), and Short-Form Health Survey 12 (SF-12) before and after treatment. Both trials compared MSC with progressive muscle relaxation (PMR) as an active control group. Interventions involved weekly 75-min group sessions. Results In Trial 1, MSC led to greater increases in self-compassion than PMR, especially in self-kindness and common humanity, alongside reductions in self-judgment and over-identification. While both groups exhibited symptom reduction, MSC-specific effects on self-compassion were more robust, though smaller than previously reported (\u03b7 2 = 0.02 vs. \u03b7 2 = 0.11). Trial 2 did not confirm MSC-specific effects; both groups showed comparable improvements in symptom severity, quality of life, and self-compassion; the latter especially among men. Frequent practice of either intervention was associated with higher self-kindness in both trials. Conclusion MSC may offer benefits as an adjunctive treatment in psychiatric rehabilitation, although data reanalysis using a Bayesian framework suggests the treatment effects to be smaller than previously reported and inconsistent across trials. Future research should clarify the actual benefits of MSC in psychiatric rehabilitation settings, with Bayesian estimation considered as a primary analytical approach. Clinical trial registration clinicaltrials.gov: Trial 1: NCT02578433; Trial 2: NCT04917081.",
+  "venue": "Frontiers in Psychology"
+ },
+ {
+  "title": "Bayesian estimation of cluster-level predictors measured at level 1: bias, interval coverage, and comparison with maximum likelihood",
+  "date": "2026-12",
+  "url": "https://doi.org/10.3389/fpsyg.2026.1985792",
+  "category": "hierarchical",
+  "subcategory": "method",
+  "authors": [
+   "Kelvin T. Afolabi",
+   "Timothy R. Konold",
+   "Elizabeth A. Sanders"
+  ],
+  "abstract": "Clustered data structures, like students\u2019 scores within schools, provide opportunities for examining the effects of predictors that reside not only at the level that the data were obtained, but also at higher, contextual levels. This said, recent multilevel analysis research has shown that bias in the L2 slope is likely to be present when higher-level predictors are formed as aggregates from lower-level measurements. The current paper aims to (a) summarize trade-offs between the two major approaches for modeling L2 predictors formed from L1 measurements, along with how each is linked to the three types of higher-level predictors in hierarchical data structures; (b) illustrate via simulation when and to what extent bias arises in estimating the L2 slope in the two models using Bayesian MCMC estimation, how well the 95% intervals capture the true coefficient (coverage), and how these results compare with maximum likelihood estimation (MLE) of the same simulated data; and (c) demonstrate model implementation using Bayesian MCMC estimation with example data and user-friendly Mplus code. The doubly latent model estimated with Bayesian MCMC showed negligible bias and acceptable coverage in nearly all conditions and converged in every replication, whereas the doubly manifest model performed adequately under either estimator only in a narrow set of conditions, chiefly when L2 predictor reliability was very high. We then conclude with recommendations for practice.",
+  "venue": "Frontiers in Psychology"
+ },
+ {
+  "title": "Chronic Disease Vulnerability among Adults in Bangladesh: A Bayesian Approach Integrating Disease Burden and Diagnostic Awareness",
+  "date": "2026-12",
+  "url": "https://doi.org/10.64898/2026.12.09.26370106",
+  "category": "hierarchical",
+  "subcategory": "method",
+  "authors": [
+   "Mirajul Islam",
+   "Nasrin Sultana",
+   "Kanchan Kumar Sen"
+  ],
+  "abstract": "Non-communicable diseases (NCDs), especially hypertension and diabetes, are a major public health concern in Bangladesh. A considerable number of individuals with these conditions remain undiagnosed in this country, which may delay appropriate care and heighten the risk of adverse health outcomes. So, evaluating chronic disease vulnerability should account not only for the presence of disease but also for whether the condition has been diagnosed. Existing research has largely investigated hypertension and diabetes independently or emphasized disease prevalence, with limited attention to jointly capturing disease status and diagnosis in a unified measure. To fulfill this gap, We proposed a Chronic Disease Vulnerability Index (CDVI) that integrates hypertension, diabetes, and their diagnosis status to categorize individuals according to different levels of vulnerability. To find CDVI risk factors from nationally representative data from the Bangladesh Demographic and Health Survey (BDHS) 2022, we applied a multilevel multinomial Bayesian logistic regression model incorporating random effects at the cluster-level. This approach accounts for the hierarchical structure of the survey data while assessing associations between socio-demographic characteristics and CDVI categories. Study results show that moderate CDVI was associated with place of residence, administrative division, sex, age, and BMI, while high CDVI was additionally associated with respondents\u2019 educational attainment and wealth index. Residence, division, sex, age, and BMI emerged as common factors associated with both moderate and high CDVI relative to the reference category (no hypertension or diabetes).",
+  "venue": "medRxiv"
+ },
+ {
+  "title": "Bayesian Nonparametric Methods",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1201/9781003775331-10",
+  "category": "nonparametric",
+  "subcategory": "method",
+  "authors": [
+   "Joshua C. C. Chan"
+  ],
+  "abstract": "This chapter introduces two foundational methods of Bayesian nonparametrics, in which fixed finite-dimensional parameterizations are replaced by stochastic process priors whose complexity adapts to the data. The first is the Dirichlet process mixture, an infinite mixture model that places a prior directly on the unknown mixing distribution. Unlike finite mixtures, it does not require fixing the number of components in advance; instead, the data determine the number of occupied clusters, yielding a flexible approach to density estimation and clustering. The chapter develops the Dirichlet process, its stick-breaking and Chinese restaurant process representations, and the associated collapsed and slice samplers. The second is Gaussian process regression, which places a prior over functions through a covariance kernel and yields closed-form posterior and predictive distributions conditional on the kernel hyperparameters. An application of Gaussian process regression studies the effect of macroeconomic uncertainty on US output growth, uncovering a pronounced nonlinear and asymmetric relationship.",
+  "venue": "Chapman & Hall/CRC eBooks"
+ },
+ {
+  "title": "Bayesian Macroeconometrics: Methods and Applications",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1201/9781003775331",
+  "category": "nonparametric",
+  "subcategory": "method",
+  "authors": [
+   "Joshua C. C. Chan"
+  ],
+  "abstract": "Bayesian methods are now central to empirical macroeconomics, with routine use in academic research and at central banks for forecasting and policy analysis. As the models applied in practice have become increasingly high-dimensional and computationally intensive, a working understanding of the estimation algorithms\u2014not only the models themselves\u2014has become essential. While many existing texts treat Bayesian econometrics broadly, Bayesian Macroeconometrics focuses specifically on the models and methods used in modern Bayesian macroeconomic analysis, for readers who want both to understand these methods and to implement them. Bringing together modeling, posterior derivations, algorithmic design, and computation, the book derives each method step by step and integrates MATLAB\u00ae code directly into the text. It pays particular attention to how posterior samplers are constructed in high-dimensional settings, where implementation choices can determine whether a method is practical for empirical work. A single idea ties the material together: linear regression as a recurring building block, with state space models and vector autoregressions treated as collections of linear regressions linked by latent states or dynamic dependence. From this foundation, the book moves to the models at the center of modern practice, including stochastic volatility, dynamic factor models, vector autoregressions, time-varying parameter VARs, and large VARs, alongside global-local shrinkage priors and Bayesian nonparametrics. Each chapter is anchored by worked examples using real macroeconomic data, closes with exercises, and is supported by a companion website providing datasets and code in MATLAB, Python, and R. The book is suitable as a primary text for graduate courses in Bayesian macroeconometrics and Bayesian time-series analysis, and as a reference for researchers and central-bank practitioners. Key Features: Comprehensive coverage of Bayesian macroeconometric models \u2014 from basic Bayesian regressions and mixture models to linear Gaussian state space models, stochastic volatility models, and vector autoregressions. Emphasis on practical implementation \u2014 each model is illustrated with empirical applications using macroeconomic data and supported by reproducible code in MATLAB, Python, and R. Discussion of modern computation techniques \u2014 covering a range of advanced Markov chain Monte Carlo methods, including Hamiltonian Monte Carlo. Accessible style \u2014 technical results are derived in a step-by-step manner and are complemented by intuitive explanations and worked examples. Coverage of cutting-edge models and methods \u2014 including Dirichlet process mixtures, Gaussian process regressions, large VARs, and global-local priors.",
+  "venue": "Chapman & Hall/CRC eBooks"
+ },
+ {
   "title": "Accelerating reaction network identification via frequency-domain analysis",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.07684",
@@ -10698,6 +10829,30 @@
   ],
   "abstract": "Background: Hypertension, diabetes and overweight make up a growing share of ill health in India, and the southern states are furthest along this path. Yet most published estimates stop at the national or state level, whereas programmes are planned and delivered in districts. In this review we bring together what is known about how common these three conditions are in South India, where they are concentrated and what drives them, and we look at the statistical tools that could be used to map and forecast them district by district. Methods: We reviewed peer-reviewed articles, national survey reports and methodological texts available up to October 2026. The main sources were the National Family Health Survey (NFHS), the ICMR-INDIAB study, the Longitudinal Ageing Study in India and the Global Burden of Disease analyses. We included work that reported prevalence, spatial patterns, multilevel determinants or projections of hypertension, diabetes or overweight/obesity in India or its southern states, together with methodological papers on small-area estimation and spatio-temporal modelling of survey data. Findings: Whichever source one looks at, Kerala, Tamil Nadu and Puducherry rank among the highest-burden settings in the country, and Karnataka, Andhra Pradesh and Telangana are not far behind. The provisional NFHS-6 fact sheets for 2023\u201324 show steep rises in raised blood glucose and overweight since NFHS-5; measured hypertension, by contrast, has not risen evenly. District studies repeatedly find positive spatial autocorrelation, with hotspots in the south. Risk is shaped at more than one level: age, adiposity and household wealth matter for individuals, while urbanisation, the reach of the health system and state policy act higher up. The gap between rural and urban areas is closing, most visibly in Kerala. Most district work still depends on exploratory statistics or single-level regression, and very few studies handle spatial smoothing, time trends and the survey design in a single model. Conclusions: For district estimates up to 2030, the strongest option is a Bayesian hierarchical spatio-temporal model that takes the NFHS sampling design into account, draws on information from neighbouring districts and carries uncertainty through to the projections. How useful such estimates turn out to be will depend just as much on careful harmonisation across survey rounds, on handling changes in district boundaries and biomarker definitions, and on being open about how uncertain the forecasts are.",
   "venue": "Natural Resources for Human Health"
+ },
+ {
+  "title": "Bayesian Inverse Optimisation under Uncertainty Posterior Inference for Hidden Decision Objectives",
+  "date": "2026-10",
+  "url": "https://doi.org/10.53941/osci.2026.100008",
+  "category": "inference",
+  "subcategory": "theory",
+  "authors": [
+   "Janardan Behera"
+  ],
+  "abstract": "Inverse optimization seeks the hidden objective that explains observed decisions, yet existing methods typically recover a single objective and ignore uncertainty in the underlying preferences. We develop a Bayesian framework that represents the unknown objective by a posterior distribution, combining a boundedrationality choice model with prior information to quantify uncertainty directly. We establish geometric conditions for identifiability, prove posterior consistency, derive the optimal n\u22121/2, contraction rate, obtain a Bernstein\u2013von Mises approximation, and present a finite-sample concentration bound together with a robust fractional posterior for misspecified behavioural models. Posterior inference is performed using gradient-based Markov chain Monte Carlo and a Laplace approximation. Simulation studies demonstrate accurate recovery under noisy, misspecified, nonlinear, and high-dimensional settings, while a controlled clinical example illustrates uncertainty quantification in hidden decision preferences. The proposed framework extends inverse optimization from point estimation to statistically principled uncertainty quantification, providing a rigorous foundation for learning decision objectives from imperfect observations.",
+  "venue": "Operations and Supply Chain Innovation"
+ },
+ {
+  "title": "The 2.18 \u00d7 10\u207b\u2075 eV Neutrino Mass Benchmark from Random Causal Sets: Three-Generation Seesaw Texture, Resonant Leptogenesis, Bayesian Model Selection, and a Multi-Observatory Roadmap",
+  "date": "2026-10",
+  "url": "https://doi.org/10.5281/zenodo.23464375",
+  "category": "model-selection",
+  "subcategory": "theory",
+  "authors": [
+   "Ngoc Bao La"
+  ],
+  "abstract": "Anchoring the right-handed Majorana scale of the Type-I Seesaw mechanism to the flat-vacuum ultraviolet cutoff of the Random Causal Set (RCS) framework, M_R \u2243 \u039b_SVL = 1.20 \u00d7 10\u2077 GeV, and identifying the first-generation Dirac benchmark with the electron soliton mass m_D^(1) = m_e fixes a parameter-free lightest neutrino eigenstate m_\u03bd1 = m_e\u00b2 / \u039b_SVL = 2.176 \u00d7 10\u207b\u2075 eV (0.0218 meV). We present a comprehensive phenomenological, cosmological, and statistical analysis of this benchmark across three generations and five experimental frontiers. First, embedding m_\u03bd1 into the full 3 \u00d7 3 Casas\u2013Ibarra Type-I Seesaw texture with NuFIT 6.0 Normal Ordering (NO) oscillation parameters yields perturbative Dirac masses (m_D1, m_D2, m_D3) = (0.511, 10.19, 24.53) MeV, negligible one-loop renormalization group running below \u039b_SVL (\u03b4\u03b8_ij < 10\u207b\u2074 rad), and unobservably suppressed PMNS non-unitarity (\u03b7 ~ 2 \u00d7 10\u207b\u00b9\u2078) and charged-lepton flavor violation (BR(\u03bc \u2192 e\u03b3) ~ 10\u207b\u00b3\u2079). Second, confronting the Davidson\u2013Ibarra lower bound (M\u2081 \u2273 10\u2079 GeV) head-on, we quantify Pilaftsis\u2013Underwood resonant leptogenesis at M_R \u2243 1.20 \u00d7 10\u2077 GeV, showing that quasi-degenerate heavy states with \u0394M_R / M_R ~ 10\u207b\u00b9\u2070\u201310\u207b\u2079 reproduce the observed baryon asymmetry \u03b7_B \u2248 6.1 \u00d7 10\u207b\u00b9\u2070 while decaying by T ~ M_R (\u03c4_N \u2272 1.6 \u00d7 10\u207b\u00b9\u2079 s) to preserve N_eff = 3.044. Third, we integrate our 7-dimensional 4-chain Bayesian MCMC and marginal-likelihood analysis (exp6, R\u0302_max \u2264 1.0024) combining NuFIT 6.0, DESI DR2 (2025), KATRIN 2025, and KamLAND-Zen 800: RCS predicts \u03a3 m_\u03bd = 58.81 meV, m_\u03b2 = 8.84 meV, and a strictly non-zero Majorana band m_\u03b2\u03b2 \u2208 [1.48, 3.73] meV sitting > 100\u00d7 below the Normal Ordering cancellation funnel (m\u2081 \u2208 [2.35, 6.46] meV, P(m_\u03b2\u03b2 < 1 meV | RCS) = 0.000%). Current \u039bCDM data yield a decisive Bayes factor ln B(RCS/IO) = +6.58 (718:1), which softens transparently to +3.91 (50:1) under w\u2080w_aCDM dynamical dark energy (\u03a3 m_\u03bd < 163 meV) before rising to +19.85 with JUNO, CMB-S4, and LEGEND-1000. We translate m_\u03b2\u03b2 \u2208 [1.48, 3.73] meV into target half-lives T_{1/2}^{0\u03bd} ~ 10\u00b2\u2078\u201310\u00b3\u2070 yr across four nuclear matrix element families for \u2077\u2076Ge, \u00b9\u00b3\u2076Xe, and \u00b9\u00b3\u2070Te, confirm that CMB-S4 cannot distinguish m\u2081 = 2.18 \u00d7 10\u207b\u2075 eV from m\u2081 = 0 (B = 1.0000010), and specify five sharp 5\u03c3 falsification criteria.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
  },
  {
   "title": "\\texttt{BilbyFlow}: user-friendly neural posterior estimation for gravitational-wave astronomy",
@@ -30106,6 +30261,18 @@
   "venue": ""
  },
  {
+  "title": "evca: Expected Value of Causal Ambiguity (v0.4.0)",
+  "date": "2026-05",
+  "url": "https://doi.org/10.5281/zenodo.20418469",
+  "category": "priors",
+  "subcategory": "method",
+  "authors": [
+   "Cory Whitney"
+  ],
+  "abstract": "This release adds three analytical functions that complete the core framework, makes a conceptual correction to how the aggregation mechanism is described, and substantially improves documentation. It contains breaking changes to return value field names. compute_exclusion_costs() for each causal model, computes the welfare cost of excluding that model from deliberation entirely: what decision is made without it, and what does the excluded group receive under that decision versus their own best outcome. This is the package implementation of the exclusion analysis described in the companion paper. plot_exclusion_costs() grouped bar chart comparing each model's welfare when excluded versus its best possible welfare. compute_evca_dirichlet() runs EVCA across thousands of model weight vectors drawn from a Dirichlet distribution, turning EVCA from a point estimate into a distribution. Shows how sensitive the optimal decision is to uncertainty over model weights. plot_dirichlet_evca() histogram of EVCA draws with mean line; supports single or named-list multi-scenario comparison. plot_dirichlet_actions() stacked bar chart of how often each action is optimal across Dirichlet draws. normalize_utilities() standalone min-max normalization per model column. Required before calling compute_evca() or compute_exclusion_costs() when models use incommensurable welfare units. Documents the normalization step as an explicit political assumption (equal stakes to each model's welfare range), matching the framing in the companion paper. The following return field names in compute_evca() have been renamed for clarity: result$bma_expected_utility is now result$action_utilities result$optimal_decision_bma is now result$optimal_decision result$optimal_utility_bma is now result$optimal_utility The helper function bma_expected_utility() has been renamed to weighted_model_utility(). \"Bayesian Model Averaging (BMA)\" has been replaced throughout with \"prior-weighted model aggregation\". The aggregation used here is a weighted sum over model utilities using elicited prior credences not a posterior-updated BMA. The model_probs parameter is now documented explicitly as prior credences, not data-fit posteriors. This distinction is consequential: the weights are supplied by the analyst or elicited from stakeholders; they are not updated from data within this package. compute_evca() gains @section Scope: listing the five upstream steps the function assumes are already complete (model specification, parameter estimation, utility computation, credence elicitation, normalization), and noting a future extension to integrate with Stan and Bayesian network frameworks. compute_evca() gains @section Relationship to related methods: distinguishing EVCA from EVPI (parameter vs structural uncertainty) and from Strong & Oakley's EVMI (within-model discrepancy vs between-model ambiguity). DESCRIPTION rewritten to state scope accurately: the package operates at the utility layer. All five cited references verified against DOIs all correct. 181 tests, 0 failures (up from 100 in v0.1.1-alpha). New test files: test-exclusion.R (30 tests), test-dirichlet.R (27 tests), test-normalize.R (24 tests).",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
   "title": "\\boldsymbol{B_c} Meson Spectroscopy from Bayesian MCMC: Probing Confinement and State Mixing",
   "date": "2026-04",
   "url": "https://arxiv.org/abs/2604.04846",
@@ -37195,6 +37362,20 @@
   ],
   "abstract": "We introduce a novel distribution termed the half-Cauchy generalized Rayleigh distribution, characterized by three parameters, derived from the half-Cauchy family of distributions. Various statistical properties of this distribution are explored, encompassing explicit expressions for the survival function, median, hazard function, mode, moments, mean deviation, order statistics, cumulative hazard function, quantiles, and measures of dispersion based on quartiles and octiles. Parameter estimation for this model is conducted utilizing three widely employed techniques: maximum likelihood estimation (MLE), Cramer-Von-Mises (CVM), and least-square estimation (LSE) methods. To validate its applicability, we leverage two real datasets, subjecting the proposed model to a rigorous goodness-of-fit test. Results indicate a strong alignment between the proposed distribution and real-world data, showcasing its superior flexibility when compared to established models examined in the study. Additionally, we delve into a Bayesian analysis of the suggested model, employing the Hamiltonian Monte Carlo (HMC) algorithm with the No-U-Turn sampler (NUTS).",
   "venue": "Thailand Statistician Thailand"
+ },
+ {
+  "title": "chomper: A Comprehensive Hit or Miss Probabilistic Entity Resolution Model",
+  "date": "2026-03",
+  "url": "https://doi.org/10.32614/cran.package.chomper",
+  "category": "computation",
+  "subcategory": "method",
+  "authors": [
+   "Hyungjoon Kim",
+   "Andee Kaplan",
+   "Matthew D. Koslovsky"
+  ],
+  "abstract": "Provides Bayesian probabilistic methods for record linkage and entity resolution across multiple datasets using the Comprehensive Hit Or Miss Probabilistic Entity Resolution (CHOMPER) model. The package implements three main inference approaches: (1) Evolutionary Variational Inference for record Linkage (EVIL), (2) Coordinate Ascent Variational Inference (CAVI), and (3) Markov Chain Monte Carlo (MCMC) with split and merge process. The model supports both discrete and continuous fields, and it performs locally-varying hit mechanism for the attributes with multiple truths. It also provides tools for performance evaluation based on either approximated variational factors or posterior samples. The package is designed to support parallel computing with multi-threading support for EVIL to estimate the linkage structure faster.",
+  "venue": ""
  },
  {
   "title": "A closed form solution for Bayesian analysis of a simple linear mixed model",

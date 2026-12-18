@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-13  
-**Corpus:** 5,825 papers across 9 categories
+**Generated:** 2026-12-18  
+**Corpus:** 5,839 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Inference & Posterior Estimation | 1543 |
-| 2 | Computational Methods | 1420 |
+| 1 | Inference & Posterior Estimation | 1545 |
+| 2 | Computational Methods | 1423 |
 | 3 | Bayesian Deep Learning | 1040 |
-| 4 | Model Selection & Averaging | 488 |
-| 5 | Hierarchical & Multilevel Models | 487 |
+| 4 | Model Selection & Averaging | 490 |
+| 5 | Hierarchical & Multilevel Models | 490 |
 | 6 | Applications | 452 |
-| 7 | Bayesian Nonparametrics | 348 |
-| 8 | Prior Specification & Elicitation | 37 |
+| 7 | Bayesian Nonparametrics | 350 |
+| 8 | Prior Specification & Elicitation | 39 |
 
 **Time span:** 1972–2026 (median year 2009)
-**Dominant aspects:** Method (4210), Theory (1166), Development (324)
+**Dominant aspects:** Method (4220), Theory (1169), Development (324)
 
 ---
 
@@ -29,13 +29,13 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Priors | 37 | 22 | 7 | +214% | 60% | 1.8 |
-| Computation | 1420 | 862 | 313 | +175% | 61% | 71.8 |
-| Hierarchical | 487 | 303 | 111 | +173% | 62% | 25.2 |
+| Priors | 39 | 24 | 7 | +243% | 62% | 2.0 |
+| Hierarchical | 490 | 306 | 111 | +176% | 62% | 25.5 |
+| Computation | 1423 | 865 | 313 | +176% | 61% | 72.1 |
 | Applications | 452 | 283 | 106 | +167% | 63% | 23.6 |
-| Model Selection | 488 | 285 | 111 | +157% | 58% | 23.8 |
-| Nonparametric | 348 | 194 | 82 | +137% | 56% | 16.2 |
-| Inference | 1543 | 810 | 368 | +120% | 52% | 67.5 |
+| Model Selection | 490 | 287 | 111 | +159% | 59% | 23.9 |
+| Nonparametric | 350 | 196 | 82 | +139% | 56% | 16.3 |
+| Inference | 1545 | 812 | 368 | +121% | 53% | 67.7 |
 | Deep Bayesian | 1040 | 471 | 290 | +62% | 45% | 39.2 |
 | Survey | 10 | 0 | 0 | — | 0% | 0.0 |
 
@@ -61,7 +61,7 @@
 
 ### Inference & Posterior Estimation (`inference`)
 
-**Corpus size:** 1543 papers
+**Corpus size:** 1545 papers
 
 **Recent papers:**
 
@@ -73,7 +73,7 @@
 
 ### Computational Methods (`computation`)
 
-**Corpus size:** 1420 papers
+**Corpus size:** 1423 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Model Selection & Averaging (`model-selection`)
 
-**Corpus size:** 488 papers
+**Corpus size:** 490 papers
 
 **Recent papers:**
 
@@ -109,7 +109,7 @@
 
 ### Hierarchical & Multilevel Models (`hierarchical`)
 
-**Corpus size:** 487 papers
+**Corpus size:** 490 papers
 
 **Recent papers:**
 
@@ -133,25 +133,25 @@
 
 ### Bayesian Nonparametrics (`nonparametric`)
 
-**Corpus size:** 348 papers
+**Corpus size:** 350 papers
 
 **Recent papers:**
 
 - [2026-12] Convergence Rates of GP-UCB with Estimated Covariance Parameters — https://arxiv.org/abs/2612.01049
-- [2026-11] Species sampling priors through exact augmentation — https://arxiv.org/abs/2611.13323
-- [2026-11] Bayesian Wombling for Tracking Invasive Species — https://arxiv.org/abs/2611.10871
+- [2026-12] Bayesian Nonparametric Methods — https://doi.org/10.1201/9781003775331-10
+- [2026-12] Bayesian Macroeconometrics: Methods and Applications — https://doi.org/10.1201/9781003775331
 
 ---
 
 ### Prior Specification & Elicitation (`priors`)
 
-**Corpus size:** 37 papers
+**Corpus size:** 39 papers
 
 **Recent papers:**
 
+- [2026-12] Normal Linear Regression — https://doi.org/10.1201/9781003775331-3
 - [2026-11] HapBO: Harnessed α-π Bayesian Optimization via Expert Natural Language Priors — https://arxiv.org/abs/2611.25100
 - [2026-11] PREDICTION OF MAXIMUM STREAMFLOWS OF THE FUNIL RESERVOIR (MG) VIA A BAYESIAN APPROACH — https://doi.org/10.66104/5yj0r293
-- [2026-08] Methods for eliciting prior distributions in Bayesian analysis: A systematic review — https://doi.org/10.17605/osf.io/7zgtu
 
 ---
 
