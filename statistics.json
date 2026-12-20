@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5845,
+    "total_papers": 5844,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -19,7 +19,7 @@
     "computation": 1425,
     "deep-bayesian": 1042,
     "hierarchical": 491,
-    "inference": 1545,
+    "inference": 1544,
     "model-selection": 491,
     "nonparametric": 350,
     "priors": 39,
@@ -33,7 +33,7 @@
     "method": 4224,
     "survey": 19,
     "systems": 32,
-    "theory": 1171
+    "theory": 1170
   },
   "by_year": {
     "1972": 1,
@@ -58,13 +58,13 @@
     "2023": 290,
     "2024": 964,
     "2025": 1466,
-    "2026": 3103
+    "2026": 3102
   },
   "by_cell": {
     "inference/method": 974,
     "computation/method": 966,
     "deep-bayesian/method": 805,
-    "inference/theory": 537,
+    "inference/theory": 536,
     "hierarchical/method": 394,
     "model-selection/method": 373,
     "applications/method": 365,
@@ -121,15 +121,15 @@
     },
     {
       "keyword": "prior",
-      "papers": 972
+      "papers": 971
     },
     {
       "keyword": "posterior",
-      "papers": 1321
+      "papers": 1320
     },
     {
       "keyword": "uncertainty quantification",
-      "papers": 388
+      "papers": 387
     },
     {
       "keyword": "model selection",
@@ -222,13 +222,13 @@
     {
       "id": "inference",
       "name": "Inference",
-      "total": 1545,
-      "recent": 812,
+      "total": 1544,
+      "recent": 811,
       "prior": 368,
-      "growth_pct": 120.7,
-      "recent_share": 0.526,
-      "papers_per_month": 67.7,
-      "score": 173.3
+      "growth_pct": 120.4,
+      "recent_share": 0.525,
+      "papers_per_month": 67.6,
+      "score": 172.9
     },
     {
       "id": "deep-bayesian",
@@ -285,7 +285,7 @@
       "2023": 82,
       "2024": 304,
       "2025": 382,
-      "2026": 777
+      "2026": 776
     },
     "model-selection": {
       "1987": 1,
@@ -344,24 +344,24 @@
     },
     {
       "keyword": "prior",
-      "recent": 972,
-      "total": 1669,
+      "recent": 971,
+      "total": 1668,
       "burst_score": 1.05,
-      "recent_share": 0.2991
+      "recent_share": 0.2989
     },
     {
       "keyword": "posterior",
-      "recent": 1321,
-      "total": 2332,
+      "recent": 1320,
+      "total": 2331,
       "burst_score": 1.02,
-      "recent_share": 0.4065
+      "recent_share": 0.4063
     },
     {
       "keyword": "uncertainty quantification",
-      "recent": 388,
-      "total": 708,
-      "burst_score": 0.99,
-      "recent_share": 0.1194
+      "recent": 387,
+      "total": 707,
+      "burst_score": 0.98,
+      "recent_share": 0.1191
     },
     {
       "keyword": "model selection",
@@ -408,7 +408,7 @@
   ],
   "source_breakdown": {
     "arxiv": 3599,
-    "doi": 2082,
+    "doi": 2081,
     "other": 164
   },
   "venues": [
