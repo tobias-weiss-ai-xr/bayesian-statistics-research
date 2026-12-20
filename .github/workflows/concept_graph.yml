@@ -47,5 +47,5 @@ jobs:
             echo "No tracked artifact changes to commit"
           else
             git commit -m "chore: refresh concept graph"
-            git push
+            git pull --rebase && git push
           fi
