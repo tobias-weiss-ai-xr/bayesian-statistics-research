@@ -87167,6 +87167,98 @@
       ],
       "abstract": "Bayesian methods are now central to empirical macroeconomics, with routine use in academic research and at central banks for forecasting and policy analysis. As the models applied in practice have become increasingly high-dimensional and computationally intensive, a working understanding of the estimation algorithms—not only the models themselves—has become essential. While many existing texts treat Bayesian econometrics broadly, Bayesian Macroeconometrics focuses specifically on the models and methods used in modern Bayesian macroeconomic analysis, for readers who want both to understand these methods and to implement them. Bringing together modeling, posterior derivations, algorithmic design, and computation, the book derives each method step by step and integrates MATLAB® code directly into the text. It pays particular attention to how posterior samplers are constructed in high-dimensional settings, where implementation choices can determine whether a method is practical for empirical work. A single idea ties the material together: linear regression as a recurring building block, with state space models and vector autoregressions treated as collections of linear regressions linked by latent states or dynamic dependence. From this foundation, the book moves to the models at the center of modern practice, including stochastic volatility, dynamic factor models, vector autoregressions, time-varying parameter VARs, and large VARs, alongside global-local shrinkage priors and Bayesian nonparametrics. Each chapter is anchored by worked examples using real macroeconomic data, closes with exercises, and is supported by a companion website providing datasets and code in MATLAB, Python, and R. The book is suitable as a primary text for graduate courses in Bayesian macroeconometrics and Bayesian time-series analysis, and as a reference for researchers and central-bank practitioners. Key Features: Comprehensive coverage of Bayesian macroeconometric models — from basic Bayesian regressions and mixture models to linear Gaussian state space models, stochastic volatility models, and vector autoregressions. Emphasis on practical implementation — each model is illustrated with empirical applications using macroeconomic data and supported by reproducible code in MATLAB, Python, and R. Discussion of modern computation techniques — covering a range of advanced Markov chain Monte Carlo methods, including Hamiltonian Monte Carlo. Accessible style — technical results are derived in a step-by-step manner and are complemented by intuitive explanations and worked examples. Coverage of cutting-edge models and methods — including Dirichlet process mixtures, Gaussian process regressions, large VARs, and global-local priors.",
       "venue": "Chapman & Hall/CRC eBooks"
+    },
+    {
+      "title": "Bayesian Inverse Optimisation under Uncertainty Posterior Inference for Hidden Decision Objectives",
+      "date": "2026-10",
+      "url": "https://doi.org/10.53941/osci.2026.100008",
+      "category": "inference",
+      "subcategory": "theory",
+      "authors": [
+        "Janardan Behera"
+      ],
+      "abstract": "Inverse optimization seeks the hidden objective that explains observed decisions, yet existing methods typically recover a single objective and ignore uncertainty in the underlying preferences. We develop a Bayesian framework that represents the unknown objective by a posterior distribution, combining a boundedrationality choice model with prior information to quantify uncertainty directly. We establish geometric conditions for identifiability, prove posterior consistency, derive the optimal n−1/2, contraction rate, obtain a Bernstein–von Mises approximation, and present a finite-sample concentration bound together with a robust fractional posterior for misspecified behavioural models. Posterior inference is performed using gradient-based Markov chain Monte Carlo and a Laplace approximation. Simulation studies demonstrate accurate recovery under noisy, misspecified, nonlinear, and high-dimensional settings, while a controlled clinical example illustrates uncertainty quantification in hidden decision preferences. The proposed framework extends inverse optimization from point estimation to statistically principled uncertainty quantification, providing a rigorous foundation for learning decision objectives from imperfect observations.",
+      "venue": "Operations and Supply Chain Innovation"
+    },
+    {
+      "title": "Amortized Bayesian Inference for Nonlinear Thermal Inverse Problems Using Variational Autoencoders",
+      "date": "2026-07",
+      "url": "https://doi.org/10.1109/iecs69817.2026.11824202",
+      "category": "computation",
+      "subcategory": "theory",
+      "authors": [
+        "Manas Singha",
+        "Bikramjit Saha",
+        "Shahid Raza"
+      ],
+      "abstract": "Bayesian inverse problems provide a rigorous framework for parameter estimaton and uncertainty quantification in nonlinear thermal systems. However, traditional sampling-based techniques such as Markov Chain Monte Carlo (MCMC) are computationally expensive and often impractical for large-scale or real-time engineering applications. In this paper, we propose a fast Bayesian inversion framework for a nonlinear one-dimensional steady-state heat conduction model with convective boundary conditions using amortized variational inference. To achieve near-perfect predictive accuracy (R2≈ 0.99996), a neural surrogate model is first trained to approximate the nonlinear forward thermal mapping from unknown parameters to temperature measurements. Subsequently, a variational autoencoder (VAE) is employed to train an encoder network that learns an amortized Gaussian approximation of the posterior distribution over thermal parameters. The proposed framework produces posterior variance estimates that closely match MCMC results while achieving strong inverse parameter recovery performance (R2≈ 0.91). Comparative experiments demonstrate that the proposed approach significantly reduces computational cost relative to MCMC without sacrificing posterior mean estimation accuracy. Runtime analysis shows that inference time decreases from approximately 4.91 × 10−1s for MCMC to 1.55 × 10−2s for VAE-based inference, enabling near real-time parameter estimation. In addition, posterior comparisons indicate close agreement between variational and sampling-based Bayesian estimates. Coverage analysis reveals mild underestimation of uncertainty due to the mean-field Gaussian approximation used in the variational posterior. Overall, the results demonstrate that amortized deep generative models provide an accurate, scalable, and uncertainty-aware solution for thermal parameter estimation. The proposed framework offers a practical pathway toward real-time Bayesian inversion and uncertainty quantification in engineering systems.",
+      "venue": ""
+    },
+    {
+      "title": "Bayesiläinen variaatiopäättely koneoppimisessa",
+      "date": "2026-12",
+      "url": "https://aaltodoc.aalto.fi/handle/123456789/150845",
+      "category": "computation",
+      "subcategory": "theory",
+      "authors": [
+        "Vasilina Toporova"
+      ],
+      "abstract": "This thesis is a literature review that critically examines Bayesian variational inference, its key methods, their advantages and limitations, and their applications in machine learning. The methods selected for this work are Coordinate Ascent variational inference, Stochastic variational inference, and Black-Box variational inference. Additionally, the thesis discusses the Mean-Field variational family, which is based on the assumption that latent variables are independent within the variational distribution. The thesis also explores how variational inference is employed in machine learning, particularly in Bayesian neural networks and Variational Autoencoders. The work demonstrates that variational inference offers a computationally efficient way to approximate the posterior distribution, especially when compared to sampling- based methods such as Markov Chain Monte Carlo. Variational inference enables uncertainty estimation in Bayesian neural networks and supports generative capabilities in Variational Autoencoders. However, variational inference has several limitations. For instance, Coordinate Ascent variational inference is often computationally difficult to scale, which may make it unsuitable for large datasets. A limitation of the mean-field family is the assumption that the variables are independent of one another, which can lead to an inaccurate posterior approximation. In Variational Autoencoders, the Evidence Lower Bound is used to optimize both the encoder and the decoder simultaneously, which may result in optimization challenges and trade-offs. Another limitation is the potential for posterior collapse, which means that the approximated posterior distribution becomes too close to the prior distribution.",
+      "venue": "Aaltodoc (Aalto University)"
+    },
+    {
+      "title": "Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows",
+      "date": "2026-12",
+      "url": "https://arxiv.org/abs/2612.27124",
+      "category": "model-selection",
+      "subcategory": "method",
+      "authors": [
+        "Joseph David Quinn-Vitabile",
+        "Caleb Ogle",
+        "Jolien Creighton"
+      ],
+      "abstract": "The neutron star equation of state (EoS) can be probed through observations of binary neutron star coalescences in gravitational waves (GWs), as well as through electromagnetic (EM) observations of pulsars. The tool GWXtreme was developed to perform Bayesian model selection and hierarchical inference from independent GW observations, and has since been expanded to perform multi-messenger inference from GW and EM observations. However, the kernel density estimation (KDE) likelihood approximation method it uses is a computational bottleneck, as each likelihood evaluation scales with the number of posterior samples per event. This bottleneck poses a significant challenge for future EoS inference to remain inexpensive over a large number of events. To address this challenge, we develop an updated GWXtreme algorithm in which the likelihood approximation is done via normalizing flows (NFs) rather than a KDE. We demonstrate that the NF-based GWXtreme recovers identical constraints on the NS EoS to the KDE-based algorithm under a spectral decomposition parameterization, but does so in a fraction of the runtime. We also show that both methods produce similar Bayes factors for various tabulated EoS, with the NF-based algorithm again reducing the computation time significantly. We project that the relative decrease in runtime for such tasks will only improve with an increasing number of events, positioning our NF-based GWXtreme algorithm as a promising tool for future large-scale analysis.",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Short Birth Intervals and their Determinants in Ethiopia: A Bayesian Hierarchical Modelling Perspective",
+      "date": "2026-01",
+      "url": "https://doi.org/10.26911/thejmch.2026.11.06.06",
+      "category": "hierarchical",
+      "subcategory": "method",
+      "authors": [
+        "Tayu Nigusie Abebe"
+      ],
+      "abstract": "Background: Short birth intervals remain a major public health concern in Ethiopia, contributing to adverse maternal and child health outcomes. Understanding both individual and community-level determinants is critical to inform interventions that optimize birth spacing. This study aimed to identify the individual and community-level factors associated with short birth intervals among women of reproductive age in Ethiopia using a Hierarchical modelling approach. Subjects and Method: Data from the 2019 Ethiopian Mini Demographic and Health Survey (EMDHS) were analyzed, including 3,802 women aged 15–49 years. Short birth interval was defined as less than 24 months between consecutive births. Logistic regression models were fitted to examine associations between individual-level and community-level factors with short birth intervals. Results: Short birth intervals were significantly associated with male-headed households (AOR = 1.40, 95% CI: 1.05–1.88), lower maternal education, older maternal age, and shorter breastfeeding duration. Use of traditional contraceptives reduced the odds of short birth intervals (AOR = 0.31, 95% CI: 0.12–0.78). Women in agrarian regions had lower odds compared to pastoralist regions (AOR = 0.40, 95% CI: 0.18–0.93). The full multilevel model explained 52.5% of the cluster-level variation (MOR = 1.55, ICC = 6.5%). Conclusion: Short birth intervals in Ethiopia are influenced by both individual behaviors and community contexts. Policies promoting female education, optimal breastfeeding, and accessible family planning, particularly in high-risk regions, are essential to improve maternal and child health outcomes.",
+      "venue": "Journal of Maternal and Child Health"
+    },
+    {
+      "title": "Bayesian and Deep Learning-Based Uncertainty Quantification in THz-TDS for Human Tissue Characterization",
+      "date": "2026-09",
+      "url": "https://dl.acm.org/doi/10.1145/3818305.3830268",
+      "category": "deep-bayesian",
+      "subcategory": "method",
+      "authors": [
+        "Marco Hernandez",
+        "Matti Hämäläinen",
+        "Silvia Mura"
+      ],
+      "abstract": "This work introduces a deep neural network (DNN)–based framework for uncertainty quantification and parameter estimation in TeraHertz Time-Domain Spectroscopy (THz-TDS) to improve human tissue characterization. The approach integrates Bayesian principles with deep learning to provide a scalable and computationally efficient alternative to conventional methods. Unlike Jacobian-based techniques, which assume uncorrelated noise and underestimate high-frequency uncertainty, the framework captures correlated, frequency-dependent, and non-Gaussian noise typical of experimental THz-TDS data. The method is applied to TeraPulse 4000-based data system, a widely used spectrometer for material and biomedical analysis. By learning realistic uncertainty structures from physically constrained data, the DNN-based framework complements rather than replaces physical modeling. This enables accurate, frequency-resolved estimation of tissue parameters and their uncertainties, while maintaining tractable complexity compared to fully Bayesian approaches. Results show that deep-learning-based uncertainty quantification provides a practical and robust solution for THz-TDS analysis under realistic conditions.",
+      "venue": "ACM International Conference on Nanoscale Computing and Communication (NANOCOM)"
+    },
+    {
+      "title": "Uncertainty-Aware Gearbox Fault Diagnosis via Multistable Stochastic Resonance and Gated Bayesian Neural Networks",
+      "date": "2026-10",
+      "url": "https://doi.org/10.1109/admit71905.2026.11833182",
+      "category": "deep-bayesian",
+      "subcategory": "method",
+      "authors": [
+        "Libai Ha",
+        "Ruijun Meng",
+        "Haijie Zhang"
+      ],
+      "abstract": "Gearboxes are critical components in power transmission systems, yet their fault signals are frequently submerged in strong background noise, making reliable diagnosis a significant challenge. While deep learning has advanced the field, most existing models are deterministic, lacking the ability to quantify predictive uncertainty or enhance weak features adaptively. This paper proposes a novel uncertainty-aware framework, termed MSSR-BNN, which integrates a multistable stochastic resonance (MSSR) mechanism with a Bayesian neural network (BNN) and a gated fusion strategy. Unlike traditional filtering that suppresses noise, the MSSR module utilizes an adaptive multi-well potential function to exploit noise for signal amplification. The enhanced signals are processed through BNN experts using Monte Carlo dropout to approximate Bayesian inference, providing both fault classifications and credible intervals for reliability assessment. To ensure robustness across diverse operating conditions, a gating network dynamically assigns weights to multiple subnetworks. Experimental validation on the MCC5 public dataset and real-world industrial data demonstrates that the proposed method significantly outperforms baseline models such as CNNs, Transformers, and ResNets, particularly under strong addednoise conditions. The results confirm that MSSR-BNN not only achieves superior diagnostic accuracy but also provides well-calibrated uncertainty estimates, offering a trustworthy decisionmaking tool for mechanical health monitoring.",
+      "venue": "International Conference on Algorithms, Data Mining, and Information Technology (ADMIT)"
     }
   ]
 }

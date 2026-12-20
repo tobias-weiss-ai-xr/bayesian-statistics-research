@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5838,
+    "total_papers": 5845,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -16,11 +16,11 @@
   },
   "by_category": {
     "applications": 452,
-    "computation": 1423,
-    "deep-bayesian": 1040,
-    "hierarchical": 490,
-    "inference": 1544,
-    "model-selection": 490,
+    "computation": 1425,
+    "deep-bayesian": 1042,
+    "hierarchical": 491,
+    "inference": 1545,
+    "model-selection": 491,
     "nonparametric": 350,
     "priors": 39,
     "survey": 10
@@ -30,10 +30,10 @@
     "development": 324,
     "evaluation": 24,
     "experiment": 4,
-    "method": 4220,
+    "method": 4224,
     "survey": 19,
     "systems": 32,
-    "theory": 1168
+    "theory": 1171
   },
   "by_year": {
     "1972": 1,
@@ -58,20 +58,20 @@
     "2023": 290,
     "2024": 964,
     "2025": 1466,
-    "2026": 3096
+    "2026": 3103
   },
   "by_cell": {
     "inference/method": 974,
     "computation/method": 966,
-    "deep-bayesian/method": 803,
-    "inference/theory": 536,
-    "hierarchical/method": 393,
-    "model-selection/method": 372,
+    "deep-bayesian/method": 805,
+    "inference/theory": 537,
+    "hierarchical/method": 394,
+    "model-selection/method": 373,
     "applications/method": 365,
     "nonparametric/method": 323,
     "computation/development": 302,
     "deep-bayesian/theory": 205,
-    "computation/theory": 142,
+    "computation/theory": 144,
     "model-selection/theory": 97,
     "applications/theory": 81,
     "hierarchical/theory": 68,
@@ -113,39 +113,39 @@
   "emerging_themes_12m": [
     {
       "keyword": "evidence lower bound",
-      "papers": 26
+      "papers": 27
     },
     {
       "keyword": "posterior approximation",
-      "papers": 50
+      "papers": 51
     },
     {
       "keyword": "prior",
-      "papers": 970
+      "papers": 972
     },
     {
       "keyword": "posterior",
-      "papers": 1317
+      "papers": 1321
     },
     {
       "keyword": "uncertainty quantification",
-      "papers": 385
+      "papers": 388
     },
     {
       "keyword": "model selection",
-      "papers": 137
+      "papers": 138
     },
     {
       "keyword": "hierarchical model",
-      "papers": 92
+      "papers": 93
     },
     {
       "keyword": "normalizing flow",
-      "papers": 42
+      "papers": 43
     },
     {
       "keyword": "variational inference",
-      "papers": 232
+      "papers": 234
     },
     {
       "keyword": "conjugate prior",
@@ -167,24 +167,24 @@
     {
       "id": "hierarchical",
       "name": "Hierarchical",
-      "total": 490,
-      "recent": 306,
+      "total": 491,
+      "recent": 307,
       "prior": 111,
-      "growth_pct": 175.7,
-      "recent_share": 0.624,
-      "papers_per_month": 25.5,
-      "score": 238.1
+      "growth_pct": 176.6,
+      "recent_share": 0.625,
+      "papers_per_month": 25.6,
+      "score": 239.1
     },
     {
       "id": "computation",
       "name": "Computation",
-      "total": 1423,
-      "recent": 865,
+      "total": 1425,
+      "recent": 867,
       "prior": 313,
-      "growth_pct": 176.4,
+      "growth_pct": 177.0,
       "recent_share": 0.608,
-      "papers_per_month": 72.1,
-      "score": 237.2
+      "papers_per_month": 72.2,
+      "score": 237.8
     },
     {
       "id": "applications",
@@ -200,13 +200,13 @@
     {
       "id": "model-selection",
       "name": "Model Selection",
-      "total": 490,
-      "recent": 287,
+      "total": 491,
+      "recent": 288,
       "prior": 111,
-      "growth_pct": 158.6,
-      "recent_share": 0.586,
-      "papers_per_month": 23.9,
-      "score": 217.2
+      "growth_pct": 159.5,
+      "recent_share": 0.587,
+      "papers_per_month": 24.0,
+      "score": 218.2
     },
     {
       "id": "nonparametric",
@@ -222,24 +222,24 @@
     {
       "id": "inference",
       "name": "Inference",
-      "total": 1544,
-      "recent": 811,
+      "total": 1545,
+      "recent": 812,
       "prior": 368,
-      "growth_pct": 120.4,
-      "recent_share": 0.525,
-      "papers_per_month": 67.6,
-      "score": 172.9
+      "growth_pct": 120.7,
+      "recent_share": 0.526,
+      "papers_per_month": 67.7,
+      "score": 173.3
     },
     {
       "id": "deep-bayesian",
       "name": "Deep Bayesian",
-      "total": 1040,
-      "recent": 471,
+      "total": 1042,
+      "recent": 473,
       "prior": 290,
-      "growth_pct": 62.4,
-      "recent_share": 0.453,
-      "papers_per_month": 39.2,
-      "score": 107.7
+      "growth_pct": 63.1,
+      "recent_share": 0.454,
+      "papers_per_month": 39.4,
+      "score": 108.5
     },
     {
       "id": "survey",
@@ -264,13 +264,13 @@
       "2023": 67,
       "2024": 193,
       "2025": 330,
-      "2026": 833
+      "2026": 835
     },
     "deep-bayesian": {
       "2023": 69,
       "2024": 228,
       "2025": 302,
-      "2026": 441
+      "2026": 443
     },
     "hierarchical": {
       "2006": 1,
@@ -279,13 +279,13 @@
       "2023": 17,
       "2024": 55,
       "2025": 124,
-      "2026": 290
+      "2026": 291
     },
     "inference": {
       "2023": 82,
       "2024": 304,
       "2025": 382,
-      "2026": 776
+      "2026": 777
     },
     "model-selection": {
       "1987": 1,
@@ -301,7 +301,7 @@
       "2023": 19,
       "2024": 66,
       "2025": 122,
-      "2026": 273
+      "2026": 274
     },
     "nonparametric": {
       "2023": 19,
@@ -330,72 +330,72 @@
   "keyword_bursts": [
     {
       "keyword": "evidence lower bound",
-      "recent": 26,
-      "total": 41,
-      "burst_score": 1.14,
-      "recent_share": 0.008
+      "recent": 27,
+      "total": 42,
+      "burst_score": 1.16,
+      "recent_share": 0.0083
     },
     {
       "keyword": "posterior approximation",
-      "recent": 50,
-      "total": 85,
-      "burst_score": 1.06,
-      "recent_share": 0.0154
+      "recent": 51,
+      "total": 86,
+      "burst_score": 1.07,
+      "recent_share": 0.0157
     },
     {
       "keyword": "prior",
-      "recent": 970,
-      "total": 1667,
+      "recent": 972,
+      "total": 1669,
       "burst_score": 1.05,
       "recent_share": 0.2991
     },
     {
       "keyword": "posterior",
-      "recent": 1317,
-      "total": 2328,
+      "recent": 1321,
+      "total": 2332,
       "burst_score": 1.02,
-      "recent_share": 0.4061
+      "recent_share": 0.4065
     },
     {
       "keyword": "uncertainty quantification",
-      "recent": 385,
-      "total": 705,
-      "burst_score": 0.98,
-      "recent_share": 0.1187
+      "recent": 388,
+      "total": 708,
+      "burst_score": 0.99,
+      "recent_share": 0.1194
     },
     {
       "keyword": "model selection",
-      "recent": 137,
-      "total": 254,
+      "recent": 138,
+      "total": 255,
       "burst_score": 0.97,
-      "recent_share": 0.0422
+      "recent_share": 0.0425
     },
     {
       "keyword": "hierarchical model",
-      "recent": 92,
-      "total": 171,
+      "recent": 93,
+      "total": 172,
       "burst_score": 0.97,
-      "recent_share": 0.0284
+      "recent_share": 0.0286
     },
     {
       "keyword": "normalizing flow",
-      "recent": 42,
-      "total": 91,
-      "burst_score": 0.83,
-      "recent_share": 0.013
+      "recent": 43,
+      "total": 92,
+      "burst_score": 0.84,
+      "recent_share": 0.0132
     },
     {
       "keyword": "variational inference",
-      "recent": 232,
-      "total": 522,
+      "recent": 234,
+      "total": 524,
       "burst_score": 0.8,
-      "recent_share": 0.0715
+      "recent_share": 0.072
     },
     {
       "keyword": "conjugate prior",
       "recent": 12,
       "total": 32,
-      "burst_score": 0.68,
+      "burst_score": 0.67,
       "recent_share": 0.0037
     },
     {
@@ -407,9 +407,9 @@
     }
   ],
   "source_breakdown": {
-    "arxiv": 3598,
-    "doi": 2078,
-    "other": 162
+    "arxiv": 3599,
+    "doi": 2082,
+    "other": 164
   },
   "venues": [
     {
@@ -457,11 +457,11 @@
       "papers": 17
     },
     {
-      "name": "Open MIND",
-      "papers": 16
+      "name": "arXiv",
+      "papers": 17
     },
     {
-      "name": "arXiv",
+      "name": "Open MIND",
       "papers": 16
     },
     {

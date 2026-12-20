@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-18  
-**Corpus:** 5,838 papers across 9 categories
+**Generated:** 2026-12-20  
+**Corpus:** 5,845 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Inference & Posterior Estimation | 1544 |
-| 2 | Computational Methods | 1423 |
-| 3 | Bayesian Deep Learning | 1040 |
-| 4 | Model Selection & Averaging | 490 |
-| 5 | Hierarchical & Multilevel Models | 490 |
+| 1 | Inference & Posterior Estimation | 1545 |
+| 2 | Computational Methods | 1425 |
+| 3 | Bayesian Deep Learning | 1042 |
+| 4 | Model Selection & Averaging | 491 |
+| 5 | Hierarchical & Multilevel Models | 491 |
 | 6 | Applications | 452 |
 | 7 | Bayesian Nonparametrics | 350 |
 | 8 | Prior Specification & Elicitation | 39 |
 
 **Time span:** 1972–2026 (median year 2009)
-**Dominant aspects:** Method (4220), Theory (1168), Development (324)
+**Dominant aspects:** Method (4224), Theory (1171), Development (324)
 
 ---
 
@@ -30,13 +30,13 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Priors | 39 | 24 | 7 | +243% | 62% | 2.0 |
-| Hierarchical | 490 | 306 | 111 | +176% | 62% | 25.5 |
-| Computation | 1423 | 865 | 313 | +176% | 61% | 72.1 |
+| Hierarchical | 491 | 307 | 111 | +177% | 62% | 25.6 |
+| Computation | 1425 | 867 | 313 | +177% | 61% | 72.2 |
 | Applications | 452 | 283 | 106 | +167% | 63% | 23.6 |
-| Model Selection | 490 | 287 | 111 | +159% | 59% | 23.9 |
+| Model Selection | 491 | 288 | 111 | +160% | 59% | 24.0 |
 | Nonparametric | 350 | 196 | 82 | +139% | 56% | 16.3 |
-| Inference | 1544 | 811 | 368 | +120% | 52% | 67.6 |
-| Deep Bayesian | 1040 | 471 | 290 | +62% | 45% | 39.2 |
+| Inference | 1545 | 812 | 368 | +121% | 53% | 67.7 |
+| Deep Bayesian | 1042 | 473 | 290 | +63% | 45% | 39.4 |
 | Survey | 10 | 0 | 0 | — | 0% | 0.0 |
 
 ---
@@ -61,7 +61,7 @@
 
 ### Inference & Posterior Estimation (`inference`)
 
-**Corpus size:** 1544 papers
+**Corpus size:** 1545 papers
 
 **Recent papers:**
 
@@ -73,7 +73,7 @@
 
 ### Computational Methods (`computation`)
 
-**Corpus size:** 1423 papers
+**Corpus size:** 1425 papers
 
 **Recent papers:**
 
@@ -85,7 +85,7 @@
 
 ### Bayesian Deep Learning (`deep-bayesian`)
 
-**Corpus size:** 1040 papers
+**Corpus size:** 1042 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Model Selection & Averaging (`model-selection`)
 
-**Corpus size:** 490 papers
+**Corpus size:** 491 papers
 
 **Recent papers:**
 
@@ -109,7 +109,7 @@
 
 ### Hierarchical & Multilevel Models (`hierarchical`)
 
-**Corpus size:** 490 papers
+**Corpus size:** 491 papers
 
 **Recent papers:**
 

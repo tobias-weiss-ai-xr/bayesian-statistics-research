@@ -1354,6 +1354,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Variational Bayesian Inference** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_12)]
 - [2026] **Dynamic Sparse Bayesian Inference** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_15)]
 - [2026] **Bayesian Inference Based on Stochastic Optimization and Deep Learning** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_17)]
+- [2026] **Bayesian Inverse Optimisation under Uncertainty Posterior Inference for Hidden Decision Objectives** *Operations and Supply Chain Innovation* [[paper](https://doi.org/10.53941/osci.2026.100008)]
 - [2026] **A Unifying Perspective on Probabilities as Model Predictions** [[paper](https://arxiv.org/abs/2609.09855)]
 - [2026] **Almost-Uniform Bayesian Convergence to the Truth Is Not Characterized by Countable Additivity on Conditional Hitting Times** [[paper](https://arxiv.org/abs/2609.20683)]
 - [2026] **Asymptotics and finite sample bounds for prediction and smoothing in Wright-Fisher hidden Markov models** [[paper](https://arxiv.org/abs/2609.22444)]
@@ -2924,6 +2925,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Joint Bayesian Network-informed Functional Inference for Highly Correlated Functional Variables** *arXiv* [[paper](https://arxiv.org/abs/2612.04676)]
 - [2026] **Lipschitz stability for Bayesian inference in porous medium tissue growth models** *IMA Journal of Numerical Analysis* [[paper](https://arxiv.org/abs/2506.04769)]
 - [2026] **Latent Ring Inference Across Small-World Network Models** *arXiv* [[paper](https://arxiv.org/abs/2612.22517)]
+- [2026] **Bayesiläinen variaatiopäättely koneoppimisessa** *Aaltodoc (Aalto University)* [[paper](https://aaltodoc.aalto.fi/handle/123456789/150845)]
 - [2026] **Stochastic Variational Inference for Electrical Resistivity Tomography and Time-Domain Induced Polarization with Adjoint-State Gradients** [[paper](https://doi.org/10.22541/essoar.15011381/v1)]
 - [2026] **Mechanistic Modeling of Porphyridium sp. Growth under Photoperiod Variation Using a Droop–Steele Dynamical System** *Journal of Mathematical and Fundamental Sciences* [[paper](https://doi.org/10.5614/j.math.fund.sci.2026.58.1.4)]
 - [2026] **Bayesian variable selection via collapsed importance-weighted variational inference over discrete model spaces** *arXiv* [[paper](https://arxiv.org/abs/2611.20683)]
@@ -2939,6 +2941,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Greedy stein variational gradient descent for inverse wave propagation problems** *Ingeniería Investigación y Tecnología* [[paper](https://doi.org/10.22201/fi.25940732e.2026.27.3.020)]
 - [2026] **Surrogate modelling for complex physical systems** *Enlighten: Theses (The University of Glasgow)* [[paper](https://theses.gla.ac.uk/86113/1/2026RyanPhD.pdf)]
 - [2026] **Neural Network with Variational Monte Carlo for Bayesian Inference and Response Estimation of Nonlinear Systems** *Institutional Repositories DataBase (IRDB)* [[paper](https://hdl.handle.net/2115/100426)]
+- [2026] **Amortized Bayesian Inference for Nonlinear Thermal Inverse Problems Using Variational Autoencoders** [[paper](https://doi.org/10.1109/iecs69817.2026.11824202)]
 - [2026] **Covariant Limits of Continuum Field Entropy: Unifying Galactic Kinematics and the Reduced Baryonic Tully-Fisher Slope** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20836126)]
 - [2026] **Dynamic Probabilistic Topological Flow: Non-Parametric Convergence Theory via Continuous Geometric Renormalization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21022275)]
 - [2026] **Galactic Kinematics without Dark Matter: Unifying the Radial Acceleration and Baryonic Tully-Fisher Relations via Continuum Field Entropy and the Demise of the 4.0 Slope** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20836170)]
@@ -3531,6 +3534,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 
 - [2026] **Multichannel ringdown spectroscopy with greybody factors** [[paper](https://arxiv.org/abs/2612.03836)]
 - [2026] **Reconstruction of ion and electron energy distribution functions via Bayesian deconvolution with nested sampling** *Journal of Electric Propulsion* [[paper](https://doi.org/10.1007/s44205-026-00235-4)]
+- [2026] **Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows** *arXiv* [[paper](https://arxiv.org/abs/2612.27124)]
 - [2026] **Bayesian and frequentist constraints on dark energy parameterizations using non-CMB data** [[paper](https://arxiv.org/abs/2611.01505)]
 - [2026] **Prior Probabilities for Constrained Hypotheses: Invariance, Neutrality, and Model Search** [[paper](https://arxiv.org/abs/2611.13781)]
 - [2026] **GW230729\_082317 and GW231118\_005626: A Candidate of Hierarchical Triple Mergers** [[paper](https://arxiv.org/abs/2611.09338)]
@@ -4368,6 +4372,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Local food environment and reliance on food pantries among low‐income households: A multilevel Bayesian logistic regres‐ sion analysis of a statewide client survey in Minnesota** *Journal of Advances in Health and Medical Sciences* [[paper](https://doi.org/10.20474/jahms-12.1.3)]
 - [2026] **Wavelet-Factor Matrix Hybrid Transport Maps for Spatiotemporal Bayesian Fusion** *IEEE Transactions on Geoscience and Remote Sensing* [[paper](https://doi.org/10.1109/tgrs.2026.3731164)]
 - [2026] **Reliability Assessment Method of Battery Energy Storage Station Considering Degradation and Operational Cumulative Effects** *IEEE Transactions on Reliability* [[paper](https://doi.org/10.1109/tr.2026.3738611)]
+- [2026] **Short Birth Intervals and their Determinants in Ethiopia: A Bayesian Hierarchical Modelling Perspective** *Journal of Maternal and Child Health* [[paper](https://doi.org/10.26911/thejmch.2026.11.06.06)]
 
 ##### 2025
 
@@ -5216,6 +5221,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Quantum-Inspired Variational Optimization of neuromorphic self-supervised heterogeneous graph transformers for multimodal Parkinson’s disease representation learning** *Discover Computing* [[paper](https://doi.org/10.1007/s10791-026-10642-8)]
 - [2026] **Carlos-Vilas/hakeQuality_MAP: Quality_FreshHakeFillets_MAP** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23757712)]
 - [2026] **Evaluation of comparative performances of uncertainty-aware Bayesian Neural Network with machine and deep learning models for breast cancer classification** *Results in Engineering* [[paper](https://doi.org/10.1016/j.rineng.2026.113610)]
+- [2026] **Uncertainty-Aware Gearbox Fault Diagnosis via Multistable Stochastic Resonance and Gated Bayesian Neural Networks** *International Conference on Algorithms, Data Mining, and Information Technology (ADMIT)* [[paper](https://doi.org/10.1109/admit71905.2026.11833182)]
 - [2026] **ABSOL: Aggregated Bayesian Subsampling Orchestrated with LLMs** [[paper](https://arxiv.org/abs/2609.15007)]
 - [2026] **Adaptive Uncertainty-Aware Modeling and Stochastic Radial Basis Function Predictive Control for Personalized Fluid Resuscitation** [[paper](https://arxiv.org/abs/2609.21821)]
 - [2026] **Bayesian optimization with kernel ensembles and disagreement-based acquisition for source localization and acoustic inversion** [[paper](https://arxiv.org/abs/2609.14262)]
@@ -5259,6 +5265,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **A Bayesian Spiking Neural Network Based Framework with Uncertainty Quantification for Medical Image Classification** *International Conference on Integration of Computational Intelligent System (ICICIS)* [[paper](https://doi.org/10.1109/icicis70832.2026.11781042)]
 - [2026] **LBBNN: An R Package for Sparse and Explainable Bayesian Deep Learning with Latent Binary Bayesian Neural Networks** *The R Journal* [[paper](https://doi.org/10.32614/rj-2026-048)]
 - [2026] **Subspace Inference Enables Efficient Active Reward Learning from Preferences** *TMLR* [[paper](https://arxiv.org/abs/2609.04066)] [[code](https://github.com/yutaizhou/bnn_pref)]
+- [2026] **Bayesian and Deep Learning-Based Uncertainty Quantification in THz-TDS for Human Tissue Characterization** *ACM International Conference on Nanoscale Computing and Communication (NANOCOM)* [[paper](https://dl.acm.org/doi/10.1145/3818305.3830268)]
 - [2026] **An interpretable uncertainty-aware intelligent framework based on generalized multi-scale formal contexts and Bayesian deep neural networks** *Information Sciences* [[paper](https://doi.org/10.1016/j.ins.2026.123987)]
 - [2026] **An Uncertainty-Driven Hybrid Deep Learning Approach for Broad-Coverage RF Modulation Recognition** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2608.00796)]
 - [2026] **Bayesian equivariant interatomic potential with iterative restratification of many-body message passing** *npj Computational Materials* [[paper](https://doi.org/10.1038/s41524-026-02258-9)]
