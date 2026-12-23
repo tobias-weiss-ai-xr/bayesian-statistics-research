@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-20  
-**Window:** since 2025-12 — 3249 of 5844 papers
+**Generated:** 2026-12-23  
+**Window:** since 2025-12 — 3251 of 5846 papers
 
 ## 🔥 Keyword Bursts
 
@@ -9,9 +9,9 @@
 |---------|--------|-------|-------|
 | evidence lower bound | 27 | 42 | 1.2× |
 | posterior approximation | 51 | 86 | 1.1× |
-| posterior | 1320 | 2331 | 1.0× |
-| prior | 971 | 1668 | 1.0× |
-| uncertainty quantification | 387 | 707 | 1.0× |
+| posterior | 1321 | 2332 | 1.0× |
+| prior | 972 | 1669 | 1.0× |
+| uncertainty quantification | 388 | 708 | 1.0× |
 | model selection | 138 | 255 | 1.0× |
 | hierarchical model | 93 | 172 | 1.0× |
 | variational inference | 234 | 524 | 0.8× |
@@ -34,9 +34,9 @@
 | `hierarchical/systems` | 5 | 7 | 71% |
 | `inference/evaluation` | 2 | 3 | 67% |
 | `applications/method` | 239 | 365 | 65% |
+| `nonparametric/theory` | 17 | 26 | 65% |
 | `hierarchical/method` | 251 | 394 | 64% |
 | `computation/development` | 193 | 302 | 64% |
 | `model-selection/theory` | 62 | 97 | 64% |
-| `nonparametric/theory` | 16 | 25 | 64% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

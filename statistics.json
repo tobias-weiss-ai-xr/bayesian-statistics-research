@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5844,
+    "total_papers": 5846,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -19,9 +19,9 @@
     "computation": 1425,
     "deep-bayesian": 1042,
     "hierarchical": 491,
-    "inference": 1544,
+    "inference": 1545,
     "model-selection": 491,
-    "nonparametric": 350,
+    "nonparametric": 351,
     "priors": 39,
     "survey": 10
   },
@@ -33,7 +33,7 @@
     "method": 4224,
     "survey": 19,
     "systems": 32,
-    "theory": 1170
+    "theory": 1172
   },
   "by_year": {
     "1972": 1,
@@ -58,13 +58,13 @@
     "2023": 290,
     "2024": 964,
     "2025": 1466,
-    "2026": 3102
+    "2026": 3104
   },
   "by_cell": {
     "inference/method": 974,
     "computation/method": 966,
     "deep-bayesian/method": 805,
-    "inference/theory": 536,
+    "inference/theory": 537,
     "hierarchical/method": 394,
     "model-selection/method": 373,
     "applications/method": 365,
@@ -75,7 +75,7 @@
     "model-selection/theory": 97,
     "applications/theory": 81,
     "hierarchical/theory": 68,
-    "nonparametric/theory": 25,
+    "nonparametric/theory": 26,
     "priors/method": 24,
     "deep-bayesian/application": 15,
     "priors/theory": 14,
@@ -121,15 +121,15 @@
     },
     {
       "keyword": "prior",
-      "papers": 971
+      "papers": 972
     },
     {
       "keyword": "posterior",
-      "papers": 1320
+      "papers": 1321
     },
     {
       "keyword": "uncertainty quantification",
-      "papers": 387
+      "papers": 388
     },
     {
       "keyword": "model selection",
@@ -211,24 +211,24 @@
     {
       "id": "nonparametric",
       "name": "Nonparametric",
-      "total": 350,
-      "recent": 196,
+      "total": 351,
+      "recent": 197,
       "prior": 82,
-      "growth_pct": 139.0,
-      "recent_share": 0.56,
-      "papers_per_month": 16.3,
-      "score": 195.0
+      "growth_pct": 140.2,
+      "recent_share": 0.561,
+      "papers_per_month": 16.4,
+      "score": 196.3
     },
     {
       "id": "inference",
       "name": "Inference",
-      "total": 1544,
-      "recent": 811,
+      "total": 1545,
+      "recent": 812,
       "prior": 368,
-      "growth_pct": 120.4,
-      "recent_share": 0.525,
-      "papers_per_month": 67.6,
-      "score": 172.9
+      "growth_pct": 120.7,
+      "recent_share": 0.526,
+      "papers_per_month": 67.7,
+      "score": 173.3
     },
     {
       "id": "deep-bayesian",
@@ -285,7 +285,7 @@
       "2023": 82,
       "2024": 304,
       "2025": 382,
-      "2026": 776
+      "2026": 777
     },
     "model-selection": {
       "1987": 1,
@@ -307,7 +307,7 @@
       "2023": 19,
       "2024": 58,
       "2025": 92,
-      "2026": 181
+      "2026": 182
     },
     "priors": {
       "2023": 3,
@@ -344,31 +344,31 @@
     },
     {
       "keyword": "prior",
-      "recent": 971,
-      "total": 1668,
+      "recent": 972,
+      "total": 1669,
       "burst_score": 1.05,
-      "recent_share": 0.2989
+      "recent_share": 0.299
     },
     {
       "keyword": "posterior",
-      "recent": 1320,
-      "total": 2331,
+      "recent": 1321,
+      "total": 2332,
       "burst_score": 1.02,
       "recent_share": 0.4063
     },
     {
       "keyword": "uncertainty quantification",
-      "recent": 387,
-      "total": 707,
-      "burst_score": 0.98,
-      "recent_share": 0.1191
+      "recent": 388,
+      "total": 708,
+      "burst_score": 0.99,
+      "recent_share": 0.1193
     },
     {
       "keyword": "model selection",
       "recent": 138,
       "total": 255,
       "burst_score": 0.97,
-      "recent_share": 0.0425
+      "recent_share": 0.0424
     },
     {
       "keyword": "hierarchical model",
@@ -408,8 +408,8 @@
   ],
   "source_breakdown": {
     "arxiv": 3599,
-    "doi": 2081,
-    "other": 164
+    "doi": 2082,
+    "other": 165
   },
   "venues": [
     {
@@ -536,12 +536,6 @@
         "recent_share": 0.71
       },
       {
-        "cell": "nonparametric/theory",
-        "total": 25,
-        "recent": 16,
-        "recent_share": 0.64
-      },
-      {
         "cell": "priors/method",
         "total": 24,
         "recent": 15,
@@ -576,6 +570,12 @@
         "total": 6,
         "recent": 3,
         "recent_share": 0.5
+      },
+      {
+        "cell": "hierarchical/application",
+        "total": 7,
+        "recent": 3,
+        "recent_share": 0.43
       }
     ]
   },

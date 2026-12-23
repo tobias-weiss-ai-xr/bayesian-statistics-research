@@ -87247,6 +87247,30 @@
       ],
       "abstract": "Gearboxes are critical components in power transmission systems, yet their fault signals are frequently submerged in strong background noise, making reliable diagnosis a significant challenge. While deep learning has advanced the field, most existing models are deterministic, lacking the ability to quantify predictive uncertainty or enhance weak features adaptively. This paper proposes a novel uncertainty-aware framework, termed MSSR-BNN, which integrates a multistable stochastic resonance (MSSR) mechanism with a Bayesian neural network (BNN) and a gated fusion strategy. Unlike traditional filtering that suppresses noise, the MSSR module utilizes an adaptive multi-well potential function to exploit noise for signal amplification. The enhanced signals are processed through BNN experts using Monte Carlo dropout to approximate Bayesian inference, providing both fault classifications and credible intervals for reliability assessment. To ensure robustness across diverse operating conditions, a gating network dynamically assigns weights to multiple subnetworks. Experimental validation on the MCC5 public dataset and real-world industrial data demonstrates that the proposed method significantly outperforms baseline models such as CNNs, Transformers, and ResNets, particularly under strong addednoise conditions. The results confirm that MSSR-BNN not only achieves superior diagnostic accuracy but also provides well-calibrated uncertainty estimates, offering a trustworthy decisionmaking tool for mechanical health monitoring.",
       "venue": "International Conference on Algorithms, Data Mining, and Information Technology (ADMIT)"
+    },
+    {
+      "title": "Bayesian Inverse Optimisation under Uncertainty Posterior Inference for Hidden Decision Objectives",
+      "date": "2026-10",
+      "url": "https://doi.org/10.53941/osci.2026.100008",
+      "category": "inference",
+      "subcategory": "theory",
+      "authors": [
+        "Janardan Behera"
+      ],
+      "abstract": "Inverse optimization seeks the hidden objective that explains observed decisions, yet existing methods typically recover a single objective and ignore uncertainty in the underlying preferences. We develop a Bayesian framework that represents the unknown objective by a posterior distribution, combining a boundedrationality choice model with prior information to quantify uncertainty directly. We establish geometric conditions for identifiability, prove posterior consistency, derive the optimal n−1/2, contraction rate, obtain a Bernstein–von Mises approximation, and present a finite-sample concentration bound together with a robust fractional posterior for misspecified behavioural models. Posterior inference is performed using gradient-based Markov chain Monte Carlo and a Laplace approximation. Simulation studies demonstrate accurate recovery under noisy, misspecified, nonlinear, and high-dimensional settings, while a controlled clinical example illustrates uncertainty quantification in hidden decision preferences. The proposed framework extends inverse optimization from point estimation to statistically principled uncertainty quantification, providing a rigorous foundation for learning decision objectives from imperfect observations.",
+      "venue": "Operations and Supply Chain Innovation"
+    },
+    {
+      "title": "Computational approaches to auditory neuroscience and hearing technology",
+      "date": "2026-04",
+      "url": "https://hdl.handle.net/2142/134391",
+      "category": "nonparametric",
+      "subcategory": "theory",
+      "authors": [
+        "Christopher Lee Boven"
+      ],
+      "abstract": "This thesis bridges the gap between theoretical computational neuroscience and clinical auditory healthcare by applying advanced statistical modeling and machine learning techniques to the peripheral auditory system. The work proceeds from fundamental methods of neural data analysis to the development of neural network models of the auditory nerve, culminating in translational applications for cochlear implants and hearing aids. First, novel methods for estimating neural firing rates are introduced. We present the Dirichlet Process Uniform Mixture Model (DPUMM), or \"infinite histogram\", a Bayesian nonparametric approach that overcomes the limitations of fixed-bin histograms by inferring probability densities from data complexity. Second, we address the computational modeling of the auditory nerve. By distilling a biophysically detailed model into a Recurrent Spiking Neural Network (RSNN), we demonstrate a power-efficient, spike-based architecture suitable for neuromorphic hardware. We then propose and validate a novel frequency-modulated phase coding (FMPC) strategy for cochlear implants that incorporates stochastic firing to mimic natural neural responses. Finally, we apply Gaussian Process classification to improve hearing assessment. We develop and clinically validate a self-guided, in-situ audiometry and hearing aid fitting procedure. Results from clinical trials indicate that this probabilistic AI approach is non-inferior to gold-standard procedures performed by licensed audiologists. Collectively, this research demonstrates how modern computational frameworks can solve difficult problems in hearing science, paving the way for next-generation hearing technology.",
+      "venue": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)"
     }
   ]
 }
