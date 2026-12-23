@@ -10883,18 +10883,6 @@
   "venue": "International Conference on Algorithms, Data Mining, and Information Technology (ADMIT)"
  },
  {
-  "title": "Bayesian Inverse Optimisation under Uncertainty Posterior Inference for Hidden Decision Objectives",
-  "date": "2026-10",
-  "url": "https://doi.org/10.53941/osci.2026.100008",
-  "category": "inference",
-  "subcategory": "theory",
-  "authors": [
-   "Janardan Behera"
-  ],
-  "abstract": "Inverse optimization seeks the hidden objective that explains observed decisions, yet existing methods typically recover a single objective and ignore uncertainty in the underlying preferences. We develop a Bayesian framework that represents the unknown objective by a posterior distribution, combining a boundedrationality choice model with prior information to quantify uncertainty directly. We establish geometric conditions for identifiability, prove posterior consistency, derive the optimal n\u22121/2, contraction rate, obtain a Bernstein\u2013von Mises approximation, and present a finite-sample concentration bound together with a robust fractional posterior for misspecified behavioural models. Posterior inference is performed using gradient-based Markov chain Monte Carlo and a Laplace approximation. Simulation studies demonstrate accurate recovery under noisy, misspecified, nonlinear, and high-dimensional settings, while a controlled clinical example illustrates uncertainty quantification in hidden decision preferences. The proposed framework extends inverse optimization from point estimation to statistically principled uncertainty quantification, providing a rigorous foundation for learning decision objectives from imperfect observations.",
-  "venue": "Operations and Supply Chain Innovation"
- },
- {
   "title": "\\texttt{BilbyFlow}: user-friendly neural posterior estimation for gravitational-wave astronomy",
   "date": "2026-09",
   "url": "https://arxiv.org/abs/2609.00766",

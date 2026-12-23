@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-23  
-**Corpus:** 5,846 papers across 9 categories
+**Corpus:** 5,845 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Inference & Posterior Estimation | 1545 |
+| 1 | Inference & Posterior Estimation | 1544 |
 | 2 | Computational Methods | 1425 |
 | 3 | Bayesian Deep Learning | 1042 |
 | 4 | Model Selection & Averaging | 491 |
@@ -21,7 +21,7 @@
 | 8 | Prior Specification & Elicitation | 39 |
 
 **Time span:** 1972–2026 (median year 2009)
-**Dominant aspects:** Method (4224), Theory (1172), Development (324)
+**Dominant aspects:** Method (4224), Theory (1171), Development (324)
 
 ---
 
@@ -35,7 +35,7 @@
 | Applications | 452 | 283 | 106 | +167% | 63% | 23.6 |
 | Model Selection | 491 | 288 | 111 | +160% | 59% | 24.0 |
 | Nonparametric | 351 | 197 | 82 | +140% | 56% | 16.4 |
-| Inference | 1545 | 812 | 368 | +121% | 53% | 67.7 |
+| Inference | 1544 | 811 | 368 | +120% | 52% | 67.6 |
 | Deep Bayesian | 1042 | 473 | 290 | +63% | 45% | 39.4 |
 | Survey | 10 | 0 | 0 | — | 0% | 0.0 |
 
@@ -61,7 +61,7 @@
 
 ### Inference & Posterior Estimation (`inference`)
 
-**Corpus size:** 1545 papers
+**Corpus size:** 1544 papers
 
 **Recent papers:**
 
