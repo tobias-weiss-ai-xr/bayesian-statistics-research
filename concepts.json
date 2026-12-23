@@ -360,14 +360,14 @@
       "term": "Gaussian process",
       "kind": "curated",
       "seed": true,
-      "df": 380,
+      "df": 381,
       "match": {
         "type": "text",
         "forms": [
           "gaussian process"
         ]
       },
-      "papers": 380,
+      "papers": 381,
       "top_cells": [
         "nonparametric/method",
         "inference/method",
@@ -379,7 +379,7 @@
       "term": "Bayesian Nonparametrics",
       "kind": "taxonomy",
       "seed": true,
-      "df": 350,
+      "df": 351,
       "match": {
         "type": "field",
         "field": "category",
@@ -390,7 +390,7 @@
         "nonparametric/theory",
         "nonparametric/application"
       ],
-      "papers": 350
+      "papers": 351
     },
     {
       "term": "benchmark",
@@ -510,18 +510,18 @@
       "term": "Bayesian nonparametric",
       "kind": "curated",
       "seed": true,
-      "df": 202,
+      "df": 203,
       "match": {
         "type": "text",
         "forms": [
           "bayesian nonparametric"
         ]
       },
-      "papers": 202,
+      "papers": 203,
       "top_cells": [
         "nonparametric/method",
-        "inference/theory",
         "nonparametric/theory",
+        "inference/theory",
         "inference/method"
       ]
     },
@@ -659,6 +659,25 @@
       ]
     },
     {
+      "term": "Dirichlet process",
+      "kind": "curated",
+      "seed": true,
+      "df": 122,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dirichlet process"
+        ]
+      },
+      "papers": 122,
+      "top_cells": [
+        "nonparametric/method",
+        "inference/theory",
+        "nonparametric/theory",
+        "inference/method"
+      ]
+    },
+    {
       "term": "case study",
       "kind": "curated",
       "seed": true,
@@ -694,25 +713,6 @@
         "applications/method",
         "deep-bayesian/method",
         "inference/theory"
-      ]
-    },
-    {
-      "term": "Dirichlet process",
-      "kind": "curated",
-      "seed": true,
-      "df": 121,
-      "match": {
-        "type": "text",
-        "forms": [
-          "dirichlet process"
-        ]
-      },
-      "papers": 121,
-      "top_cells": [
-        "nonparametric/method",
-        "inference/theory",
-        "nonparametric/theory",
-        "inference/method"
       ]
     },
     {

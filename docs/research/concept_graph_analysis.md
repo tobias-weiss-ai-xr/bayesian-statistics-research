@@ -1,12 +1,12 @@
 # Concept Graph Analysis
 
-**Generated:** 154 nodes, 2192 edges, 1 components, 1 communities (modularity -279.518). Edges = co-occurrence.
+**Generated:** 154 nodes, 2192 edges, 1 components, 1 communities (modularity -279.596). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
 - **framework** — PR 0.0913, degree 116, df 2345
 - **Bayesian inference** — PR 0.0528, degree 102, df 1357
-- **Computational Methods** — PR 0.0504, degree 97, df 1425
+- **Computational Methods** — PR 0.0503, degree 97, df 1425
 - **Inference & Posterior Estimation** — PR 0.0442, degree 94, df 1545
 - **Markov chain Monte Carlo** — PR 0.0417, degree 95, df 973
 - **likelihood** — PR 0.0344, degree 98, df 782

@@ -1,6 +1,6 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 154 concepts, 2192 relationships from 5845 papers. Edges = co-occurrence (shared papers).
+**Generated:** 154 concepts, 2192 relationships from 5846 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
@@ -25,15 +25,15 @@
 | posterior distribution | curated | 429 |
 | consistent | curated | 418 |
 | calibration | curated | 388 |
-| Gaussian process | curated | 380 |
-| Bayesian Nonparametrics | taxonomy | 350 |
+| Gaussian process | curated | 381 |
+| Bayesian Nonparametrics | taxonomy | 351 |
 | benchmark | curated | 347 |
 | Bayes factor | curated | 267 |
 | coverage | curated | 255 |
 | model selection | curated | 254 |
 | sequential Monte Carlo | curated | 253 |
 | Bayesian neural network | curated | 216 |
-| Bayesian nonparametric | curated | 202 |
+| Bayesian nonparametric | curated | 203 |
 | survey | curated | 177 |
 | review | curated | 155 |
 | BNN | curated | 135 |
@@ -41,9 +41,9 @@
 | GP | curated | 128 |
 | BO | curated | 127 |
 | dropout | curated | 123 |
+| Dirichlet process | curated | 122 |
 | case study | curated | 122 |
 | experiment | curated | 122 |
-| Dirichlet process | curated | 121 |
 | epistemic uncertainty | curated | 116 |
 | Hamiltonian Monte Carlo | curated | 114 |
 
@@ -261,7 +261,7 @@
 ### Gaussian process
 
 - framework — 169 shared paper(s)
-- Bayesian Nonparametrics — 161 shared paper(s)
+- Bayesian Nonparametrics — 162 shared paper(s)
 - Bayesian optimization — 110 shared paper(s)
 - GP — 94 shared paper(s)
 - Bayesian inference — 77 shared paper(s)
@@ -271,10 +271,10 @@
 
 ### Bayesian Nonparametrics
 
-- Gaussian process — 161 shared paper(s)
-- Bayesian nonparametric — 144 shared paper(s)
+- Gaussian process — 162 shared paper(s)
+- Bayesian nonparametric — 145 shared paper(s)
 - framework — 140 shared paper(s)
-- Dirichlet process — 75 shared paper(s)
+- Dirichlet process — 76 shared paper(s)
 - Bayesian inference — 45 shared paper(s)
 - uncertainty quantification — 39 shared paper(s)
 - GP — 38 shared paper(s)
