@@ -1,21 +1,21 @@
 # Concept Graph Analysis
 
-**Generated:** 154 nodes, 2192 edges, 1 components, 1 communities (modularity -279.596). Edges = co-occurrence.
+**Generated:** 154 nodes, 2250 edges, 1 components, 1 communities (modularity -298.642). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.0913, degree 116, df 2345
-- **Bayesian inference** — PR 0.0528, degree 102, df 1357
-- **Computational Methods** — PR 0.0503, degree 97, df 1425
-- **Inference & Posterior Estimation** — PR 0.0442, degree 94, df 1545
-- **Markov chain Monte Carlo** — PR 0.0417, degree 95, df 973
-- **likelihood** — PR 0.0344, degree 98, df 782
-- **uncertainty quantification** — PR 0.0312, degree 86, df 706
-- **MCMC** — PR 0.0310, degree 94, df 624
-- **Bayesian Deep Learning** — PR 0.0282, degree 72, df 1042
-- **variational inference** — PR 0.0237, degree 74, df 521
-- **evidence** — PR 0.0232, degree 91, df 522
-- **dataset** — PR 0.0227, degree 93, df 479
+- **framework** — PR 0.0917, degree 119, df 2473
+- **Bayesian inference** — PR 0.0525, degree 104, df 1421
+- **Computational Methods** — PR 0.0496, degree 98, df 1481
+- **Inference & Posterior Estimation** — PR 0.0453, degree 96, df 1669
+- **Markov chain Monte Carlo** — PR 0.0411, degree 96, df 1020
+- **likelihood** — PR 0.0348, degree 100, df 839
+- **MCMC** — PR 0.0308, degree 95, df 651
+- **uncertainty quantification** — PR 0.0306, degree 88, df 744
+- **Bayesian Deep Learning** — PR 0.0284, degree 75, df 1097
+- **variational inference** — PR 0.0229, degree 74, df 531
+- **evidence** — PR 0.0229, degree 91, df 551
+- **dataset** — PR 0.0226, degree 94, df 506
 
 ## Bridge nodes (high betweenness — connect clusters)
 
@@ -26,26 +26,26 @@
 - likelihood
 - MCMC
 - evidence
-- uncertainty quantification
 - Markov chain Monte Carlo
 - dataset
+- uncertainty quantification
 
 ## Bridge edges (high edge-betweenness)
 
-- Bayesian optimization ↔ multi-armed bandit (weight 2, EB 126.0)
-- uncertainty quantification ↔ convergence diagnosis (weight 2, EB 126.0)
-- framework ↔ TensorFlow Probability (weight 2, EB 126.0)
-- informative prior ↔ weakly informative prior (weight 3, EB 126.0)
-- framework ↔ coarse-to-fine (weight 3, EB 75.5)
-- framework ↔ contextual bandit (weight 2, EB 68.1036)
-- review ↔ Surveys & Tutorials (weight 3, EB 67.7945)
-- Bayesian inference ↔ rstanarm (weight 2, EB 66.2267)
-- Computational Methods ↔ Indian buffet process (weight 2, EB 64.0856)
-- MCMC ↔ Indian buffet process (weight 2, EB 61.9144)
+- Bayesian optimization ↔ multi-armed bandit (weight 2, EB 127.0)
+- framework ↔ TensorFlow Probability (weight 2, EB 127.0)
+- informative prior ↔ weakly informative prior (weight 3, EB 127.0)
+- framework ↔ coarse-to-fine (weight 3, EB 77.5)
+- framework ↔ sufficiency (weight 3, EB 74.1714)
+- framework ↔ contextual bandit (weight 2, EB 69.3444)
+- review ↔ Surveys & Tutorials (weight 3, EB 68.3598)
+- Bayesian inference ↔ rstanarm (weight 2, EB 67.2828)
+- Computational Methods ↔ Indian buffet process (weight 2, EB 64.5206)
+- MCMC ↔ Indian buffet process (weight 2, EB 62.4794)
 
 ## Communities (clusters of related concepts)
 
-### Cluster 1 (127 concepts)
+### Cluster 1 (128 concepts)
 
 Applications, BMA, BNN, BO, Bayes factor, Bayes theorem, Bayesian Deep Learning, Bayesian Nonparametrics, Bayesian deep learning, Bayesian hierarchical model, Bayesian hypothesis testing, Bayesian inference
 
