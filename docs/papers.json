@@ -91959,6 +91959,54 @@
       ],
       "abstract": "We offer a new distribution derived from the power family of distributions to model data with non-monotonic failure rate and to improve the data fitting. This distribution is sometimes called the power truncated Ailamujia, or PTAL distribution for short. This distribution is designed for the depiction of confined data in the range (0, 1). The moments, inverse moments, moment generating function, quantiles, Rényi entropy and order statistics of the proposed distribution are obtained. To estimate the parameters of the proposed distribution, techniques such as the maximum likelihood method, maximum product of spacings, and Bayesian approach are used to estimate the unknown parameters for the PTAL distribution. The effectiveness of various estimation procedures is examined using a Monte Carlo simulation study. The practical usefulness of the proposed approach is illustrated by applying it to two real-world datasets, pertaining to radiation and economic sectors. The results show that the power truncated Ailamujia distribution provides the best fit for the economic dataset under all the criteria considered and the smallest goodness-of-fit statistics for the radiation dataset, for which the nested TAL model is preferred by AIC and BIC. Hence, the PTAL distribution is a useful alternative for modelling data on the unit interval.",
       "venue": "Journal of Radiation Research and Applied Sciences"
+    },
+    {
+      "title": "Orientation: prior, posterior, and what changes about inference: Bayesian Estimation in Practice tutorial in SHAZAM 12",
+      "date": "2026-12",
+      "url": "https://econometrics.com/learn/bayesian/01-orientation?utm_source=repec&utm_medium=referral&utm_campaign=repec-lesson",
+      "category": "inference",
+      "subcategory": "theory",
+      "authors": [
+        "Shazam"
+      ],
+      "abstract": "Frequentist estimation treats a parameter as a fixed unknown number and asks how an estimator would behave over repeated samples. Bayesian estimation... Part of the SHAZAM 12 learning track Bayesian Estimation in Practice: Prior to posterior on data whose truth you control: conjugate updating audited against closed-form answers, posterior tightening as samples grow, Geweke's Monte Carlo integration for inequality-restricted regression, prior choice and sensitivity analysis including the default-prior pitfalls of uncentered data, Bayesian VARs with Minnesota and natural-conjugate priors tuned by marginal likelihood and read through posterior impulse responses, Metropolis-Hastings, Gibbs and NUTS samplers with honest convergence diagnostics, WAIC and PSIS-LOO model comparison with posterior-predictive thinking, Bayesian model averaging over 4, 096 growth-regression models, and a synthesis putting Bayesian and frequentist answers side by side on Theil's textile demand data.",
+      "venue": "RePEc: Research Papers in Economics"
+    },
+    {
+      "title": "Bayesian estimation with SHAZAM 12",
+      "date": "2026-12",
+      "url": "https://econometrics.com/documentation/topic-guides/chap-bayesian?utm_source=repec&utm_medium=referral&utm_campaign=repec-guides",
+      "category": "inference",
+      "subcategory": "method",
+      "authors": [
+        "Shazam"
+      ],
+      "abstract": "This chapter develops SHAZAM's Bayesian estimation stack. Bayesian methods quantify parameter uncertainty by treating parameters as random variables endowed with prior distributions and reporting posterior distributions conditional on the observed data. The chapter proceeds from first principles - Bayes' theorem and conjugate-prior intuition - through the full taxonomy of priors and samplers in the platform, then closes with worked examples spanning the single-equation bayes command and the multivariate bvar command. The platform's design takes seriously the unification implicit in Bayesian inference: every estimator is a posterior calculation; every diagnostic is a posterior summary. A frequentist regression that reports point estimates and standard errors corresponds to the Bayesian regression with a flat prior, posterior mean as the point estimate, and posterior standard deviation as the standard error. The Bayesian apparatus generalizes this to inequality restrictions (Geweke [1986]), to high-dimensional VARs with shrinkage (Litterman [1986]; Sims-Zha [1998]), and to structural identification through sign restrictions (Rubio-Ramirez-Waggoner-Zha [2010]).",
+      "venue": "RePEc: Research Papers in Economics"
+    },
+    {
+      "title": "Variational Bayes via the bayes: Prefix with SHAZAM 12 (bayes)",
+      "date": "2026-12",
+      "url": "https://econometrics.com/documentation/estimation/bayesian-nonlinear/bayes-vb?utm_source=repec&utm_medium=referral&utm_campaign=repec-shazam",
+      "category": "computation",
+      "subcategory": "method",
+      "authors": [
+        "Shazam"
+      ],
+      "abstract": "The bayes: prefix routes any wrappable estimator through the inference engine the engine= option selects. The default is the No-U-Turn sampler (Hoffman-Gelman [2014]). Two variational alternatives - mean-field VB and ADVI - turn posterior inference into a deterministic (or stochastic) optimization problem (Jordan et al. [1999]; Wainwright and Jordan [2008]) and return a posterior approximation without running chains. This page is the depth treatment of engine=meanfieldvariationalbayes and engine=advi. The chapter-level topic guide on Bayesian estimation contains the broader prefix architecture, MCMC samplers, and prior specification. For the NUTS path and the estimators the prefix covers, see Bayes Prefix Coverage and Markov Chain Monte Carlo. Every estimator the bayes: prefix covers - ols, gls, logit, probit, tobit, multinomiallogit, orderedregression, glm, gee, mixed, survivalregression, coxregression and the others listed there - accepts engine=meanfieldvariationalbayes or engine=advi.",
+      "venue": "RePEc: Research Papers in Economics"
+    },
+    {
+      "title": "Optimizing massive random access : leveraging correlation models and sparse recovery algorithms",
+      "date": "2024-04",
+      "url": "https://oulurepo.oulu.fi/handle/11111/2342",
+      "category": "applications",
+      "subcategory": "theory",
+      "authors": [
+        "Hamza Djelouat"
+      ],
+      "abstract": "Massive machine-type communications (mMTC) serve as the backbone for future internet of things (IoT) applications. Characterized by sporadic traffic from a massive number of connected devices, mMTC presents unique challenges for traditional channel access protocols. To address this, grant-free random access has been widely adopted as a key enabler of mMTC. The major advantage of grant-free random access is its ability to eliminate the four-step handshaking protocol used in previous communications systems. However, it introduces pilot collisions that renders device activity detection and channel estimation difficult. The central challenge in implementing grant-free access therefore lies in the joint activity detection and channel estimation (JADCE) problem. Although extensive research exists on solving the JADCE as a sparse recovery, most studies employ overly simplistic assumptions regarding both the structure of the propagation channel and the traffic patterns within mMTC networks. This thesis addresses the JADCE problem by focusing on two distinct categories of mMTC networks. The first category involves mMTC networks that operate under spatially correlated channels. The aim here is to go beyond the often-used simplistic models in the literature by employing more realistic and practical channel models that take into account the correlated nature of multi-input multi-output (MIMO) channels. The second category considers mMTC networks where device activities are correlated, capturing a more nuanced realization of real-world device interactions within the large-scale IoT network. To address these issues, this thesis aims to propose, develop and optimize various sparse recovery algorithms for the JADCE solution. These solutions are developed within both deterministic and Bayesian frameworks to account for different levels of available prior information, both in terms of channel statistics and device activity patterns. Furthermore, the thesis goes beyond its algorithmic contributions to provide an in-depth theoretical analysis of the device activity problem. By leveraging the correlation structures in practical mMTC, this thesis develops multiple solutions that achieve equivalent performance metrics to current state-of-the-art solutions but with reduced signaling overhead and computationally efficient implementation.",
+      "venue": "University of Oulu Repository (University of Oulu)"
     }
   ]
 }

@@ -1,22 +1,22 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-23  
-**Window:** since 2025-12 — 3250 of 5845 papers
+**Generated:** 2026-12-29  
+**Window:** since 2025-12 — 3557 of 6165 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| evidence lower bound | 27 | 42 | 1.2× |
-| posterior approximation | 51 | 86 | 1.1× |
-| posterior | 1320 | 2331 | 1.0× |
-| prior | 971 | 1668 | 1.0× |
-| uncertainty quantification | 387 | 707 | 1.0× |
-| model selection | 138 | 255 | 1.0× |
-| hierarchical model | 93 | 172 | 1.0× |
-| variational inference | 234 | 524 | 0.8× |
-| normalizing flow | 43 | 92 | 0.8× |
-| conjugate prior | 12 | 32 | 0.7× |
+| evidence lower bound | 30 | 45 | 1.2× |
+| posterior approximation | 56 | 91 | 1.1× |
+| posterior | 1460 | 2477 | 1.0× |
+| prior | 1062 | 1763 | 1.0× |
+| uncertainty quantification | 424 | 747 | 1.0× |
+| hierarchical model | 98 | 178 | 1.0× |
+| model selection | 140 | 257 | 0.9× |
+| variational inference | 241 | 534 | 0.8× |
+| normalizing flow | 47 | 96 | 0.8× |
+| conjugate prior | 13 | 33 | 0.7× |
 | probabilistic programming | 20 | 58 | 0.6× |
 
 ## 📈 Fastest-Growing Cells
@@ -26,17 +26,17 @@
 | `deep-bayesian/development` | 1 | 1 | 100% |
 | `hierarchical/survey` | 2 | 2 | 100% |
 | `applications/systems` | 1 | 1 | 100% |
-| `hierarchical/evaluation` | 2 | 2 | 100% |
+| `hierarchical/evaluation` | 3 | 3 | 100% |
 | `computation/application` | 1 | 1 | 100% |
 | `priors/application` | 1 | 1 | 100% |
 | `model-selection/application` | 4 | 5 | 80% |
 | `computation/evaluation` | 3 | 4 | 75% |
 | `hierarchical/systems` | 5 | 7 | 71% |
+| `applications/method` | 276 | 402 | 69% |
 | `inference/evaluation` | 2 | 3 | 67% |
-| `applications/method` | 239 | 365 | 65% |
+| `computation/development` | 206 | 315 | 65% |
+| `model-selection/theory` | 65 | 100 | 65% |
 | `nonparametric/theory` | 17 | 26 | 65% |
-| `hierarchical/method` | 251 | 394 | 64% |
-| `computation/development` | 193 | 302 | 64% |
-| `model-selection/theory` | 62 | 97 | 64% |
+| `hierarchical/method` | 260 | 405 | 64% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

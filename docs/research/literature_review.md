@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-23  
-**Corpus:** 5,845 papers across 9 categories
+**Generated:** 2026-12-29  
+**Corpus:** 6,165 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Inference & Posterior Estimation | 1544 |
-| 2 | Computational Methods | 1425 |
-| 3 | Bayesian Deep Learning | 1042 |
-| 4 | Model Selection & Averaging | 491 |
-| 5 | Hierarchical & Multilevel Models | 491 |
-| 6 | Applications | 452 |
-| 7 | Bayesian Nonparametrics | 351 |
+| 1 | Inference & Posterior Estimation | 1671 |
+| 2 | Computational Methods | 1482 |
+| 3 | Bayesian Deep Learning | 1097 |
+| 4 | Hierarchical & Multilevel Models | 507 |
+| 5 | Model Selection & Averaging | 500 |
+| 6 | Applications | 491 |
+| 7 | Bayesian Nonparametrics | 368 |
 | 8 | Prior Specification & Elicitation | 39 |
 
 **Time span:** 1972–2026 (median year 2009)
-**Dominant aspects:** Method (4224), Theory (1171), Development (324)
+**Dominant aspects:** Method (4461), Theory (1231), Development (338)
 
 ---
 
@@ -30,13 +30,13 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Priors | 39 | 24 | 7 | +243% | 62% | 2.0 |
-| Hierarchical | 491 | 307 | 111 | +177% | 62% | 25.6 |
-| Computation | 1425 | 867 | 313 | +177% | 61% | 72.2 |
-| Applications | 452 | 283 | 106 | +167% | 63% | 23.6 |
-| Model Selection | 491 | 288 | 111 | +160% | 59% | 24.0 |
-| Nonparametric | 351 | 197 | 82 | +140% | 56% | 16.4 |
-| Inference | 1544 | 811 | 368 | +120% | 52% | 67.6 |
-| Deep Bayesian | 1042 | 473 | 290 | +63% | 45% | 39.4 |
+| Applications | 491 | 321 | 106 | +203% | 65% | 26.8 |
+| Computation | 1482 | 923 | 313 | +195% | 62% | 76.9 |
+| Hierarchical | 507 | 321 | 112 | +187% | 63% | 26.8 |
+| Model Selection | 500 | 297 | 111 | +168% | 59% | 24.8 |
+| Nonparametric | 368 | 214 | 82 | +161% | 58% | 17.8 |
+| Inference | 1671 | 934 | 372 | +151% | 56% | 77.8 |
+| Deep Bayesian | 1097 | 523 | 292 | +79% | 48% | 43.6 |
 | Survey | 10 | 0 | 0 | — | 0% | 0.0 |
 
 ---
@@ -61,7 +61,7 @@
 
 ### Inference & Posterior Estimation (`inference`)
 
-**Corpus size:** 1544 papers
+**Corpus size:** 1671 papers
 
 **Recent papers:**
 
@@ -73,7 +73,7 @@
 
 ### Computational Methods (`computation`)
 
-**Corpus size:** 1425 papers
+**Corpus size:** 1482 papers
 
 **Recent papers:**
 
@@ -85,7 +85,7 @@
 
 ### Bayesian Deep Learning (`deep-bayesian`)
 
-**Corpus size:** 1042 papers
+**Corpus size:** 1097 papers
 
 **Recent papers:**
 
@@ -95,21 +95,9 @@
 
 ---
 
-### Model Selection & Averaging (`model-selection`)
-
-**Corpus size:** 491 papers
-
-**Recent papers:**
-
-- [2026-12] P_hacking — https://doi.org/10.17632/d2g98jd9gs
-- [2026-12] Multichannel ringdown spectroscopy with greybody factors — https://arxiv.org/abs/2612.03836
-- [2026-12] From stellar winds to pair instability: the metallicity-dependent maximum black-hole mass from  — https://arxiv.org/abs/2612.10168
-
----
-
 ### Hierarchical & Multilevel Models (`hierarchical`)
 
-**Corpus size:** 491 papers
+**Corpus size:** 507 papers
 
 **Recent papers:**
 
@@ -119,9 +107,21 @@
 
 ---
 
+### Model Selection & Averaging (`model-selection`)
+
+**Corpus size:** 500 papers
+
+**Recent papers:**
+
+- [2026-12] P_hacking — https://doi.org/10.17632/d2g98jd9gs
+- [2026-12] Multichannel ringdown spectroscopy with greybody factors — https://arxiv.org/abs/2612.03836
+- [2026-12] From stellar winds to pair instability: the metallicity-dependent maximum black-hole mass from  — https://arxiv.org/abs/2612.10168
+
+---
+
 ### Applications (`applications`)
 
-**Corpus size:** 452 papers
+**Corpus size:** 491 papers
 
 **Recent papers:**
 
@@ -133,7 +133,7 @@
 
 ### Bayesian Nonparametrics (`nonparametric`)
 
-**Corpus size:** 351 papers
+**Corpus size:** 368 papers
 
 **Recent papers:**
 

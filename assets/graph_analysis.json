@@ -3,120 +3,121 @@
   {
    "id": "applications",
    "name": "Applications",
-   "count": 452,
+   "count": 491,
    "trajectory": {
     "2023": 12,
-    "2024": 55,
+    "2024": 56,
     "2025": 107,
-    "2026": 278
+    "2026": 316
    },
    "momentum": {
     "id": "applications",
     "name": "Applications",
-    "total": 452,
-    "recent": 283,
+    "total": 491,
+    "recent": 321,
     "prior": 106,
-    "growth_pct": 167.0,
-    "recent_share": 0.626,
-    "papers_per_month": 23.6,
-    "score": 229.6
+    "growth_pct": 202.8,
+    "recent_share": 0.654,
+    "papers_per_month": 26.8,
+    "score": 268.2
    }
   },
   {
    "id": "computation",
    "name": "Computational Methods",
-   "count": 1425,
+   "count": 1482,
    "trajectory": {
     "2023": 67,
-    "2024": 193,
+    "2024": 194,
     "2025": 330,
-    "2026": 835
+    "2026": 891
    },
    "momentum": {
     "id": "computation",
     "name": "Computation",
-    "total": 1425,
-    "recent": 867,
+    "total": 1482,
+    "recent": 923,
     "prior": 313,
-    "growth_pct": 177.0,
-    "recent_share": 0.608,
-    "papers_per_month": 72.2,
-    "score": 237.8
+    "growth_pct": 194.9,
+    "recent_share": 0.623,
+    "papers_per_month": 76.9,
+    "score": 257.2
    }
   },
   {
    "id": "deep-bayesian",
    "name": "Bayesian Deep Learning",
-   "count": 1042,
+   "count": 1097,
    "trajectory": {
     "2023": 69,
-    "2024": 228,
-    "2025": 302,
-    "2026": 443
+    "2024": 231,
+    "2025": 306,
+    "2026": 491
    },
    "momentum": {
     "id": "deep-bayesian",
     "name": "Deep Bayesian",
-    "total": 1042,
-    "recent": 473,
-    "prior": 290,
-    "growth_pct": 63.1,
-    "recent_share": 0.454,
-    "papers_per_month": 39.4,
-    "score": 108.5
+    "total": 1097,
+    "recent": 523,
+    "prior": 292,
+    "growth_pct": 79.1,
+    "recent_share": 0.477,
+    "papers_per_month": 43.6,
+    "score": 126.8
    }
   },
   {
    "id": "hierarchical",
    "name": "Hierarchical & Multilevel Models",
-   "count": 491,
+   "count": 507,
    "trajectory": {
     "2006": 1,
+    "2010": 1,
     "2018": 1,
     "2019": 2,
     "2023": 17,
     "2024": 55,
-    "2025": 124,
-    "2026": 291
+    "2025": 125,
+    "2026": 305
    },
    "momentum": {
     "id": "hierarchical",
     "name": "Hierarchical",
-    "total": 491,
-    "recent": 307,
-    "prior": 111,
-    "growth_pct": 176.6,
-    "recent_share": 0.625,
-    "papers_per_month": 25.6,
-    "score": 239.1
+    "total": 507,
+    "recent": 321,
+    "prior": 112,
+    "growth_pct": 186.6,
+    "recent_share": 0.633,
+    "papers_per_month": 26.8,
+    "score": 249.9
    }
   },
   {
    "id": "inference",
    "name": "Inference & Posterior Estimation",
-   "count": 1544,
+   "count": 1671,
    "trajectory": {
     "2023": 82,
     "2024": 304,
-    "2025": 382,
-    "2026": 776
+    "2025": 386,
+    "2026": 899
    },
    "momentum": {
     "id": "inference",
     "name": "Inference",
-    "total": 1544,
-    "recent": 811,
-    "prior": 368,
-    "growth_pct": 120.4,
-    "recent_share": 0.525,
-    "papers_per_month": 67.6,
-    "score": 172.9
+    "total": 1671,
+    "recent": 934,
+    "prior": 372,
+    "growth_pct": 151.1,
+    "recent_share": 0.559,
+    "papers_per_month": 77.8,
+    "score": 207.0
    }
   },
   {
    "id": "model-selection",
    "name": "Model Selection & Averaging",
-   "count": 491,
+   "count": 500,
    "trajectory": {
     "1987": 1,
     "1996": 1,
@@ -131,40 +132,40 @@
     "2023": 19,
     "2024": 66,
     "2025": 122,
-    "2026": 274
+    "2026": 283
    },
    "momentum": {
     "id": "model-selection",
     "name": "Model Selection",
-    "total": 491,
-    "recent": 288,
+    "total": 500,
+    "recent": 297,
     "prior": 111,
-    "growth_pct": 159.5,
-    "recent_share": 0.587,
-    "papers_per_month": 24.0,
-    "score": 218.2
+    "growth_pct": 167.6,
+    "recent_share": 0.594,
+    "papers_per_month": 24.8,
+    "score": 227.0
    }
   },
   {
    "id": "nonparametric",
    "name": "Bayesian Nonparametrics",
-   "count": 351,
+   "count": 368,
    "trajectory": {
     "2023": 19,
     "2024": 58,
     "2025": 92,
-    "2026": 182
+    "2026": 199
    },
    "momentum": {
     "id": "nonparametric",
     "name": "Nonparametric",
-    "total": 351,
-    "recent": 197,
+    "total": 368,
+    "recent": 214,
     "prior": 82,
-    "growth_pct": 140.2,
-    "recent_share": 0.561,
-    "papers_per_month": 16.4,
-    "score": 196.3
+    "growth_pct": 161.0,
+    "recent_share": 0.582,
+    "papers_per_month": 17.8,
+    "score": 219.2
    }
   },
   {
@@ -221,17 +222,17 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 47
+   "count": 53
   },
   {
    "id": "development",
    "name": "Development",
-   "count": 324
+   "count": 338
   },
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 24
+   "count": 26
   },
   {
    "id": "experiment",
@@ -241,7 +242,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 4224
+   "count": 4461
   },
   {
    "id": "survey",
@@ -251,12 +252,12 @@
   {
    "id": "systems",
    "name": "Systems",
-   "count": 32
+   "count": 33
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1171
+   "count": 1231
   }
  ],
  "timeline": [
@@ -328,6 +329,11 @@
   [
    "2010-01",
    "model-selection",
+   "method"
+  ],
+  [
+   "2010-05",
+   "hierarchical",
    "method"
   ],
   [
@@ -2538,6 +2544,11 @@
   [
    "2024-02",
    "deep-bayesian",
+   "method"
+  ],
+  [
+   "2024-02",
+   "deep-bayesian",
    "theory"
   ],
   [
@@ -3052,6 +3063,11 @@
   ],
   [
    "2024-04",
+   "applications",
+   "theory"
+  ],
+  [
+   "2024-04",
    "computation",
    "development"
   ],
@@ -3428,6 +3444,11 @@
   [
    "2024-05",
    "computation",
+   "method"
+  ],
+  [
+   "2024-05",
+   "deep-bayesian",
    "method"
   ],
   [
@@ -5172,8 +5193,18 @@
   ],
   [
    "2024-09",
+   "computation",
+   "theory"
+  ],
+  [
+   "2024-09",
    "deep-bayesian",
    "application"
+  ],
+  [
+   "2024-09",
+   "deep-bayesian",
+   "method"
   ],
   [
    "2024-09",
@@ -6978,7 +7009,17 @@
   [
    "2025-01",
    "deep-bayesian",
+   "method"
+  ],
+  [
+   "2025-01",
+   "deep-bayesian",
    "survey"
+  ],
+  [
+   "2025-01",
+   "deep-bayesian",
+   "theory"
   ],
   [
    "2025-01",
@@ -7113,7 +7154,7 @@
   [
    "2025-01",
    "hierarchical",
-   "theory"
+   "method"
   ],
   [
    "2025-01",
@@ -7129,6 +7170,16 @@
    "2025-01",
    "hierarchical",
    "theory"
+  ],
+  [
+   "2025-01",
+   "hierarchical",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "inference",
+   "method"
   ],
   [
    "2025-01",
@@ -10238,6 +10289,11 @@
   [
    "2025-07",
    "inference",
+   "systems"
+  ],
+  [
+   "2025-07",
+   "inference",
    "theory"
   ],
   [
@@ -10777,6 +10833,11 @@
   ],
   [
    "2025-08",
+   "inference",
+   "theory"
+  ],
+  [
+   "2025-08",
    "model-selection",
    "method"
   ],
@@ -12079,6 +12140,11 @@
    "2025-10",
    "inference",
    "development"
+  ],
+  [
+   "2025-10",
+   "inference",
+   "method"
   ],
   [
    "2025-10",
@@ -13423,6 +13489,16 @@
   [
    "2025-12",
    "deep-bayesian",
+   "evaluation"
+  ],
+  [
+   "2025-12",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2025-12",
+   "deep-bayesian",
    "method"
   ],
   [
@@ -14283,6 +14359,11 @@
   [
    "2026-01",
    "computation",
+   "method"
+  ],
+  [
+   "2026-01",
+   "computation",
    "theory"
   ],
   [
@@ -14329,6 +14410,16 @@
    "2026-01",
    "deep-bayesian",
    "evaluation"
+  ],
+  [
+   "2026-01",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-01",
+   "deep-bayesian",
+   "method"
   ],
   [
    "2026-01",
@@ -14788,6 +14879,11 @@
   [
    "2026-01",
    "inference",
+   "method"
+  ],
+  [
+   "2026-01",
+   "inference",
    "systems"
   ],
   [
@@ -16209,6 +16305,11 @@
    "2026-03",
    "computation",
    "evaluation"
+  ],
+  [
+   "2026-03",
+   "computation",
+   "method"
   ],
   [
    "2026-03",
@@ -17988,6 +18089,11 @@
   [
    "2026-04",
    "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-04",
+   "deep-bayesian",
    "theory"
   ],
   [
@@ -19308,6 +19414,11 @@
   [
    "2026-05",
    "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-05",
+   "deep-bayesian",
    "theory"
   ],
   [
@@ -19349,6 +19460,11 @@
    "2026-05",
    "hierarchical",
    "application"
+  ],
+  [
+   "2026-05",
+   "hierarchical",
+   "method"
   ],
   [
    "2026-05",
@@ -19829,6 +19945,11 @@
    "2026-05",
    "model-selection",
    "application"
+  ],
+  [
+   "2026-05",
+   "model-selection",
+   "method"
   ],
   [
    "2026-05",
@@ -21128,6 +21249,11 @@
   [
    "2026-06",
    "inference",
+   "method"
+  ],
+  [
+   "2026-06",
+   "inference",
    "theory"
   ],
   [
@@ -21387,6 +21513,11 @@
   ],
   [
    "2026-06",
+   "model-selection",
+   "theory"
+  ],
+  [
+   "2026-06",
    "nonparametric",
    "method"
   ],
@@ -21619,6 +21750,11 @@
    "2026-07",
    "applications",
    "method"
+  ],
+  [
+   "2026-07",
+   "applications",
+   "theory"
   ],
   [
    "2026-07",
@@ -22527,6 +22663,11 @@
   ],
   [
    "2026-07",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-07",
    "model-selection",
    "method"
   ],
@@ -23533,6 +23674,11 @@
   [
    "2026-08",
    "inference",
+   "method"
+  ],
+  [
+   "2026-08",
+   "inference",
    "theory"
   ],
   [
@@ -24003,7 +24149,12 @@
   [
    "2026-09",
    "applications",
-   "theory"
+   "method"
+  ],
+  [
+   "2026-09",
+   "applications",
+   "method"
   ],
   [
    "2026-09",
@@ -24022,8 +24173,8 @@
   ],
   [
    "2026-09",
-   "computation",
-   "development"
+   "applications",
+   "theory"
   ],
   [
    "2026-09",
@@ -24164,6 +24315,36 @@
    "2026-09",
    "computation",
    "development"
+  ],
+  [
+   "2026-09",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-09",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "computation",
+   "method"
   ],
   [
    "2026-09",
@@ -24504,6 +24685,11 @@
    "2026-09",
    "computation",
    "theory"
+  ],
+  [
+   "2026-09",
+   "deep-bayesian",
+   "method"
   ],
   [
    "2026-09",
@@ -24899,6 +25085,21 @@
    "2026-09",
    "hierarchical",
    "theory"
+  ],
+  [
+   "2026-09",
+   "hierarchical",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-09",
+   "inference",
+   "method"
   ],
   [
    "2026-09",
@@ -25458,6 +25659,16 @@
   [
    "2026-09",
    "model-selection",
+   "method"
+  ],
+  [
+   "2026-09",
+   "model-selection",
+   "method"
+  ],
+  [
+   "2026-09",
+   "model-selection",
    "theory"
   ],
   [
@@ -25783,6 +25994,71 @@
   [
    "2026-10",
    "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-10",
+   "applications",
    "theory"
   ],
   [
@@ -25919,6 +26195,61 @@
    "2026-10",
    "computation",
    "development"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "computation",
+   "method"
   ],
   [
    "2026-10",
@@ -26457,6 +26788,81 @@
   ],
   [
    "2026-10",
+   "computation",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-10",
    "deep-bayesian",
    "method"
   ],
@@ -26792,6 +27198,41 @@
   ],
   [
    "2026-10",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "hierarchical",
+   "method"
+  ],
+  [
+   "2026-10",
    "hierarchical",
    "method"
   ],
@@ -26914,6 +27355,16 @@
    "2026-10",
    "hierarchical",
    "theory"
+  ],
+  [
+   "2026-10",
+   "hierarchical",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "application"
   ],
   [
    "2026-10",
@@ -27363,6 +27814,171 @@
   [
    "2026-10",
    "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-10",
+   "inference",
    "systems"
   ],
   [
@@ -27492,6 +28108,66 @@
   ],
   [
    "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "model-selection",
+   "method"
+  ],
+  [
+   "2026-10",
    "model-selection",
    "method"
   ],
@@ -27632,8 +28308,13 @@
   ],
   [
    "2026-10",
-   "nonparametric",
-   "method"
+   "model-selection",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "model-selection",
+   "theory"
   ],
   [
    "2026-10",
@@ -27721,6 +28402,116 @@
    "method"
   ],
   [
+   "2026-10",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-10",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-10",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "method"
+  ],
+  [
    "2026-11",
    "applications",
    "method"
@@ -27934,6 +28725,161 @@
    "2026-11",
    "computation",
    "development"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "method"
   ],
   [
    "2026-11",
@@ -28199,6 +29145,21 @@
    "2026-11",
    "computation",
    "theory"
+  ],
+  [
+   "2026-11",
+   "computation",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "application"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "application"
   ],
   [
    "2026-11",
@@ -28378,12 +29339,132 @@
   [
    "2026-11",
    "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
    "theory"
   ],
   [
    "2026-11",
    "deep-bayesian",
    "theory"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "deep-bayesian",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hierarchical",
+   "method"
+  ],
+  [
+   "2026-11",
+   "hierarchical",
+   "method"
+  ],
+  [
+   "2026-11",
+   "hierarchical",
+   "method"
+  ],
+  [
+   "2026-11",
+   "hierarchical",
+   "method"
+  ],
+  [
+   "2026-11",
+   "hierarchical",
+   "method"
   ],
   [
    "2026-11",
@@ -28472,6 +29553,36 @@
   ],
   [
    "2026-11",
+   "hierarchical",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hierarchical",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "application"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "application"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "application"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "development"
+  ],
+  [
+   "2026-11",
    "inference",
    "development"
   ],
@@ -28788,6 +29899,276 @@
   [
    "2026-11",
    "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "inference",
    "theory"
   ],
   [
@@ -29093,7 +30474,12 @@
   [
    "2026-11",
    "model-selection",
-   "theory"
+   "method"
+  ],
+  [
+   "2026-11",
+   "model-selection",
+   "method"
   ],
   [
    "2026-11",
@@ -29119,6 +30505,76 @@
    "2026-11",
    "model-selection",
    "theory"
+  ],
+  [
+   "2026-11",
+   "model-selection",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-11",
+   "nonparametric",
+   "method"
   ],
   [
    "2026-11",
@@ -29213,7 +30669,17 @@
   [
    "2026-12",
    "applications",
-   "theory"
+   "method"
+  ],
+  [
+   "2026-12",
+   "applications",
+   "method"
+  ],
+  [
+   "2026-12",
+   "applications",
+   "method"
   ],
   [
    "2026-12",
@@ -29224,6 +30690,26 @@
    "2026-12",
    "applications",
    "theory"
+  ],
+  [
+   "2026-12",
+   "applications",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-12",
+   "computation",
+   "development"
+  ],
+  [
+   "2026-12",
+   "computation",
+   "development"
   ],
   [
    "2026-12",
@@ -29263,7 +30749,12 @@
   [
    "2026-12",
    "computation",
-   "theory"
+   "method"
+  ],
+  [
+   "2026-12",
+   "computation",
+   "method"
   ],
   [
    "2026-12",
@@ -29282,8 +30773,8 @@
   ],
   [
    "2026-12",
-   "deep-bayesian",
-   "method"
+   "computation",
+   "theory"
   ],
   [
    "2026-12",
@@ -29309,6 +30800,21 @@
    "2026-12",
    "deep-bayesian",
    "method"
+  ],
+  [
+   "2026-12",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-12",
+   "deep-bayesian",
+   "method"
+  ],
+  [
+   "2026-12",
+   "deep-bayesian",
+   "theory"
   ],
   [
    "2026-12",
@@ -29319,6 +30825,21 @@
    "2026-12",
    "hierarchical",
    "application"
+  ],
+  [
+   "2026-12",
+   "hierarchical",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "hierarchical",
+   "method"
+  ],
+  [
+   "2026-12",
+   "hierarchical",
+   "method"
   ],
   [
    "2026-12",
@@ -29428,6 +30949,76 @@
   [
    "2026-12",
    "inference",
+   "method"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "method"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "inference",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "inference",
    "theory"
   ],
   [
@@ -29464,6 +31055,16 @@
    "2026-12",
    "model-selection",
    "theory"
+  ],
+  [
+   "2026-12",
+   "nonparametric",
+   "method"
+  ],
+  [
+   "2026-12",
+   "nonparametric",
+   "method"
   ],
   [
    "2026-12",
@@ -29493,31 +31094,35 @@
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 110
+   "papers": 121
   },
   {
    "name": "SSRN Electronic Journal",
-   "papers": 34
+   "papers": 35
+  },
+  {
+   "name": "arXiv",
+   "papers": 28
   },
   {
    "name": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "papers": 25
+   "papers": 26
+  },
+  {
+   "name": "Physical review. D/Physical review. D.",
+   "papers": 26
   },
   {
    "name": "Mathematics",
    "papers": 24
   },
   {
-   "name": "Physical review. D/Physical review. D.",
-   "papers": 23
+   "name": "Research Square",
+   "papers": 24
   },
   {
    "name": "Scientific Reports",
    "papers": 22
-  },
-  {
-   "name": "Research Square",
-   "papers": 21
   },
   {
    "name": "Reliability Engineering & System Safety",
@@ -29532,99 +31137,95 @@
    "papers": 17
   },
   {
-   "name": "arXiv",
-   "papers": 17
+   "name": "Mechanical Systems and Signal Processing",
+   "papers": 16
   },
   {
    "name": "Open MIND",
    "papers": 16
   },
   {
-   "name": "Mechanical Systems and Signal Processing",
-   "papers": 15
-  },
-  {
    "name": "Preprints.org",
-   "papers": 13
+   "papers": 14
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "evidence lower bound",
-   "recent": 27,
-   "total": 42,
+   "recent": 30,
+   "total": 45,
    "burst_score": 1.16,
-   "recent_share": 0.0083
+   "recent_share": 0.0084
   },
   {
    "keyword": "posterior approximation",
-   "recent": 51,
-   "total": 86,
+   "recent": 56,
+   "total": 91,
    "burst_score": 1.07,
    "recent_share": 0.0157
   },
   {
    "keyword": "prior",
-   "recent": 971,
-   "total": 1668,
-   "burst_score": 1.05,
-   "recent_share": 0.2988
+   "recent": 1062,
+   "total": 1763,
+   "burst_score": 1.04,
+   "recent_share": 0.2986
   },
   {
    "keyword": "posterior",
-   "recent": 1320,
-   "total": 2331,
+   "recent": 1460,
+   "total": 2477,
    "burst_score": 1.02,
-   "recent_share": 0.4062
+   "recent_share": 0.4105
   },
   {
    "keyword": "uncertainty quantification",
-   "recent": 387,
-   "total": 707,
+   "recent": 424,
+   "total": 747,
    "burst_score": 0.98,
-   "recent_share": 0.1191
-  },
-  {
-   "keyword": "model selection",
-   "recent": 138,
-   "total": 255,
-   "burst_score": 0.97,
-   "recent_share": 0.0425
+   "recent_share": 0.1192
   },
   {
    "keyword": "hierarchical model",
-   "recent": 93,
-   "total": 172,
-   "burst_score": 0.97,
-   "recent_share": 0.0286
+   "recent": 98,
+   "total": 178,
+   "burst_score": 0.95,
+   "recent_share": 0.0276
+  },
+  {
+   "keyword": "model selection",
+   "recent": 140,
+   "total": 257,
+   "burst_score": 0.94,
+   "recent_share": 0.0394
   },
   {
    "keyword": "normalizing flow",
-   "recent": 43,
-   "total": 92,
-   "burst_score": 0.84,
+   "recent": 47,
+   "total": 96,
+   "burst_score": 0.85,
    "recent_share": 0.0132
   },
   {
    "keyword": "variational inference",
-   "recent": 234,
-   "total": 524,
-   "burst_score": 0.8,
-   "recent_share": 0.072
+   "recent": 241,
+   "total": 534,
+   "burst_score": 0.78,
+   "recent_share": 0.0678
   },
   {
    "keyword": "conjugate prior",
-   "recent": 12,
-   "total": 32,
-   "burst_score": 0.67,
+   "recent": 13,
+   "total": 33,
+   "burst_score": 0.68,
    "recent_share": 0.0037
   },
   {
    "keyword": "probabilistic programming",
    "recent": 20,
    "total": 58,
-   "burst_score": 0.62,
-   "recent_share": 0.0062
+   "burst_score": 0.6,
+   "recent_share": 0.0056
   }
  ]
 }
