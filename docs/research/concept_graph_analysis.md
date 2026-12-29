@@ -1,18 +1,18 @@
 # Concept Graph Analysis
 
-**Generated:** 154 nodes, 2250 edges, 1 components, 1 communities (modularity -298.642). Edges = co-occurrence.
+**Generated:** 154 nodes, 2256 edges, 1 components, 1 communities (modularity -297.776). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.0917, degree 119, df 2473
-- **Bayesian inference** — PR 0.0525, degree 104, df 1421
-- **Computational Methods** — PR 0.0496, degree 98, df 1481
-- **Inference & Posterior Estimation** — PR 0.0453, degree 96, df 1669
-- **Markov chain Monte Carlo** — PR 0.0411, degree 96, df 1020
-- **likelihood** — PR 0.0348, degree 100, df 839
-- **MCMC** — PR 0.0308, degree 95, df 651
-- **uncertainty quantification** — PR 0.0306, degree 88, df 744
-- **Bayesian Deep Learning** — PR 0.0284, degree 75, df 1097
+- **framework** — PR 0.0916, degree 119, df 2473
+- **Bayesian inference** — PR 0.0525, degree 104, df 1422
+- **Computational Methods** — PR 0.0496, degree 98, df 1482
+- **Inference & Posterior Estimation** — PR 0.0454, degree 96, df 1671
+- **Markov chain Monte Carlo** — PR 0.0412, degree 96, df 1021
+- **likelihood** — PR 0.0349, degree 100, df 840
+- **MCMC** — PR 0.0308, degree 95, df 652
+- **uncertainty quantification** — PR 0.0305, degree 88, df 744
+- **Bayesian Deep Learning** — PR 0.0283, degree 75, df 1097
 - **variational inference** — PR 0.0229, degree 74, df 531
 - **evidence** — PR 0.0229, degree 91, df 551
 - **dataset** — PR 0.0226, degree 94, df 506
@@ -33,12 +33,12 @@
 ## Bridge edges (high edge-betweenness)
 
 - Bayesian optimization ↔ multi-armed bandit (weight 2, EB 127.0)
-- framework ↔ TensorFlow Probability (weight 2, EB 127.0)
 - informative prior ↔ weakly informative prior (weight 3, EB 127.0)
+- framework ↔ TensorFlow Probability (weight 2, EB 127.0)
 - framework ↔ coarse-to-fine (weight 3, EB 77.5)
 - framework ↔ sufficiency (weight 3, EB 74.1714)
 - framework ↔ contextual bandit (weight 2, EB 69.3444)
-- review ↔ Surveys & Tutorials (weight 3, EB 68.3598)
+- review ↔ Surveys & Tutorials (weight 3, EB 68.3511)
 - Bayesian inference ↔ rstanarm (weight 2, EB 67.2828)
 - Computational Methods ↔ Indian buffet process (weight 2, EB 64.5206)
 - MCMC ↔ Indian buffet process (weight 2, EB 62.4794)
