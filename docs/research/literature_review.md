@@ -1,6 +1,6 @@
 # Literature Review
 
-**Generated:** 2026-12-31  
+**Generated:** 2027-01-01  
 **Corpus:** 6,165 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
@@ -30,13 +30,13 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Priors | 39 | 24 | 7 | +243% | 62% | 2.0 |
-| Applications | 491 | 321 | 106 | +203% | 65% | 26.8 |
-| Computation | 1482 | 923 | 313 | +195% | 62% | 76.9 |
-| Hierarchical | 507 | 321 | 112 | +187% | 63% | 26.8 |
-| Model Selection | 500 | 297 | 111 | +168% | 59% | 24.8 |
-| Nonparametric | 368 | 214 | 82 | +161% | 58% | 17.8 |
-| Inference | 1671 | 934 | 372 | +151% | 56% | 77.8 |
-| Deep Bayesian | 1097 | 523 | 292 | +79% | 48% | 43.6 |
+| Applications | 491 | 316 | 107 | +195% | 64% | 26.3 |
+| Computation | 1482 | 891 | 330 | +170% | 60% | 74.2 |
+| Hierarchical | 507 | 305 | 125 | +144% | 60% | 25.4 |
+| Model Selection | 500 | 283 | 122 | +132% | 57% | 23.6 |
+| Inference | 1671 | 899 | 386 | +133% | 54% | 74.9 |
+| Nonparametric | 368 | 199 | 92 | +116% | 54% | 16.6 |
+| Deep Bayesian | 1097 | 491 | 306 | +60% | 45% | 40.9 |
 | Survey | 10 | 0 | 0 | — | 0% | 0.0 |
 
 ---

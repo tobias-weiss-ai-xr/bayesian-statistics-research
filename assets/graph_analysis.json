@@ -14,12 +14,12 @@
     "id": "applications",
     "name": "Applications",
     "total": 491,
-    "recent": 321,
-    "prior": 106,
-    "growth_pct": 202.8,
-    "recent_share": 0.654,
-    "papers_per_month": 26.8,
-    "score": 268.2
+    "recent": 316,
+    "prior": 107,
+    "growth_pct": 195.3,
+    "recent_share": 0.644,
+    "papers_per_month": 26.3,
+    "score": 259.7
    }
   },
   {
@@ -36,12 +36,12 @@
     "id": "computation",
     "name": "Computation",
     "total": 1482,
-    "recent": 923,
-    "prior": 313,
-    "growth_pct": 194.9,
-    "recent_share": 0.623,
-    "papers_per_month": 76.9,
-    "score": 257.2
+    "recent": 891,
+    "prior": 330,
+    "growth_pct": 170.0,
+    "recent_share": 0.601,
+    "papers_per_month": 74.2,
+    "score": 230.1
    }
   },
   {
@@ -58,12 +58,12 @@
     "id": "deep-bayesian",
     "name": "Deep Bayesian",
     "total": 1097,
-    "recent": 523,
-    "prior": 292,
-    "growth_pct": 79.1,
-    "recent_share": 0.477,
-    "papers_per_month": 43.6,
-    "score": 126.8
+    "recent": 491,
+    "prior": 306,
+    "growth_pct": 60.5,
+    "recent_share": 0.448,
+    "papers_per_month": 40.9,
+    "score": 105.3
    }
   },
   {
@@ -84,12 +84,12 @@
     "id": "hierarchical",
     "name": "Hierarchical",
     "total": 507,
-    "recent": 321,
-    "prior": 112,
-    "growth_pct": 186.6,
-    "recent_share": 0.633,
-    "papers_per_month": 26.8,
-    "score": 249.9
+    "recent": 305,
+    "prior": 125,
+    "growth_pct": 144.0,
+    "recent_share": 0.602,
+    "papers_per_month": 25.4,
+    "score": 204.2
    }
   },
   {
@@ -106,12 +106,12 @@
     "id": "inference",
     "name": "Inference",
     "total": 1671,
-    "recent": 934,
-    "prior": 372,
-    "growth_pct": 151.1,
-    "recent_share": 0.559,
-    "papers_per_month": 77.8,
-    "score": 207.0
+    "recent": 899,
+    "prior": 386,
+    "growth_pct": 132.9,
+    "recent_share": 0.538,
+    "papers_per_month": 74.9,
+    "score": 186.7
    }
   },
   {
@@ -138,12 +138,12 @@
     "id": "model-selection",
     "name": "Model Selection",
     "total": 500,
-    "recent": 297,
-    "prior": 111,
-    "growth_pct": 167.6,
-    "recent_share": 0.594,
-    "papers_per_month": 24.8,
-    "score": 227.0
+    "recent": 283,
+    "prior": 122,
+    "growth_pct": 132.0,
+    "recent_share": 0.566,
+    "papers_per_month": 23.6,
+    "score": 188.6
    }
   },
   {
@@ -160,12 +160,12 @@
     "id": "nonparametric",
     "name": "Nonparametric",
     "total": 368,
-    "recent": 214,
-    "prior": 82,
-    "growth_pct": 161.0,
-    "recent_share": 0.582,
-    "papers_per_month": 17.8,
-    "score": 219.2
+    "recent": 199,
+    "prior": 92,
+    "growth_pct": 116.3,
+    "recent_share": 0.541,
+    "papers_per_month": 16.6,
+    "score": 170.4
    }
   },
   {
@@ -31154,77 +31154,77 @@
    "keyword": "evidence lower bound",
    "recent": 30,
    "total": 45,
-   "burst_score": 1.16,
-   "recent_share": 0.0084
+   "burst_score": 1.21,
+   "recent_share": 0.0088
   },
   {
    "keyword": "posterior approximation",
-   "recent": 56,
+   "recent": 55,
    "total": 91,
-   "burst_score": 1.07,
-   "recent_share": 0.0157
+   "burst_score": 1.09,
+   "recent_share": 0.0161
   },
   {
    "keyword": "prior",
-   "recent": 1062,
+   "recent": 1017,
    "total": 1763,
    "burst_score": 1.04,
-   "recent_share": 0.2986
+   "recent_share": 0.2984
   },
   {
    "keyword": "posterior",
-   "recent": 1460,
+   "recent": 1399,
    "total": 2477,
    "burst_score": 1.02,
    "recent_share": 0.4105
   },
   {
    "keyword": "uncertainty quantification",
-   "recent": 424,
+   "recent": 392,
    "total": 747,
-   "burst_score": 0.98,
-   "recent_share": 0.1192
+   "burst_score": 0.95,
+   "recent_share": 0.115
   },
   {
    "keyword": "hierarchical model",
-   "recent": 98,
+   "recent": 93,
    "total": 178,
    "burst_score": 0.95,
-   "recent_share": 0.0276
+   "recent_share": 0.0273
   },
   {
    "keyword": "model selection",
-   "recent": 140,
+   "recent": 131,
    "total": 257,
-   "burst_score": 0.94,
-   "recent_share": 0.0394
+   "burst_score": 0.92,
+   "recent_share": 0.0384
   },
   {
    "keyword": "normalizing flow",
-   "recent": 47,
+   "recent": 46,
    "total": 96,
-   "burst_score": 0.85,
-   "recent_share": 0.0132
+   "burst_score": 0.87,
+   "recent_share": 0.0135
   },
   {
    "keyword": "variational inference",
-   "recent": 241,
+   "recent": 228,
    "total": 534,
-   "burst_score": 0.78,
-   "recent_share": 0.0678
+   "burst_score": 0.77,
+   "recent_share": 0.0669
   },
   {
    "keyword": "conjugate prior",
-   "recent": 13,
+   "recent": 12,
    "total": 33,
-   "burst_score": 0.68,
-   "recent_share": 0.0037
+   "burst_score": 0.66,
+   "recent_share": 0.0035
   },
   {
    "keyword": "probabilistic programming",
-   "recent": 20,
+   "recent": 19,
    "total": 58,
-   "burst_score": 0.6,
+   "burst_score": 0.59,
    "recent_share": 0.0056
   }
  ]
