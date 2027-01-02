@@ -1,40 +1,40 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 154 concepts, 2256 relationships from 6165 papers. Edges = co-occurrence (shared papers).
+**Generated:** 154 concepts, 2260 relationships from 6175 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| framework | curated | 2473 |
-| Inference & Posterior Estimation | taxonomy | 1671 |
-| Computational Methods | taxonomy | 1482 |
-| Bayesian inference | curated | 1422 |
+| framework | curated | 2476 |
+| Inference & Posterior Estimation | taxonomy | 1673 |
+| Computational Methods | taxonomy | 1484 |
+| Bayesian inference | curated | 1424 |
 | Bayesian Deep Learning | taxonomy | 1097 |
-| Markov chain Monte Carlo | curated | 1021 |
-| likelihood | curated | 840 |
-| uncertainty quantification | curated | 744 |
-| MCMC | curated | 652 |
+| Markov chain Monte Carlo | curated | 1023 |
+| likelihood | curated | 842 |
+| uncertainty quantification | curated | 745 |
+| MCMC | curated | 653 |
 | evidence | curated | 551 |
-| variational inference | curated | 531 |
-| Hierarchical & Multilevel Models | taxonomy | 507 |
+| variational inference | curated | 532 |
+| Hierarchical & Multilevel Models | taxonomy | 509 |
 | Bayesian optimization | curated | 507 |
 | dataset | curated | 506 |
-| Model Selection & Averaging | taxonomy | 500 |
+| Model Selection & Averaging | taxonomy | 503 |
 | Applications | taxonomy | 491 |
-| consistent | curated | 451 |
-| posterior distribution | curated | 448 |
+| consistent | curated | 452 |
+| posterior distribution | curated | 450 |
 | calibration | curated | 422 |
-| Gaussian process | curated | 399 |
+| Gaussian process | curated | 400 |
 | benchmark | curated | 376 |
 | Bayesian Nonparametrics | taxonomy | 368 |
 | coverage | curated | 283 |
 | Bayes factor | curated | 269 |
 | sequential Monte Carlo | curated | 259 |
-| model selection | curated | 256 |
+| model selection | curated | 258 |
 | Bayesian neural network | curated | 222 |
 | Bayesian nonparametric | curated | 207 |
-| survey | curated | 186 |
+| survey | curated | 188 |
 | review | curated | 172 |
 | BO | curated | 142 |
 | GP | curated | 139 |
@@ -42,7 +42,7 @@
 | BNN | curated | 138 |
 | dropout | curated | 137 |
 | experiment | curated | 133 |
-| case study | curated | 128 |
+| case study | curated | 129 |
 | Dirichlet process | curated | 125 |
 | epistemic uncertainty | curated | 124 |
 | Hamiltonian Monte Carlo | curated | 120 |
@@ -51,30 +51,30 @@
 
 ### framework
 
-- Bayesian inference — 686 shared paper(s)
-- Inference & Posterior Estimation — 671 shared paper(s)
-- Computational Methods — 592 shared paper(s)
+- Bayesian inference — 687 shared paper(s)
+- Inference & Posterior Estimation — 672 shared paper(s)
+- Computational Methods — 594 shared paper(s)
 - Bayesian Deep Learning — 451 shared paper(s)
-- Markov chain Monte Carlo — 429 shared paper(s)
-- uncertainty quantification — 410 shared paper(s)
-- likelihood — 349 shared paper(s)
+- Markov chain Monte Carlo — 430 shared paper(s)
+- uncertainty quantification — 411 shared paper(s)
+- likelihood — 350 shared paper(s)
 - MCMC — 295 shared paper(s)
 
 ### Inference & Posterior Estimation
 
-- Bayesian inference — 727 shared paper(s)
-- framework — 671 shared paper(s)
-- likelihood — 341 shared paper(s)
+- Bayesian inference — 729 shared paper(s)
+- framework — 672 shared paper(s)
+- likelihood — 342 shared paper(s)
 - posterior distribution — 236 shared paper(s)
 - Markov chain Monte Carlo — 203 shared paper(s)
-- uncertainty quantification — 188 shared paper(s)
+- uncertainty quantification — 189 shared paper(s)
 - MCMC — 147 shared paper(s)
 - calibration — 126 shared paper(s)
 
 ### Computational Methods
 
-- Markov chain Monte Carlo — 720 shared paper(s)
-- framework — 592 shared paper(s)
+- Markov chain Monte Carlo — 721 shared paper(s)
+- framework — 594 shared paper(s)
 - MCMC — 400 shared paper(s)
 - variational inference — 343 shared paper(s)
 - Bayesian inference — 342 shared paper(s)
@@ -84,14 +84,14 @@
 
 ### Bayesian inference
 
-- Inference & Posterior Estimation — 727 shared paper(s)
-- framework — 686 shared paper(s)
+- Inference & Posterior Estimation — 729 shared paper(s)
+- framework — 687 shared paper(s)
 - Computational Methods — 342 shared paper(s)
 - Markov chain Monte Carlo — 339 shared paper(s)
-- likelihood — 281 shared paper(s)
+- likelihood — 282 shared paper(s)
 - MCMC — 241 shared paper(s)
 - posterior distribution — 206 shared paper(s)
-- uncertainty quantification — 203 shared paper(s)
+- uncertainty quantification — 204 shared paper(s)
 
 ### Bayesian Deep Learning
 
@@ -106,36 +106,36 @@
 
 ### Markov chain Monte Carlo
 
-- Computational Methods — 720 shared paper(s)
+- Computational Methods — 721 shared paper(s)
 - MCMC — 493 shared paper(s)
-- framework — 429 shared paper(s)
+- framework — 430 shared paper(s)
 - Bayesian inference — 339 shared paper(s)
 - Inference & Posterior Estimation — 203 shared paper(s)
 - likelihood — 189 shared paper(s)
 - variational inference — 165 shared paper(s)
-- posterior distribution — 132 shared paper(s)
+- posterior distribution — 133 shared paper(s)
 
 ### likelihood
 
-- framework — 349 shared paper(s)
-- Inference & Posterior Estimation — 341 shared paper(s)
-- Bayesian inference — 281 shared paper(s)
+- framework — 350 shared paper(s)
+- Inference & Posterior Estimation — 342 shared paper(s)
+- Bayesian inference — 282 shared paper(s)
 - Computational Methods — 222 shared paper(s)
 - Markov chain Monte Carlo — 189 shared paper(s)
-- MCMC — 124 shared paper(s)
+- MCMC — 125 shared paper(s)
 - evidence — 110 shared paper(s)
 - posterior distribution — 106 shared paper(s)
 
 ### uncertainty quantification
 
-- framework — 410 shared paper(s)
+- framework — 411 shared paper(s)
 - Bayesian Deep Learning — 325 shared paper(s)
-- Bayesian inference — 203 shared paper(s)
-- Inference & Posterior Estimation — 188 shared paper(s)
+- Bayesian inference — 204 shared paper(s)
+- Inference & Posterior Estimation — 189 shared paper(s)
 - Computational Methods — 143 shared paper(s)
 - calibration — 118 shared paper(s)
 - Markov chain Monte Carlo — 115 shared paper(s)
-- variational inference — 110 shared paper(s)
+- variational inference — 111 shared paper(s)
 
 ### MCMC
 
@@ -144,7 +144,7 @@
 - framework — 295 shared paper(s)
 - Bayesian inference — 241 shared paper(s)
 - Inference & Posterior Estimation — 147 shared paper(s)
-- likelihood — 124 shared paper(s)
+- likelihood — 125 shared paper(s)
 - variational inference — 115 shared paper(s)
 - posterior distribution — 88 shared paper(s)
 
@@ -162,12 +162,12 @@
 ### variational inference
 
 - Computational Methods — 343 shared paper(s)
-- framework — 239 shared paper(s)
+- framework — 240 shared paper(s)
 - Markov chain Monte Carlo — 165 shared paper(s)
-- Bayesian inference — 159 shared paper(s)
+- Bayesian inference — 160 shared paper(s)
 - MCMC — 115 shared paper(s)
-- uncertainty quantification — 110 shared paper(s)
-- Inference & Posterior Estimation — 96 shared paper(s)
+- uncertainty quantification — 111 shared paper(s)
+- Inference & Posterior Estimation — 97 shared paper(s)
 - posterior distribution — 83 shared paper(s)
 
 ### Hierarchical & Multilevel Models
@@ -177,7 +177,7 @@
 - Bayesian inference — 66 shared paper(s)
 - likelihood — 59 shared paper(s)
 - consistent — 59 shared paper(s)
-- survey — 53 shared paper(s)
+- survey — 54 shared paper(s)
 - dataset — 46 shared paper(s)
 - calibration — 31 shared paper(s)
 
@@ -208,9 +208,9 @@
 - Bayes factor — 251 shared paper(s)
 - evidence — 195 shared paper(s)
 - framework — 158 shared paper(s)
-- model selection — 150 shared paper(s)
+- model selection — 151 shared paper(s)
 - consistent — 83 shared paper(s)
-- likelihood — 73 shared paper(s)
+- likelihood — 74 shared paper(s)
 - dataset — 45 shared paper(s)
 - model comparison — 44 shared paper(s)
 
@@ -229,8 +229,8 @@
 
 - framework — 219 shared paper(s)
 - Computational Methods — 117 shared paper(s)
-- Bayesian inference — 107 shared paper(s)
-- Inference & Posterior Estimation — 100 shared paper(s)
+- Bayesian inference — 108 shared paper(s)
+- Inference & Posterior Estimation — 101 shared paper(s)
 - evidence — 89 shared paper(s)
 - Markov chain Monte Carlo — 89 shared paper(s)
 - Model Selection & Averaging — 83 shared paper(s)
@@ -240,9 +240,9 @@
 
 - Inference & Posterior Estimation — 236 shared paper(s)
 - Bayesian inference — 206 shared paper(s)
-- framework — 188 shared paper(s)
-- Markov chain Monte Carlo — 132 shared paper(s)
-- Computational Methods — 124 shared paper(s)
+- framework — 189 shared paper(s)
+- Markov chain Monte Carlo — 133 shared paper(s)
+- Computational Methods — 125 shared paper(s)
 - likelihood — 106 shared paper(s)
 - MCMC — 88 shared paper(s)
 - variational inference — 83 shared paper(s)
@@ -260,7 +260,7 @@
 
 ### Gaussian process
 
-- framework — 180 shared paper(s)
+- framework — 181 shared paper(s)
 - Bayesian Nonparametrics — 172 shared paper(s)
 - Bayesian optimization — 118 shared paper(s)
 - GP — 101 shared paper(s)
