@@ -1153,6 +1153,73 @@
   "venue": "RePEc: Research Papers in Economics"
  },
  {
+  "title": "SHARED HABITATS AND INTERSPECIFIC ASSOCIATIONS AMONG MAJOR SCIAENIDAE SPECIES IN HAIZHOU BAY",
+  "date": "2026-12",
+  "url": "https://doi.org/10.3724/1000-3207.2026.2026.0237",
+  "category": "model-selection",
+  "subcategory": "systems",
+  "authors": [
+   "Huang Bo",
+   "Shi-Shang WAN",
+   "Du-Qing SHEN"
+  ],
+  "abstract": "Elucidating the shared habitats and interspecific association mechanisms of Sciaenidae fish from a multi-species perspective is scientifically important for ecosystem-based fishery resource management and reserve selection. To explore seasonal characteristics in shared habitats and interspecific associations of Sciaenidae fishes in Haizhou Bay, we used bottom trawl survey and environmental monitoring data collected during the spring and autumn from 2013 to 2023. Random Forest (RF), Bayesian Regularized Neural Network (BRNN), and Generalized Additive Model (GAM) were constructed. The optimal model was then employed to analyze the habitat distribution, shared suitable habitats, and interspecific association characteristics of four dominant Sciaenidae species: Larimichthys polyactis, Collichthys lucidus, Johnius belangerii, and Pennahia argentata. It is found that the random forest model has the best fitting effect (R2=0.628\u20140.753) and forecasting performance (RMSE=0.547\u20141.812), and the key factors driving the distribution of Sciaenidae fishes in Haizhou Bay are the bottom water temperature in spring and the water depth in autumn. In terms of spatial distribution, the shared suitable habitats of four species of fish are concentrated in the southwest coastal waters of Haizhou Bay in spring, with a narrow strip distribution, and the shared suitable area accounts for 8.22% of the total area of the studied sea area; in autumn, the shared suitable area is distributed in patches, extending to the northern coast and central sea area of Haizhou Bay, and the area proportion increases to 14.28%. There was a positive correlation among species in spring, and the niche overlap index was 0.58\u20140.96. In autumn, the white croaker was negatively correlated with the other three species, and the other species pairs remained positively correlated, but the intensity decreased. This study provides insights into the spatial distribution and coexistence mechanisms of these four Sciaenidae species in Haizhou Bay, offering a scientific reference for the sustainable utilization and management of fishery resources in the region.",
+  "venue": "Acta Hydrobiologica Sinica"
+ },
+ {
+  "title": "A probabilistic language model for phylogenetic timetrees",
+  "date": "2026-12",
+  "url": "https://doi.org/10.64898/2026.12.22.775426",
+  "category": "model-selection",
+  "subcategory": "method",
+  "authors": [
+   "Chris Jennings-Shaffer",
+   "Ziyue (Cherith) Chen",
+   "Kevin Sung"
+  ],
+  "abstract": "Phylogenetic trees record population and evolutionary dynamics across scales, from B-cell affinity maturation to viral transmission and macroevolutionary diversification. Traditional likelihood-based models face a tradeoff between biological realism and tractability: simple models are too restrictive for complex dynamics, whereas richer models often have intractable likelihoods. Simulation-based inference bypasses analytical likelihoods, yet existing approaches rely on non-sufficient summary statistics or discriminative tree encoders and do not define a normalized, generative probability distribution over the space of unlabeled timetrees. We introduce TimetreeLM, an autoregressive probabilistic language model over unlabeled ranked tree shapes and timetrees. Representing an n-leaf tree bijectively as a forward-in-time sequence of O(n) evolutionary events scales subquadratically to thousands of leaves while extracting training signal from every event in each simulated tree. TimetreeLM models lineage attachment as a residual from the universal neutral law shared by homogeneous branching and coalescent processes. A shape-time factorization separates clock-free branching topology from continuous waiting times inside a single differentiable neural likelihood. We prove that this architecture universally approximates any continuous conditional distribution over unlabeled ranked timetrees. Trained once on forward simulations, TimetreeLM turns any phylogenetic simulator into a fast, differentiable timetree likelihood supporting Bayesian posterior inference, exact Bayes factors, multi-tree likelihood pooling, and likelihood-based diagnostics. On held-out constant-rate birth-death trees, TimetreeLM reproduces exact analytical tree densities to 0.0006 nats per event and approaches the Neyman-Pearson likelihood-ratio ceiling. On viral phylodynamic benchmarks (including a Zurich HIV-1 cluster), it matches fixed-tree Bayesian MCMC while surpassing deep networks trained on 133x more simulations in model selection and across most parameter estimates. Across empirical macroevolutionary radiations, TimetreeLM matches published lineage-heterogeneous MCMC estimates and enables full-tree Bayesian comparison and power analysis for likelihood-free age-dependent speciation models. Heritable rate variation decisively outperforms species-age dependence across 42 bird radiations (both timed and clock-free) and across cetaceans, conifers, and eucalypts in clock-free tree shape. Together, the trained likelihood and its clock-free shape marginal recover non-identifiability ridges via Fisher information analysis, flag clock-calibration artifacts, and map where misspecified branching models fail across tree depth.",
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
+ },
+ {
+  "title": "Reconstructing the global spread of human parechoviruses from integrated bulk sequence and metagenomic samples",
+  "date": "2026-12",
+  "url": "https://doi.org/10.64898/2026.12.15.774218",
+  "category": "model-selection",
+  "subcategory": "method",
+  "authors": [
+   "Hugo Gildardo Castel\u00e1n-S\u00e1nchez",
+   "Lambodhar Damodaran",
+   "Art F. Y. Poon"
+  ],
+  "abstract": "Parechovirus A (PeV-A) viruses cause a wide range of mild respiratory and gastrointestinal illnesses in children, but can also cause severe disease in some individuals. The global distribution and evolutionary history of the major PeV-A genotypes have not yet been fully characterized. We analyzed 1,695 VP1 nucleotide sequences from publicly available datasets, including 75 new sequences reconstructed from metagenomic datasets in the Sequence Read Archive (SRA). Sequences derived from metagenomic samples were distributed throughout the phylogeny and expanded the global distribution of samples, including six new countries. From these data, we inferred time-calibrated phylogenies for genotypes PeV-A1 and PeV-A3 and traced their spread between geographic regions using Bayesian discrete-trait phylogeography. We also used Bayesian stochastic search variable selection (BSSVS) to assess the support for migration rate parameters, followed by sampling-adjusted Bayes factors from tip-state randomization. The 95% highest posterior densities for the time to the most recent common ancestor were 1965 \u2212 1981 for PeV-A1 and 1971 \u2212 1983 for PeV-A3. Europe was the most probable ancestral region for both genotypes; BSSVS identified strong support for a Europe \u2192 East Asia \u2192 North America migration route for PeV-A1, and Europe \u2192 East-Asia and Europe \u2192 North America routes for PeV-A3. After adjusting for sampling imbalance, however, only East Asia \u2192 North America retained support for PeV-A1, and Europe \u2192 North America for PeV-A3. These results indicate that our understanding of the global spread of PeV-A remains limited by the uneven distribution of samples, which can be addressed by expanding support for molecular surveillance programs and retrospective studies in under-represented countries. Impact Statement Human parechoviruses (PeVs) cause respiratory, gastrointestinal, and central nervous system infections, primarily in infants and young children. Although PeVs are distributed worldwide, their evolutionary history is poorly understood due to uneven genomic surveillance. Here, we analyzed 1,695 VP1 sequences, including 75 new sequences reconstructed from publicly available metagenomic data, to study the genetic diversity and geographic spread of PeVs. Our Bayesian phylogeographic analyses of PeV-A1 and PeV-A3 revealed several supported geographic transitions, some of which lost support when re-evaluated under a null model with random allocation of samples to locations. Our study highlights how global disparities in sample collection and sequencing can affect the reconstruction of viral spread, and underscores the value of sampling-aware phylogeographic approaches. We also identify gaps in the current geographic distribution of PeV sequences, which could guide future genomic surveillance of PeVs.",
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
+ },
+ {
+  "title": "Bayesian predictive ensembles for random effects specification uncertainty: Capturing individual heterogeneity in large\u2010scale assessments",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1111/bmsp.70091",
+  "category": "hierarchical",
+  "subcategory": "method",
+  "authors": [
+   "Mingya Huang",
+   "Weicong Lyu"
+  ],
+  "abstract": "Selecting random-effects specifications in multilevel models is challenging when several plausible alternatives exist. Bayesian model averaging (BMA), Bayesian stacking (BS), and Bayesian hierarchical stacking (BHS) combine candidate predictions using weights constrained to sum to one, limiting their ability to accommodate systematic patterns beyond the candidate set. We apply Varying Coefficient Bayesian Additive Regression Trees (VCBART; Deshpande, Bai, Balocchi, Starling, & Weiss, 2026) with an adaptive intercept to address candidate-model inadequacy. VCBART estimates covariate-dependent ensemble weights without a sum-to-one constraint, allowing predictions to vary across student and school characteristics. We compare VCBART with conventional model averaging, model selection, and alternative prediction methods through simulations calibrated to PISA 2018 U.S. mathematics data and an empirical application. Under realistic outcome variability and moderate-to-high between-school heterogeneity, VCBART achieves the lowest out-of-sample RMSE among non-oracle methods, although its narrower prediction intervals exhibit modest undercoverage. In the PISA application, VCBART also achieves the highest predictive accuracy, while its identified adaptive intercept reveals systematic patterns not captured by the candidate models.",
+  "venue": "British Journal of Mathematical and Statistical Psychology"
+ },
+ {
+  "title": "Bayesian Multilevel Modeling of Rural Micro-Hydro Electrification and Gender Disparities in Education: Nepal as a Case Study",
+  "date": "2026-12",
+  "url": "https://doi.org/10.30538/psrp-easl2026.0163",
+  "category": "hierarchical",
+  "subcategory": "method",
+  "authors": [
+   "Jyoti U. Devkota"
+  ],
+  "abstract": "Energy poverty remains an important barrier to educational opportunities for women and girls in developing countries, where reliance on traditional biomass increases household labor burdens and may constrain the time available for educational activities. This study examines patterns of rural electrification and gender disparities in education in Nepal, where electricity generation is predominantly hydropower-based but access to and use of electricity remain spatially unequal. A hierarchical Bayesian multinomial model is proposed to examine changes in household energy-source use and in the distribution of educational fields of study across sexes and census years. Dirichlet priors with Gamma hyperpriors are specified, and the reported posterior computations employ Markov chain Monte Carlo methods combining block Metropolis\u2013Hastings and Gibbs sampling. The 2.5th, 25th, and 97.5th percentiles summarize uncertainty in a posterior distribution when correctly computed; they do not in themselves identify geographically distinct rural or urban populations. The analysis draws on the previously reported survey of 110 households using the Karamdanda Micro Hydro Project (MHP) and on education and energy-related data from Nepal\u2019s National Population and Housing Censuses of 2001, 2011, and 2021. Census-based point estimates indicate substantial changes in household energy use and in the representation of women across educational disciplines. For example, the odds ratio comparing men and women in Engineering relative to Humanities and Social Sciences in Kavre declined from 3.618 in 2011 to 3.203 in 2021. Some of the supplied Bayesian summaries do not satisfy the ordering required for posterior quantiles and are retained transparently as reported simulation values rather than validated uncertainty intervals. The separately observed household and national patterns provide context for investigating the interrelationships between rural electrification, energy consumption, and educational opportunities, but do not establish causal effects or directly measure foundational reading proficiency. The proposed approach illustrates the application of categorical data analysis and Bayesian modeling to data-constrained settings in Nepal and potentially in similar contexts elsewhere in Asia and Africa.",
+  "venue": "Engineering and Applied Science Letters"
+ },
+ {
   "title": "Accelerating reaction network identification via frequency-domain analysis",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.07684",
@@ -7388,6 +7455,20 @@
   ],
   "abstract": "Surrogate-based optimization of amine-impregnated sorbents can favour high-capacity formulations that violate pore-volume constraints, opening a gap between nominal and physically feasible performance. Yet multi-objective Bayesian optimization (MOBO) for direct air capture (DAC) treats formulation search as unconstrained. We encode the pore-filling boundary as an explicit outcome constraint, $c(x) = \\tanh(1 - \\hat\u03c6) - \u03c4$, and use it as a diagnostic instrument on a DOI-traceable benchmark of 618 solid-amine formulations from 43 publications, expanding a public dataset by 27 records. Unconstrained MOBO attains higher nominal capacity ($3.639 \\pm 0.815$ vs. $2.964 \\pm 0.728$ mmol g$^{-1}$, $p = 1.0 \\times 10^{-11}$), but across 100 seeds 63.2% of its Pareto-optimal candidates violate the boundary versus 39.3% under the constraint: unconstrained search is rewarded outside the pore-confined regime. The constraint steers the front to lower loadings (55.8 vs. 65.2 wt%) and larger pores. The boundary is corroborated once apparatus effects are harmonized hierarchically: 77.8% of kinetic variance is between-publication, and pore filling carries a significant kinetic penalty ($p = 0.002$). Standard hypervolume over-credits feasibility-agnostic methods by 13.9-16.1% (vs. 11.1% constrained), and three surrogate-based analyses - the constrained front, a sensible-heat regeneration-energy proxy, and harmonized kinetics - point to a conservative candidate design region at pore filling $\\hat\u03c6 \\approx 0.4-0.5$ (45-55 wt% on high-pore-volume silicas), pending experimental validation. The benchmark and analysis outputs accompany this submission.",
   "venue": ""
+ },
+ {
+  "title": "Bayesian Doppler Scale and Propagation Delay Estimation in Underwater Acoustic Channels",
+  "date": "2026-11",
+  "url": "https://doi.org/10.1109/icet72797.2026.11846672",
+  "category": "inference",
+  "subcategory": "method",
+  "authors": [
+   "Fasih Ahmad",
+   "Saad Zahid",
+   "Shahzad Saleem"
+  ],
+  "abstract": "Orthogonal frequency division multiplexing (OFDM) is a reliable way to realize underwater acoustic communication (UWA). However, its performance severely degrades in the presence of a large multipath effect and Doppler shifts. This paper proposes a Bayesian inference framework for the estimation of Doppler scales and propagation delay in UWA OFDM communication. Bayesian modeling allows one to build a probabilistic model of a given system by capturing the most relevant aspects of the system. Given some data related to the system and assumptions (priors) about how data are generated (likelihood), a model is designed by combining both the data and the assumptions. To evaluate the effectiveness of the proposed Bayesian inference framework, posterior inference is performed using the automatic differentiation variational inference (ADVI) engine yielding full posterior distributions with explicit uncertainty quantification. Trace plots, credible intervals to validate the reliability of the estimation. The model comparison was performed using widely-applicable information criterion (WAIC), and leave-one-out cross validation (LOO-CV). With a posterior predictive RMSE of 1.2 \u00d7 10\u22124, the framework offers improved robustness and interpretability over conventional estimators.",
+  "venue": "International Conference on Emerging Technologies"
  },
  {
   "title": "A \"universal\" supernova efficiency to drive the HI turbulence in nearby star-forming galaxies",
@@ -41608,6 +41689,19 @@
   "venue": "SCIREA Journal of Mathematics"
  },
  {
+  "title": "estimateW: An R Package for Bayesian Estimation of Weight Matrices in Spatial Econometric Panels",
+  "date": "2026-03",
+  "url": "https://www.wifo.ac.at/?p=443327",
+  "category": "priors",
+  "subcategory": "method",
+  "authors": [
+   "Tam\u00e1s Krisztin",
+   "Philipp Piribauer"
+  ],
+  "abstract": "This document introduces the R library estimateW to estimate spatial weight matrices for Bayesian spatial econometric panel models. The approach focuses on spatial weights that are binary prior to row-standardization. However, unlike recent literature our approach requires no strong a priori assumptions on (socio-)economic distances between the spatial units. The estimation approach relies on efficient Bayesian Gibbs sampling techniques and the library supports a variety of the most common spatial econometric panel specifications. estimateW moreover supports to elicit flexible shrinkage priors, which allow to estimate spatial spillovers even in settings where the number of time period is small relative to number of cross-sectional units. An empirical illustration for European NUTS-1 regions demonstrates that the method recovers plausible spatial dependence patterns, interpretable spillover effects, and meaningful clustering in the estimated network structure.",
+  "venue": "RePEc: Research Papers in Economics"
+ },
+ {
   "title": "A closed form solution for Bayesian analysis of a simple linear mixed model",
   "date": "2026-02",
   "url": "https://arxiv.org/abs/2602.10730",
@@ -67500,6 +67594,48 @@
   ],
   "abstract": "This work explores probabilistic deep learning models as offshore farm-wide virtual load sensors, including Bayesian neural networks, Monte Carlo dropout, and deep neural network ensembles. The aim is to develop models offering uncertainty-aware predictions of damage equivalent loads using SCADA and accelerometer data. This study uses the data from a Belgian offshore wind farm's five fleet-leader turbines. After training the neural networks with one year of collected data, these models are deployed to another year, facing out-of-distribution data due to changes in operational conditions. The analysis assesses generalization and uncertainty quantification abilities, providing insights into their strengths and weaknesses. Ultimately, our work supports the industrial adoption of probabilistic deep learning virtual monitoring models, enabling informed asset management decisions with predictions and uncertainty measures.",
   "venue": "UNCECOMP Proceedings"
+ },
+ {
+  "title": "On Consistent Bayesian Inference from Synthetic Data",
+  "date": "2025-01",
+  "url": "https://arxiv.org/abs/2305.16795",
+  "category": "inference",
+  "subcategory": "theory",
+  "authors": [
+   "Ossi R\u00e4is\u00e4",
+   "Joonas J\u00e4lk\u00f6",
+   "Antti Honkela"
+  ],
+  "abstract": "Generating synthetic data, with or without differential privacy, has attracted significant attention as a potential solution to the dilemma between making data easily available, and the privacy of data subjects. Several works have shown that consistency of downstream analyses from synthetic data, including accurate uncertainty estimation, requires accounting for the synthetic data generation. There are very few methods of doing so, most of them for frequentist analysis. In this paper, we study how to perform consistent Bayesian inference from synthetic data. We prove that mixing posterior samples obtained separately from multiple large synthetic data sets converges to the posterior of the downstream analysis under standard regularity conditions when the analyst's model is compatible with the data provider's model. We also present several examples showing how the theory works in practice, and showing how Bayesian inference can fail when the compatibility assumption is not met, or the synthetic data set is not significantly larger than the original.",
+  "venue": "Journal of Machine Learning Research"
+ },
+ {
+  "title": "Scalable and adaptive variational Bayes methods for Hawkes processes",
+  "date": "2025-01",
+  "url": "https://arxiv.org/abs/2212.00293",
+  "category": "computation",
+  "subcategory": "theory",
+  "authors": [
+   "D\u00e9borah Sulem",
+   "Vincent Rivoirard",
+   "Judith Rousseau"
+  ],
+  "abstract": "Hawkes processes are often applied to model dependence and interaction phenomena in multivariate event data sets, such as neuronal spike trains, social interactions, and financial transactions. In the nonparametric setting, learning the temporal dependence structure of Hawkes processes is generally a computationally expensive task, all the more with Bayesian estimation methods. In particular, for generalised nonlinear Hawkes processes, Monte-Carlo Markov Chain methods applied to compute the doubly intractable posterior distribution are not scalable to high-dimensional processes in practice. Recently, efficient algorithms targeting a mean-field variational approximation of the posterior distribution have been proposed. In this work, we first unify existing variational Bayes approaches under a general nonparametric inference framework, and analyse the asymptotic properties of these methods under easily verifiable conditions on the prior, the variational class, and the nonlinear model. Secondly, we propose a novel sparsity-inducing procedure, and derive an adaptive mean-field variational algorithm for the popular sigmoid Hawkes processes. Our algorithm is parallelisable and therefore computationally efficient in high-dimensional setting. Through an extensive set of numerical simulations, we also demonstrate that our procedure is able to adapt to the dimensionality of the parameter of the Hawkes process, and is partially robust to some type of model mis-specification.",
+  "venue": "Journal of Machine Learning Research"
+ },
+ {
+  "title": "Dynamic Bayesian Learning for Spatiotemporal Mechanistic Models",
+  "date": "2025-01",
+  "url": "https://arxiv.org/abs/2208.06528",
+  "category": "computation",
+  "subcategory": "method",
+  "authors": [
+   "Sudipto Banerjee",
+   "Xiang Chen",
+   "Ian Frankenburg"
+  ],
+  "abstract": "We develop an approach for Bayesian learning of spatiotemporal dynamical mechanistic models. Such learning consists of statistical emulation of the mechanistic system that can efficiently interpolate the output of the system from arbitrary inputs. The emulated learner can then be used to train the system from noisy data achieved by melding information from observed data with the emulated mechanistic system. This joint melding of mechanistic systems employ hierarchical state-space models with Gaussian process regression. Assuming the dynamical system is controlled by a finite collection of inputs, Gaussian process regression learns the effect of these parameters through a number of training runs, driving the stochastic innovations of the spatiotemporal state-space component. This enables efficient modeling of the dynamics over space and time. This article details exact inference with analytically accessible posterior distributions in hierarchical matrix-variate Normal and Wishart models in designing the emulator. This step obviates expensive iterative algorithms such as Markov chain Monte Carlo or variational approximations. We also show how emulation is applicable to large-scale emulation by designing a dynamic Bayesian transfer learning framework. Inference on \u03b7 proceeds using Markov chain Monte Carlo as a post-emulation step using the emulator as a regression component. We demonstrate this framework through solving inverse problems arising in the analysis of ordinary and partial nonlinear differential equations and, in addition, to a black-box computer model generating spatiotemporal dynamics across a graphical model.",
+  "venue": "Journal of Machine Learning Research"
  },
  {
   "title": "A Bayesian Inference-Based Method for Uncertainty Analysis in Raman Spectroscopy",

@@ -406,6 +406,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Prelocalization of massive black hole binaries in the millihertz band** *Physical review. D/Physical review. D.* [[paper](https://arxiv.org/abs/2604.24330)]
 - [2026] **Latent Class Concept Bottleneck Models** [[paper](https://arxiv.org/abs/2611.36090v1)]
 - [2026] **Gaussian priors from nonlinear PDEs with the semiclassical approximation** [[paper](https://arxiv.org/abs/2611.33400v1)]
+- [2026] **Bayesian Doppler Scale and Propagation Delay Estimation in Underwater Acoustic Channels** *International Conference on Emerging Technologies* [[paper](https://doi.org/10.1109/icet72797.2026.11846672)]
 - [2026] **A Bayesian machine learning approach to direct and spillover effects in cluster-randomized trials with noncompliance** [[paper](https://arxiv.org/abs/2610.27425)]
 - [2026] **A multi-stage probabilistic framework to estimate gas-fired generator performance during extreme winter weather** [[paper](https://arxiv.org/abs/2610.04368)]
 - [2026] **A perspective note on likelihood approximation and inference for complex simulation models using a chain of aggregated normalizing flows** [[paper](https://arxiv.org/abs/2610.07391)]
@@ -1807,6 +1808,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2025] **Advances in Amortized Bayesian Inference, with Applications to Astronomy** *Deep Blue (University of Michigan)* [[paper](https://hdl.handle.net/2027.42/199062)]
 - [2025] **Uncertainty Estimation in the Aerodynamic Database of ReFEx Using Bayesian Inference** *IAF Space Transportation Solutions and Innovations Symposium* [[paper](https://doi.org/10.52202/083092-0036)]
 - [2025] **Bayesian one- and two-sided inference on the local effective dimension** *Electronic Journal of Statistics* [[paper](https://arxiv.org/abs/2401.15816)]
+- [2025] **On Consistent Bayesian Inference from Synthetic Data** *Journal of Machine Learning Research* [[paper](https://arxiv.org/abs/2305.16795)]
 
 ##### 2024
 
@@ -2902,6 +2904,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2025] **Variational inference for approximate objective priors using neural networks** *Open MIND* [[paper](https://hal.science/hal-05396180v1)]
 - [2025] **ベイズ状態推定および画像生成のための機械学習における革新的なマルコフ連鎖モンテカルロに関する研究** *Institutional Repositories DataBase (IRDB)* [[paper](https://meiji.repo.nii.ac.jp/records/2001536)]
 - [2025] **Variational Pólya Tree** *neural information processing systems* [[paper](https://doi.org/10.52202/085713-3717)]
+- [2025] **Dynamic Bayesian Learning for Spatiotemporal Mechanistic Models** *Journal of Machine Learning Research* [[paper](https://arxiv.org/abs/2208.06528)]
 
 ##### 2024
 
@@ -3200,6 +3203,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2025] **Integrating Deep Learning and Bayesian Inference in Neuroimaging Analysis** *Open MIND* [[paper](https://hdl.handle.net/2027.42/201099)]
 - [2025] **The No-Underrun Sampler: A Locally-Adaptive, Gradient-Free MCMC Method** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2501.18548)]
 - [2025] **Ultrasonic Medical Tissue Imaging Using Probabilistic Inversion: Leveraging Variational Inference for Speed Reconstruction and Uncertainty Quantification** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2501.07348)]
+- [2025] **Scalable and adaptive variational Bayes methods for Hawkes processes** *Journal of Machine Learning Research* [[paper](https://arxiv.org/abs/2212.00293)]
 
 ##### 2024
 
@@ -3645,6 +3649,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Statistical methods for the forensic examination of handwriting and dynamic signatures data** *Athens University of Economics & Business* [[paper](https://doi.org/10.26219/heal.aueb.10280)]
 - [2026] **evca: Expected Value of Causal Ambiguity (v0.4.0)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20418469)]
 - [2026] **Supporting High-Stakes Decision Making Through Interactive Preference Elicitation in the Latent Space** *International Conference on Learning Representations* [[paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5a161a9070cb7b259abe84cb37ed1b6f-Abstract-Conference.html)]
+- [2026] **estimateW: An R Package for Bayesian Estimation of Weight Matrices in Spatial Econometric Panels** *RePEc: Research Papers in Economics* [[paper](https://www.wifo.ac.at/?p=443327)]
 - [2026] **Bayesian Handwriting Evidence Evaluation using MANOVA via Fourier-Based Extracted Features** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2601.07534)]
 - [2026] **Bayesian Prior Elicitation and Sensitivity Analysis in Hierarchical Reliability Models : An Application of IMS Run-to-failure Bearings Dataset** *Tampere University Institutional Repository (Tampere University)* [[paper](https://trepo.tuni.fi/handle/10024/238191)]
 - [2026] **Beyond Idiopathic: A Rigorous Multidisciplinary Conceptual Framework for Six Underexplored Causal Hypotheses of Primary (Essential) Hypertension** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6781518)]
@@ -3718,6 +3723,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Multichannel ringdown spectroscopy with greybody factors** [[paper](https://arxiv.org/abs/2612.03836)]
 - [2026] **Reconstruction of ion and electron energy distribution functions via Bayesian deconvolution with nested sampling** *Journal of Electric Propulsion* [[paper](https://doi.org/10.1007/s44205-026-00235-4)]
 - [2026] **Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows** *arXiv* [[paper](https://arxiv.org/abs/2612.27124)]
+- [2026] **A probabilistic language model for phylogenetic timetrees** *bioRxiv (Cold Spring Harbor Laboratory)* [[paper](https://doi.org/10.64898/2026.12.22.775426)]
+- [2026] **Reconstructing the global spread of human parechoviruses from integrated bulk sequence and metagenomic samples** *bioRxiv (Cold Spring Harbor Laboratory)* [[paper](https://doi.org/10.64898/2026.12.15.774218)]
 - [2026] **Bayesian and frequentist constraints on dark energy parameterizations using non-CMB data** [[paper](https://arxiv.org/abs/2611.01505)]
 - [2026] **Prior Probabilities for Constrained Hypotheses: Invariance, Neutrality, and Model Search** [[paper](https://arxiv.org/abs/2611.13781)]
 - [2026] **GW230729\_082317 and GW231118\_005626: A Candidate of Hierarchical Triple Mergers** [[paper](https://arxiv.org/abs/2611.09338)]
@@ -4308,6 +4315,10 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 
 #### Systems
 
+##### 2026
+
+- [2026] **SHARED HABITATS AND INTERSPECIFIC ASSOCIATIONS AMONG MAJOR SCIAENIDAE SPECIES IN HAIZHOU BAY** *Acta Hydrobiologica Sinica* [[paper](https://doi.org/10.3724/1000-3207.2026.2026.0237)]
+
 ##### 2025
 
 - [2025] **Bayesian selection of lipidome dynamics features for a K-nearest neighbors (KNN) classifier model of tumor response in patients with advanced gastrointestinal adenocarcinoma undergoing systemic treatment** *Clinical & Translational Oncology* [[paper](https://doi.org/10.1007/s12094-025-04154-y)]
@@ -4338,6 +4349,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Chronic Disease Vulnerability among Adults in Bangladesh: A Bayesian Approach Integrating Disease Burden and Diagnostic Awareness** *medRxiv* [[paper](https://doi.org/10.64898/2026.12.09.26370106)]
 - [2026] **Divergent Dynamical Histories: Planet and Brown Dwarf Eccentricities from exoGRAVITY** [[paper](https://arxiv.org/abs/2612.00740v1)]
 - [2026] **Human papillomavirus vaccination, socioeconomic and regional disparities among adolescent girls aged 15–17 years in Ethiopia: a multilevel analysis of the 2024–2025 EDHS** *Archives of Public Health* [[paper](https://doi.org/10.1186/s13690-026-02174-w)]
+- [2026] **Bayesian predictive ensembles for random effects specification uncertainty: Capturing individual heterogeneity in large‐scale assessments** *British Journal of Mathematical and Statistical Psychology* [[paper](https://doi.org/10.1111/bmsp.70091)]
+- [2026] **Bayesian Multilevel Modeling of Rural Micro-Hydro Electrification and Gender Disparities in Education: Nepal as a Case Study** *Engineering and Applied Science Letters* [[paper](https://doi.org/10.30538/psrp-easl2026.0163)]
 - [2026] **An Information-Theoretic Perspective on Spectral Reconstruction in Lattice QCD** [[paper](https://arxiv.org/abs/2611.10671)]
 - [2026] **A Hierarchical View of Ecological Encounters** [[paper](https://arxiv.org/abs/2611.13466)]
 - [2026] **Gravitational-Wave Microlensing as a Probe of Compact Object Population** [[paper](https://arxiv.org/abs/2611.05947)]

@@ -25,23 +25,23 @@
   {
    "id": "computation",
    "name": "Computational Methods",
-   "count": 1482,
+   "count": 1484,
    "trajectory": {
     "2023": 67,
     "2024": 194,
-    "2025": 330,
+    "2025": 332,
     "2026": 891
    },
    "momentum": {
     "id": "computation",
     "name": "Computation",
-    "total": 1482,
+    "total": 1484,
     "recent": 891,
-    "prior": 330,
-    "growth_pct": 170.0,
-    "recent_share": 0.601,
+    "prior": 332,
+    "growth_pct": 168.4,
+    "recent_share": 0.6,
     "papers_per_month": 74.2,
-    "score": 230.1
+    "score": 228.4
    }
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "hierarchical",
    "name": "Hierarchical & Multilevel Models",
-   "count": 507,
+   "count": 509,
    "trajectory": {
     "2006": 1,
     "2010": 1,
@@ -78,46 +78,46 @@
     "2023": 17,
     "2024": 55,
     "2025": 125,
-    "2026": 305
+    "2026": 307
    },
    "momentum": {
     "id": "hierarchical",
     "name": "Hierarchical",
-    "total": 507,
-    "recent": 305,
+    "total": 509,
+    "recent": 307,
     "prior": 125,
-    "growth_pct": 144.0,
-    "recent_share": 0.602,
-    "papers_per_month": 25.4,
-    "score": 204.2
+    "growth_pct": 145.6,
+    "recent_share": 0.603,
+    "papers_per_month": 25.6,
+    "score": 205.9
    }
   },
   {
    "id": "inference",
    "name": "Inference & Posterior Estimation",
-   "count": 1671,
+   "count": 1673,
    "trajectory": {
     "2023": 82,
     "2024": 304,
-    "2025": 386,
-    "2026": 899
+    "2025": 387,
+    "2026": 900
    },
    "momentum": {
     "id": "inference",
     "name": "Inference",
-    "total": 1671,
-    "recent": 899,
-    "prior": 386,
-    "growth_pct": 132.9,
+    "total": 1673,
+    "recent": 900,
+    "prior": 387,
+    "growth_pct": 132.6,
     "recent_share": 0.538,
-    "papers_per_month": 74.9,
-    "score": 186.7
+    "papers_per_month": 75.0,
+    "score": 186.4
    }
   },
   {
    "id": "model-selection",
    "name": "Model Selection & Averaging",
-   "count": 500,
+   "count": 503,
    "trajectory": {
     "1987": 1,
     "1996": 1,
@@ -132,18 +132,18 @@
     "2023": 19,
     "2024": 66,
     "2025": 122,
-    "2026": 283
+    "2026": 286
    },
    "momentum": {
     "id": "model-selection",
     "name": "Model Selection",
-    "total": 500,
-    "recent": 283,
+    "total": 503,
+    "recent": 286,
     "prior": 122,
-    "growth_pct": 132.0,
-    "recent_share": 0.566,
-    "papers_per_month": 23.6,
-    "score": 188.6
+    "growth_pct": 134.4,
+    "recent_share": 0.569,
+    "papers_per_month": 23.8,
+    "score": 191.3
    }
   },
   {
@@ -171,23 +171,23 @@
   {
    "id": "priors",
    "name": "Prior Specification & Elicitation",
-   "count": 39,
+   "count": 40,
    "trajectory": {
     "2023": 3,
     "2024": 5,
     "2025": 7,
-    "2026": 24
+    "2026": 25
    },
    "momentum": {
     "id": "priors",
     "name": "Priors",
-    "total": 39,
-    "recent": 24,
+    "total": 40,
+    "recent": 25,
     "prior": 7,
-    "growth_pct": 242.9,
-    "recent_share": 0.615,
-    "papers_per_month": 2.0,
-    "score": 304.4
+    "growth_pct": 257.1,
+    "recent_share": 0.625,
+    "papers_per_month": 2.1,
+    "score": 319.6
    }
   },
   {
@@ -242,7 +242,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 4461
+   "count": 4468
   },
   {
    "id": "survey",
@@ -252,12 +252,12 @@
   {
    "id": "systems",
    "name": "Systems",
-   "count": 33
+   "count": 34
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1231
+   "count": 1233
   }
  ],
  "timeline": [
@@ -6849,7 +6849,17 @@
   [
    "2025-01",
    "computation",
+   "method"
+  ],
+  [
+   "2025-01",
+   "computation",
    "systems"
+  ],
+  [
+   "2025-01",
+   "computation",
+   "theory"
   ],
   [
    "2025-01",
@@ -7365,6 +7375,11 @@
    "2025-01",
    "inference",
    "method"
+  ],
+  [
+   "2025-01",
+   "inference",
+   "theory"
   ],
   [
    "2025-01",
@@ -17477,6 +17492,11 @@
    "method"
   ],
   [
+   "2026-03",
+   "priors",
+   "method"
+  ],
+  [
    "2026-04",
    "applications",
    "method"
@@ -30084,6 +30104,11 @@
   [
    "2026-11",
    "inference",
+   "method"
+  ],
+  [
+   "2026-11",
+   "inference",
    "theory"
   ],
   [
@@ -30830,6 +30855,16 @@
    "2026-12",
    "hierarchical",
    "evaluation"
+  ],
+  [
+   "2026-12",
+   "hierarchical",
+   "method"
+  ],
+  [
+   "2026-12",
+   "hierarchical",
+   "method"
   ],
   [
    "2026-12",
@@ -31050,6 +31085,21 @@
    "2026-12",
    "model-selection",
    "method"
+  ],
+  [
+   "2026-12",
+   "model-selection",
+   "method"
+  ],
+  [
+   "2026-12",
+   "model-selection",
+   "method"
+  ],
+  [
+   "2026-12",
+   "model-selection",
+   "systems"
   ],
   [
    "2026-12",
@@ -31101,12 +31151,12 @@
    "papers": 35
   },
   {
-   "name": "arXiv",
+   "name": "bioRxiv (Cold Spring Harbor Laboratory)",
    "papers": 28
   },
   {
-   "name": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "papers": 26
+   "name": "arXiv",
+   "papers": 28
   },
   {
    "name": "Physical review. D/Physical review. D.",
@@ -31166,38 +31216,38 @@
   },
   {
    "keyword": "prior",
-   "recent": 1017,
-   "total": 1763,
+   "recent": 1020,
+   "total": 1767,
    "burst_score": 1.04,
-   "recent_share": 0.2984
+   "recent_share": 0.2987
   },
   {
    "keyword": "posterior",
-   "recent": 1399,
-   "total": 2477,
+   "recent": 1403,
+   "total": 2484,
    "burst_score": 1.02,
-   "recent_share": 0.4105
+   "recent_share": 0.4108
   },
   {
    "keyword": "uncertainty quantification",
-   "recent": 392,
-   "total": 747,
+   "recent": 393,
+   "total": 748,
    "burst_score": 0.95,
-   "recent_share": 0.115
+   "recent_share": 0.1151
   },
   {
    "keyword": "hierarchical model",
    "recent": 93,
    "total": 178,
-   "burst_score": 0.95,
-   "recent_share": 0.0273
+   "burst_score": 0.94,
+   "recent_share": 0.0272
   },
   {
    "keyword": "model selection",
-   "recent": 131,
-   "total": 257,
-   "burst_score": 0.92,
-   "recent_share": 0.0384
+   "recent": 133,
+   "total": 259,
+   "burst_score": 0.93,
+   "recent_share": 0.0389
   },
   {
    "keyword": "normalizing flow",
@@ -31208,10 +31258,10 @@
   },
   {
    "keyword": "variational inference",
-   "recent": 228,
-   "total": 534,
+   "recent": 229,
+   "total": 535,
    "burst_score": 0.77,
-   "recent_share": 0.0669
+   "recent_share": 0.0671
   },
   {
    "keyword": "conjugate prior",
