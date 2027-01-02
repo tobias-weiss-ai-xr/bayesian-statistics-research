@@ -47,32 +47,31 @@
   {
    "id": "deep-bayesian",
    "name": "Bayesian Deep Learning",
-   "count": 1097,
+   "count": 1095,
    "trajectory": {
     "2023": 69,
     "2024": 231,
     "2025": 306,
-    "2026": 491
+    "2026": 489
    },
    "momentum": {
     "id": "deep-bayesian",
     "name": "Deep Bayesian",
-    "total": 1097,
-    "recent": 491,
+    "total": 1095,
+    "recent": 489,
     "prior": 306,
-    "growth_pct": 60.5,
-    "recent_share": 0.448,
-    "papers_per_month": 40.9,
-    "score": 105.3
+    "growth_pct": 59.8,
+    "recent_share": 0.447,
+    "papers_per_month": 40.8,
+    "score": 104.5
    }
   },
   {
    "id": "hierarchical",
    "name": "Hierarchical & Multilevel Models",
-   "count": 509,
+   "count": 508,
    "trajectory": {
     "2006": 1,
-    "2010": 1,
     "2018": 1,
     "2019": 2,
     "2023": 17,
@@ -83,35 +82,35 @@
    "momentum": {
     "id": "hierarchical",
     "name": "Hierarchical",
-    "total": 509,
+    "total": 508,
     "recent": 307,
     "prior": 125,
     "growth_pct": 145.6,
-    "recent_share": 0.603,
+    "recent_share": 0.604,
     "papers_per_month": 25.6,
-    "score": 205.9
+    "score": 206.0
    }
   },
   {
    "id": "inference",
    "name": "Inference & Posterior Estimation",
-   "count": 1673,
+   "count": 1672,
    "trajectory": {
     "2023": 82,
     "2024": 304,
     "2025": 387,
-    "2026": 900
+    "2026": 899
    },
    "momentum": {
     "id": "inference",
     "name": "Inference",
-    "total": 1673,
-    "recent": 900,
+    "total": 1672,
+    "recent": 899,
     "prior": 387,
-    "growth_pct": 132.6,
+    "growth_pct": 132.3,
     "recent_share": 0.538,
-    "papers_per_month": 75.0,
-    "score": 186.4
+    "papers_per_month": 74.9,
+    "score": 186.1
    }
   },
   {
@@ -242,7 +241,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 4468
+   "count": 4465
   },
   {
    "id": "survey",
@@ -257,7 +256,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1233
+   "count": 1232
   }
  ],
  "timeline": [
@@ -329,11 +328,6 @@
   [
    "2010-01",
    "model-selection",
-   "method"
-  ],
-  [
-   "2010-05",
-   "hierarchical",
    "method"
   ],
   [
@@ -27199,11 +27193,6 @@
   [
    "2026-10",
    "deep-bayesian",
-   "method"
-  ],
-  [
-   "2026-10",
-   "deep-bayesian",
    "theory"
   ],
   [
@@ -28000,11 +27989,6 @@
    "2026-10",
    "inference",
    "systems"
-  ],
-  [
-   "2026-10",
-   "inference",
-   "theory"
   ],
   [
    "2026-10",
@@ -29185,11 +29169,6 @@
    "2026-11",
    "deep-bayesian",
    "evaluation"
-  ],
-  [
-   "2026-11",
-   "deep-bayesian",
-   "method"
   ],
   [
    "2026-11",
@@ -31216,38 +31195,38 @@
   },
   {
    "keyword": "prior",
-   "recent": 1020,
-   "total": 1767,
+   "recent": 1019,
+   "total": 1766,
    "burst_score": 1.04,
    "recent_share": 0.2987
   },
   {
    "keyword": "posterior",
-   "recent": 1403,
-   "total": 2484,
+   "recent": 1402,
+   "total": 2483,
    "burst_score": 1.02,
-   "recent_share": 0.4108
+   "recent_share": 0.4109
   },
   {
    "keyword": "uncertainty quantification",
-   "recent": 393,
-   "total": 748,
+   "recent": 391,
+   "total": 746,
    "burst_score": 0.95,
-   "recent_share": 0.1151
+   "recent_share": 0.1146
   },
   {
    "keyword": "hierarchical model",
    "recent": 93,
    "total": 178,
    "burst_score": 0.94,
-   "recent_share": 0.0272
+   "recent_share": 0.0273
   },
   {
    "keyword": "model selection",
    "recent": 133,
    "total": 259,
    "burst_score": 0.93,
-   "recent_share": 0.0389
+   "recent_share": 0.039
   },
   {
    "keyword": "normalizing flow",

@@ -1463,7 +1463,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Variational Bayesian Inference** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_12)]
 - [2026] **Dynamic Sparse Bayesian Inference** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_15)]
 - [2026] **Bayesian Inference Based on Stochastic Optimization and Deep Learning** *Textbooks in telecommunication engineering* [[paper](https://doi.org/10.1007/978-3-032-26656-9_17)]
-- [2026] **Bayesian Inverse Optimisation under Uncertainty Posterior Inference for Hidden Decision Objectives** *Operations and Supply Chain Innovation* [[paper](https://doi.org/10.53941/osci.2026.100008)]
 - [2026] **Separating Statistical Inference from Experimental Runtime: An Architecture for Sequential Scientific Analysis** [[paper](https://arxiv.org/abs/2610.15824v1)]
 - [2026] **Inference on the Value of Policy Improvement in Adaptive Experiments** [[paper](https://arxiv.org/abs/2610.15789v1)]
 - [2026] **Theoretical Application Analysis of Bayesian Inference in Time Series Forecasting of Mortality** *Frontiers in Business Economics and Management* [[paper](https://doi.org/10.54097/bgr71136)]
@@ -4757,10 +4756,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 
 - [2018] **Figure 1: Flowchart intuition for the hierarchical Bayesian causal inference model.** [[paper](https://doi.org/10.7717/peerj.5760/fig-1)]
 
-##### 2010
-
-- [2010] **Bayesian Multilevel Models** *Applied Bayesian Hierarchical Methods* [[paper](https://doi.org/10.1201/9781584887218-c6)]
-
 ##### 2006
 
 - [2006] **Likelihood and Bayesian inference and computation** *Data Analysis Using Regression and Multilevel/Hierarchical Models* [[paper](https://doi.org/10.1017/cbo9780511790942.023)]
@@ -5414,7 +5409,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Intelligent hybrid systems and digital twins: fusing physics and data for society 5.0 manufacturing** *Australian Journal of Multi-Disciplinary Engineering* [[paper](https://doi.org/10.1080/14488388.2026.2766729)]
 - [2026] **AI and Metaheuristic Approaches to Process Parameter Optimisation in Polymer Processing: A Critical Review** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202611.1983.v1)]
 - [2026] **Systematic Literature Review of Hybrid ANN-SVR and Conformal Prediction for Lithium-Ion Battery Remaining Useful Life Estimation** *CAUCHY Jurnal Matematika Murni dan Aplikasi* [[paper](https://doi.org/10.18860/cauchy.v11i2.46436)]
-- [2026] **Institutional factor modeling of investment attractiveness of a high-tech corporate ecosystem in the context of hybrid regulation and geo-economic turbulence: polycausal analysis, machine learning and probabilistic forecasting** *Journal of Monetary Economics and Management* [[paper](https://doi.org/10.26118/2782-4586-2026-242-269)]
 - [2026] **Physics-informed generative AI for discovering novel DES-magnetic nanoparticle compositions with on-demand thermal switching** *Journal of Molecular Liquids* [[paper](https://doi.org/10.1016/j.molliq.2026.130047)]
 - [2026] **A deep learning approach to member identification and mass estimation in galaxy clusters** [[paper](https://arxiv.org/abs/2610.39546)]
 - [2026] **A Unified Framework for Bayesian Data Assimilation with Generative Models and Observation Interpolants** [[paper](https://arxiv.org/abs/2610.03396)]
@@ -5492,7 +5486,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/bayesi
 - [2026] **Assessing Uncertainty in Performance Modeling: Conformal Prediction vs. Bayesian Regression** *IEEE/ACM International Conference on Automated Software Engineering (ASE)* [[paper](https://doi.org/10.1145/3832783.3837425)]
 - [2026] **Uncertainty Quantification Is Indispensable for Reliable Connectome-Based Graph Learning: A Narrative Review and Case Study** *arXiv* [[paper](https://arxiv.org/abs/2610.08353)]
 - [2026] **Hybrid deep ensemble learning for crop disease prediction and climate-resilient disaster management in smart agriculture** *Discover Computing* [[paper](https://doi.org/10.1007/s10791-026-10579-y)]
-- [2026] **Erratum: Enhancing Biogas Yield Prediction Using Artificial Neural Networks: A Case Study with Agricultural Residues** *ASEAN Journal of Scientific and Technological Reports* [[paper](https://doi.org/10.55164/ajstr.v29i11.268727)]
 - [2026] **Attention Guided Graph Neural Network andBayesian Reasoning Framework for Cross-ZoneCyber-Physical Threat Intelligence and ContextAware Predictive Smart Defense** *International Journal of Computer Network and Information Security* [[paper](https://doi.org/10.5815/ijcnis.2026.05.06)]
 - [2026] **ABSOL: Aggregated Bayesian Subsampling Orchestrated with LLMs** [[paper](https://arxiv.org/abs/2609.15007)]
 - [2026] **Adaptive Uncertainty-Aware Modeling and Stochastic Radial Basis Function Predictive Control for Personalized Fluid Resuscitation** [[paper](https://arxiv.org/abs/2609.21821)]

@@ -7323,20 +7323,6 @@
   "venue": "Chapman & Hall/CRC eBooks"
  },
  {
-  "title": "Institutional factor modeling of investment attractiveness of a high-tech corporate ecosystem in the context of hybrid regulation and geo-economic turbulence: polycausal analysis, machine learning and probabilistic forecasting",
-  "date": "2026-11",
-  "url": "https://doi.org/10.26118/2782-4586-2026-242-269",
-  "category": "deep-bayesian",
-  "subcategory": "method",
-  "authors": [
-   "Nataliya Ivanovna Ulendeeva",
-   "\u0418.\u0412. \u041d\u0438\u043a\u043e\u043b\u0430\u0435\u0432\u0430",
-   "Andrey Korolev"
-  ],
-  "abstract": "The paper presents a comprehensive methodological approach to assessing the investment attractiveness of the dominant digital ecosystem operating in the context of the transformation of corporate governance from shareholder democracy to a model of state patronage, which is accompanied by the introduction of exogenous regulatory mechanisms, including the Golden Share institute and forced control over content moderation. Based on an in-depth factor analysis of 50 structured drivers grouped into seven categories, a polycausal pricing system has been identified, where sanctions restrictions, fundamental financial indicators and technological progress in the field of artificial intelligence have a dominant influence (weight > 0.80), and the factor of geopolitical pressure forms a stable structural discount explaining more than 40% of the volatility. An innovative index indicator has been developed that integrates a stochastic DCF model with mode switches, multiplicative estimation with dynamic weights, a multifactorial polynomial index based on 50 drivers, correction for systematic risks using the Gumbel copula and GARCH-MIDAS, as well as nonlinear correction from an ensemble of deep neural networks with an attentional mechanism and quantile regression, which allows modeling a fair the market price with confidence intervals. Using the constructed predictive model based on stochastic modeling of 10,000 trajectories of key financial indicators as geometric Brownian movements with correlated shocks and Bayesian scenario updating, a reasonable price range of ordinary shares for a three-year period (2027-2030) was determined, which at the time of July 22, 2026, at the current price of 3,697 rubles, is estimated in the base range of 4,252 up to 6,839 rubles for 2027 with an extension to 5 100 \u2013 9 200 by 2030, and the adjusted corridor, taking into account all amendments, gives a median target price of \u22485,200 rubles. with a 90% confidence interval of 3,800-7,600 rubles. Based on this, probabilistic investment zones are formed: aggressive purchase below 3,200 rubles (probability of growth >95%), accumulation, retention, partial and complete fixation, as well as stop loss and take profit levels. The proposed approach confirms the existence of a structural underestimation caused by a discount for geopolitical uncertainty, and makes it possible to justify long-term investment attractiveness provided that institutional and sanctions risks are constantly monitored, which makes the developed apparatus applicable both for fundamental valuation and for tactical portfolio management in conditions of high macroeconomic and regulatory turbulence.",
-  "venue": "Journal of Monetary Economics and Management"
- },
- {
   "title": "Physics-informed generative AI for discovering novel DES-magnetic nanoparticle compositions with on-demand thermal switching",
   "date": "2026-11",
   "url": "https://doi.org/10.1016/j.molliq.2026.130047",
@@ -13515,18 +13501,6 @@
   "venue": ""
  },
  {
-  "title": "Bayesian Inverse Optimisation under Uncertainty Posterior Inference for Hidden Decision Objectives",
-  "date": "2026-10",
-  "url": "https://doi.org/10.53941/osci.2026.100008",
-  "category": "inference",
-  "subcategory": "theory",
-  "authors": [
-   "Janardan Behera"
-  ],
-  "abstract": "Inverse optimization seeks the hidden objective that explains observed decisions, yet existing methods typically recover a single objective and ignore uncertainty in the underlying preferences. We develop a Bayesian framework that represents the unknown objective by a posterior distribution, combining a boundedrationality choice model with prior information to quantify uncertainty directly. We establish geometric conditions for identifiability, prove posterior consistency, derive the optimal n\u22121/2, contraction rate, obtain a Bernstein\u2013von Mises approximation, and present a finite-sample concentration bound together with a robust fractional posterior for misspecified behavioural models. Posterior inference is performed using gradient-based Markov chain Monte Carlo and a Laplace approximation. Simulation studies demonstrate accurate recovery under noisy, misspecified, nonlinear, and high-dimensional settings, while a controlled clinical example illustrates uncertainty quantification in hidden decision preferences. The proposed framework extends inverse optimization from point estimation to statistically principled uncertainty quantification, providing a rigorous foundation for learning decision objectives from imperfect observations.",
-  "venue": "Operations and Supply Chain Innovation"
- },
- {
   "title": "Structure-aware Bayesian full waveform inversion via diffusion-regularized Stein variational gradient descent",
   "date": "2026-10",
   "url": "https://arxiv.org/abs/2610.19187v1",
@@ -14617,20 +14591,6 @@
   ],
   "abstract": "Accurate crop disease prediction and climate-resilient disaster management are essential for improving agricultural productivity and ensuring food security under increasingly dynamic environmental conditions. Existing deep learning approaches typically perform crop disease detection and climate forecasting independently and often rely on deterministic CNN\u2013LSTM architectures without effective multimodal feature fusion, predictive uncertainty estimation, or comprehensive statistical validation. Consequently, their ability to provide reliable decision support under changing climatic conditions remains limited. To address these challenges, this paper proposes a novel hybrid deep ensemble learning framework for integrated crop disease prediction and climate-resilient disaster management in smart agriculture. The proposed framework combines convolutional neural networks (CNNs) for spatial crop image feature extraction with long short-term memory (LSTM) networks for temporal climate forecasting. An attention-based multimodal feature fusion mechanism is employed to integrate heterogeneous crop and climate information, while Bayesian uncertainty estimation and deep ensemble learning are incorporated to improve prediction reliability, robustness, and confidence-aware decision support. Experimental evaluation is performed using multimodal datasets comprising crop images and climate observations collected from the PlantVillage, NOAA, and NASA EOS datasets. The dataset is divided into training, validation, and testing subsets using a 70:15:15 ratio. The proposed framework is evaluated using classification and regression metrics, including Accuracy, Precision, Recall, F1-score, RMSE, MAE, MAPE, and AUC-ROC. To ensure reproducibility, all experiments are repeated five times using different random seeds, and the results are reported with mean $$\\pm$$ standard deviation, 95% confidence intervals, and paired Student\u2019s $$t$$ -tests. Experimental results demonstrate that the proposed framework consistently outperforms conventional CNN, LSTM, and CNN\u2013LSTM hybrid models by achieving higher classification accuracy, lower climate forecasting error, improved robustness under varying climate conditions, and statistically significant performance improvements. The proposed framework provides a reliable, scalable, and uncertainty-aware solution for intelligent climate-resilient smart agriculture and early agricultural disaster management.",
   "venue": "Discover Computing"
- },
- {
-  "title": "Erratum: Enhancing Biogas Yield Prediction Using Artificial Neural Networks: A Case Study with Agricultural Residues",
-  "date": "2026-10",
-  "url": "https://doi.org/10.55164/ajstr.v29i11.268727",
-  "category": "deep-bayesian",
-  "subcategory": "method",
-  "authors": [
-   "Thikhamporn Khemwong",
-   "Witsarut Chuayjan",
-   "Sakrapee Khunpetch"
-  ],
-  "abstract": "This erratum refers to the original article: Khemwong, T.; Chuayjan, W.; Khunpetch, S.; Kulthong, P.; Suwannachot, N. Enhancing biogas yield predictionu artificial neural networks: a case study with agricultural residues. ASEAN J. Sci. Tech. Report. 2026, 29(9), e263174. https://doi.org/10.55164/ajstr.v29i9.263174 In the original manuscript, under the section titled \u201cReferences\u201d please replace the entire existing text with the following text: References[1] Climate Change 2023: Synthesis Report; Intergovernmental Panel on Climate Change, 2023. https://www.ipcc.ch/report/ar6/syr/[2] Angelidaki, I.; Treu, L.; Tsapekos, P.; Luo, G.; Campanaro, S.; Wenzel, H.; Kougias, P. G. Conversion of Biogas to Biomethane: A Review of the Technology and a Multi-Criteria Assessment of Key Enabling Technologies. Adv. 2018, 36, 452\u2013466. https://doi.org/10.1016/j.biotechadv.2018.01.011[3] Chanthong, S.; Kongjan, P. Enhancing Biogas Production from Empty Fruit Bunch through Acetic Acid Pretreatment: Process Optimization and Synergistic Effects. ASEAN J. Sci. Technol. Rep. 2025, e253623.[4] Saelor, S.; Mamimin, C.; Phruksaphithak, N. Enhancing Methane Production from Empty Fruit Bunches by Augmented Thermoanaerobacterium thermosaccharolyticum PSU-2. ASEAN J. Sci. Technol. Rep. 2025, e253700.[5] Wardani, N. A.; Amalia, D.; Ramadhan, M. R.; et al. Evaluating the Influence of Transition Metal Oxides on Anaerobic Digestion Performance. ASEAN J. Sci. Technol. Rep. 2025, e257685.[6] Ghugare, S. B.; Tiwary, S.; Elangovan, V.; Tambe, S. S. Artificial Intelligence Formalisms to Predict the Higher Heating Value of Solid Biomass Fuels. BioEnergy Res. 2014, 7, 681\u2013692. https://doi.org/10.1007/s12155-014-9449-2[7] Joshua, O. L.; Chinenye, A. L.; Adewale, G. A. A Novel Multilayer Perceptron Artificial Neural Network Model for Biomass Higher Heating Value Prediction Based on Ultimate Analysis of Biomass. Earth Syst. Environ. 2022, 8, 3177\u20133191. https://doi.org/10.1007/s40808-021-01157-5[8] Caudill, M. Neural Networks Primer, Part I. AI Expert 1987, 2(12), 46\u201352.[9] Matveeva, A.; Bychkov, A. Artificial Neural Network Training for Estimating the Higher Heating Value of Biofuel. Energies 2022, 15, 7083. https://doi.org/10.3390/en15197083[10] Angelidaki, I.; Karakashev, D.; Batstone, D. J.; Plugge, C. M.; Stams, A. J. M. Biomethanation and Its Potential. In Methods in Enzymology; 2011; Vol. 494, pp 327\u2013351.[11] Appels, L.; Baeyens, J.; Degr\u00e8ve, J.; Dewil, R. Principles and Potential of the Anaerobic Digestion of Waste-Activated Sludge. Energy Combust. Sci. 2008, 34, 755\u2013781. https://doi.org/10.1016/j.pecs.2008.06.002[12] Metcalf & Eddy, Inc. Wastewater Engineering: Treatment and Reuse, 5th ed.; McGraw-Hill, 2014.[13] Bishop, C. M. Pattern Recognition and Machine Learning; Springer, 2006.[14] Haykin, S. Neural Networks and Learning Machines, 3rd ed.; Pearson Education, 2009.[15] Maier, H. R.; Dandy, G. C. Neural Networks for the Prediction and Forecasting of Water Resources Variables: A Review of Modelling Issues and Applications. Modell. Software 2000, 15, 101\u2013124. https://doi.org/10.1016/S1364-8152(99)00007-9[16] Zhang, G.; Patuwo, B. E.; Hu, M. Y. Prediction Using Artificial Neural Networks: The Case of Bank Failure. J. Forecast. 1998, 14, 35\u201362.[17] Zhang, Y.; Chen, Y.; Li, Y.; Wang, X. Comparing Activation Functions in Artificial Neural Networks for Nonlinear Regression Models. Neural Comput. Appl. 2020, 32, 11543\u201311558. https://doi.org/10.1007/s00521-019-04515-6[18] Nguyen, T. T.; Nguyen, Q. H.; Bui, X. N. Assessment of ANN Performance with Various Activation Functions in Environmental and Energy-Related Regression. Soft Comput. 2022, 112, 107762. https://doi.org/10.1016/j.asoc.2021.107762[19] Alwosheel, A.; van Cranenburgh, S.; Chorus, C. G. Is Deep Learning Necessarily Better Than Traditional Machine Learning? A Study in Transport Demand Prediction. Res. Part C Emerging Technol. 2020, 114, 477\u2013491. https://doi.org/10.1016/j.trc.2020.03.007[20] Hagan, M. T.; Demuth, H. B.; Beale, M. H.; De Jes\u00fas, O. Neural Network Design, 2nd ed.; Martin Hagan, 2014.[21] Bui, X. N.; Nguyen, H.; Le, H. A.; Nguyen, T. T. A Study of Bayesian Regularised Neural Network Applied to Energy Related Outputs. Energy 2021, 214, 118854. https://doi.org/10.1016/j.energy.2020.118854[22] Zhang, T.; Kusiak, A. Bayesian Neural Networks for Energy System Modelling and Uncertainty Quantification. Energy 2022, 306, 117992. https://doi.org/10.1016/j.apenergy.2021.117992[23] Nguyen, T. T.; Pham, B. T.; Bui, D. Properties of Levenberg\u2013Marquardt Trained Neural Networks for Nonlinear Environmental Systems. Modell. Software 2024, 172, 105981. https://doi.org/10.1016/j.envsoft.2023.105981[24] Goodfellow, I.; Bengio, Y.; Courville, A. Deep Learning; MIT Press, 2016.[25] Brownlee, J. Deep Learning for Regression Problems; Machine Learning Mastery, 2022.[26] Aggarwal, C. C. Neural Networks and Deep Learning; Springer, 2018.[27] Wuttijan, S.; Phongphanich, N.; Noparat, P. Integration of Innovative Waste Management Systems for Sustainable Development in Khun Thale: The SDG Station Model. ASEAN J. Sci. Technol. Rep. 2025, e259527. This correction does not affect the content, data analysis, research findings, or conclusions reported in the original article. The editorial board apologizes for the error.",
-  "venue": "ASEAN Journal of Scientific and Technological Reports"
  },
  {
   "title": "Attention Guided Graph Neural Network andBayesian Reasoning Framework for Cross-ZoneCyber-Physical Threat Intelligence and ContextAware Predictive Smart Defense",
@@ -85097,16 +85057,6 @@
   ],
   "abstract": "",
   "venue": "Computational Statistics &amp; Data Analysis"
- },
- {
-  "title": "Bayesian Multilevel Models",
-  "date": "2010-05",
-  "url": "https://doi.org/10.1201/9781584887218-c6",
-  "category": "hierarchical",
-  "subcategory": "method",
-  "authors": [],
-  "abstract": "",
-  "venue": "Applied Bayesian Hierarchical Methods"
  },
  {
   "title": "A Bayesian parameter estimation and model selection tool for molecular cascades: LetItB (Let It found by Bayes)",

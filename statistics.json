@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 6175,
+    "total_papers": 6171,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -17,9 +17,9 @@
   "by_category": {
     "applications": 491,
     "computation": 1484,
-    "deep-bayesian": 1097,
-    "hierarchical": 509,
-    "inference": 1673,
+    "deep-bayesian": 1095,
+    "hierarchical": 508,
+    "inference": 1672,
     "model-selection": 503,
     "nonparametric": 368,
     "priors": 40,
@@ -30,10 +30,10 @@
     "development": 338,
     "evaluation": 26,
     "experiment": 4,
-    "method": 4468,
+    "method": 4465,
     "survey": 19,
     "systems": 34,
-    "theory": 1233
+    "theory": 1232
   },
   "by_year": {
     "1972": 1,
@@ -48,7 +48,7 @@
     "2007": 1,
     "2008": 1,
     "2009": 1,
-    "2010": 3,
+    "2010": 2,
     "2012": 1,
     "2014": 1,
     "2016": 1,
@@ -58,14 +58,14 @@
     "2023": 290,
     "2024": 969,
     "2025": 1478,
-    "2026": 3415
+    "2026": 3412
   },
   "by_cell": {
     "inference/method": 1060,
     "computation/method": 1008,
-    "deep-bayesian/method": 845,
-    "inference/theory": 573,
-    "hierarchical/method": 407,
+    "deep-bayesian/method": 843,
+    "inference/theory": 572,
+    "hierarchical/method": 406,
     "applications/method": 402,
     "model-selection/method": 381,
     "nonparametric/method": 340,
@@ -121,15 +121,15 @@
     },
     {
       "keyword": "prior",
-      "papers": 1020
+      "papers": 1019
     },
     {
       "keyword": "posterior",
-      "papers": 1403
+      "papers": 1402
     },
     {
       "keyword": "uncertainty quantification",
-      "papers": 393
+      "papers": 391
     },
     {
       "keyword": "hierarchical model",
@@ -189,13 +189,13 @@
     {
       "id": "hierarchical",
       "name": "Hierarchical",
-      "total": 509,
+      "total": 508,
       "recent": 307,
       "prior": 125,
       "growth_pct": 145.6,
-      "recent_share": 0.603,
+      "recent_share": 0.604,
       "papers_per_month": 25.6,
-      "score": 205.9
+      "score": 206.0
     },
     {
       "id": "model-selection",
@@ -211,13 +211,13 @@
     {
       "id": "inference",
       "name": "Inference",
-      "total": 1673,
-      "recent": 900,
+      "total": 1672,
+      "recent": 899,
       "prior": 387,
-      "growth_pct": 132.6,
+      "growth_pct": 132.3,
       "recent_share": 0.538,
-      "papers_per_month": 75.0,
-      "score": 186.4
+      "papers_per_month": 74.9,
+      "score": 186.1
     },
     {
       "id": "nonparametric",
@@ -233,13 +233,13 @@
     {
       "id": "deep-bayesian",
       "name": "Deep Bayesian",
-      "total": 1097,
-      "recent": 491,
+      "total": 1095,
+      "recent": 489,
       "prior": 306,
-      "growth_pct": 60.5,
-      "recent_share": 0.448,
-      "papers_per_month": 40.9,
-      "score": 105.3
+      "growth_pct": 59.8,
+      "recent_share": 0.447,
+      "papers_per_month": 40.8,
+      "score": 104.5
     },
     {
       "id": "survey",
@@ -270,11 +270,10 @@
       "2023": 69,
       "2024": 231,
       "2025": 306,
-      "2026": 491
+      "2026": 489
     },
     "hierarchical": {
       "2006": 1,
-      "2010": 1,
       "2018": 1,
       "2019": 2,
       "2023": 17,
@@ -286,7 +285,7 @@
       "2023": 82,
       "2024": 304,
       "2025": 387,
-      "2026": 900
+      "2026": 899
     },
     "model-selection": {
       "1987": 1,
@@ -345,38 +344,38 @@
     },
     {
       "keyword": "prior",
-      "recent": 1020,
-      "total": 1767,
+      "recent": 1019,
+      "total": 1766,
       "burst_score": 1.04,
       "recent_share": 0.2987
     },
     {
       "keyword": "posterior",
-      "recent": 1403,
-      "total": 2484,
+      "recent": 1402,
+      "total": 2483,
       "burst_score": 1.02,
-      "recent_share": 0.4108
+      "recent_share": 0.4109
     },
     {
       "keyword": "uncertainty quantification",
-      "recent": 393,
-      "total": 748,
+      "recent": 391,
+      "total": 746,
       "burst_score": 0.95,
-      "recent_share": 0.1151
+      "recent_share": 0.1146
     },
     {
       "keyword": "hierarchical model",
       "recent": 93,
       "total": 178,
       "burst_score": 0.94,
-      "recent_share": 0.0272
+      "recent_share": 0.0273
     },
     {
       "keyword": "model selection",
       "recent": 133,
       "total": 259,
       "burst_score": 0.93,
-      "recent_share": 0.0389
+      "recent_share": 0.039
     },
     {
       "keyword": "normalizing flow",
@@ -409,7 +408,7 @@
   ],
   "source_breakdown": {
     "arxiv": 3794,
-    "doi": 2202,
+    "doi": 2198,
     "other": 179
   },
   "venues": [

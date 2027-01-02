@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2027-01-02  
-**Corpus:** 6,175 papers across 9 categories
+**Corpus:** 6,171 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Inference & Posterior Estimation | 1673 |
+| 1 | Inference & Posterior Estimation | 1672 |
 | 2 | Computational Methods | 1484 |
-| 3 | Bayesian Deep Learning | 1097 |
-| 4 | Hierarchical & Multilevel Models | 509 |
+| 3 | Bayesian Deep Learning | 1095 |
+| 4 | Hierarchical & Multilevel Models | 508 |
 | 5 | Model Selection & Averaging | 503 |
 | 6 | Applications | 491 |
 | 7 | Bayesian Nonparametrics | 368 |
 | 8 | Prior Specification & Elicitation | 40 |
 
 **Time span:** 1972–2026 (median year 2009)
-**Dominant aspects:** Method (4468), Theory (1233), Development (338)
+**Dominant aspects:** Method (4465), Theory (1232), Development (338)
 
 ---
 
@@ -32,11 +32,11 @@
 | Priors | 40 | 25 | 7 | +257% | 62% | 2.1 |
 | Applications | 491 | 316 | 107 | +195% | 64% | 26.3 |
 | Computation | 1484 | 891 | 332 | +168% | 60% | 74.2 |
-| Hierarchical | 509 | 307 | 125 | +146% | 60% | 25.6 |
+| Hierarchical | 508 | 307 | 125 | +146% | 60% | 25.6 |
 | Model Selection | 503 | 286 | 122 | +134% | 57% | 23.8 |
-| Inference | 1673 | 900 | 387 | +133% | 54% | 75.0 |
+| Inference | 1672 | 899 | 387 | +132% | 54% | 74.9 |
 | Nonparametric | 368 | 199 | 92 | +116% | 54% | 16.6 |
-| Deep Bayesian | 1097 | 491 | 306 | +60% | 45% | 40.9 |
+| Deep Bayesian | 1095 | 489 | 306 | +60% | 45% | 40.8 |
 | Survey | 10 | 0 | 0 | — | 0% | 0.0 |
 
 ---
@@ -61,7 +61,7 @@
 
 ### Inference & Posterior Estimation (`inference`)
 
-**Corpus size:** 1673 papers
+**Corpus size:** 1672 papers
 
 **Recent papers:**
 
@@ -85,7 +85,7 @@
 
 ### Bayesian Deep Learning (`deep-bayesian`)
 
-**Corpus size:** 1097 papers
+**Corpus size:** 1095 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Hierarchical & Multilevel Models (`hierarchical`)
 
-**Corpus size:** 509 papers
+**Corpus size:** 508 papers
 
 **Recent papers:**
 
